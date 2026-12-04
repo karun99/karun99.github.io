@@ -6,7 +6,7 @@ This map is based on topics and claims already published on karun99.github.io. I
 | --- | --- | --- | --- |
 | Identify the person | who is Sai Karun Nandipati; Sai Karun Nandipati biography; Sai Karun Nandipati India | index.html, about.html, answers.html | Direct identity answer, biography, canonical profile, Person JSON-LD |
 | Current employment | where does Sai Karun Nandipati work; Sai Karun Nandipati Assistant Professor; Sai Karun Nandipati Project Manager; Guiding Key Technologies | answers.html, about.html, contact.html | Current academic appointment and project-management role stated consistently; no unconfirmed start dates |
-| Writing responsibilities | what does Sai Karun Nandipati do as a Content Writer; Yes&Yes Publications content writer; content drafting and data writing | answers.html | Direct FAQ with content drafting, data writing, and data accuracy |
+| Project management role | what is Sai Karun Nandipati's role at Guiding Key Technologies; Sai Karun Nandipati Project Manager | answers.html, about.html | Direct answer describing the current Project Manager role without unsupported responsibility claims |
 | Technical specialties | Sai Karun Nandipati AI research; Agentic AI researcher; multi-agent systems and RAG | about.html, projects.html, answers.html | Research interests, skills, and linked projects |
 | Books and publications | Sai Karun Nandipati books; books on Agentic AI; Foundations of RAG author | works.html, answers.html | Publication index and direct answer |
 | Software and open source | Sai Karun Nandipati GitHub projects; S-AI multi-agent framework; Collabuild research pipeline | projects.html, prompts-and-mcp.html | Project descriptions and primary source links |
