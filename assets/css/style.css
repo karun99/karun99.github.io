@@ -269,12 +269,13 @@ section {
 .site-nav__list a {
     display: block;
     font-family: 'Orbitron', sans-serif;
-    font-size: 11px;
+    font-size: 10px;
     font-weight: 700;
-    letter-spacing: 0.2em;
+    letter-spacing: 0.12em;
     text-transform: uppercase;
     color: var(--text-muted);
     padding: 0.5rem 0;
+    white-space: nowrap;
     border-bottom: 2px solid transparent;
 }
 
@@ -678,7 +679,14 @@ body.menu-open {
 }
 
 /* --- RESPONSIVE --- */
-@media (min-width: 901px) and (max-width: 1100px) {\n    .site-nav__inner { gap: 0.65rem; }\n    .site-nav__brand { font-size: 1.2rem; }\n    .site-nav__list { gap: 0.45rem; }\n    .site-nav__list a, .site-nav__more-btn { font-size: 9px; letter-spacing: 0.08em; }\n}\n\n@media (max-width: 900px) {
+@media (min-width: 901px) and (max-width: 1100px) {
+    .site-nav__inner { gap: 0.65rem; }
+    .site-nav__brand { font-size: 1.2rem; }
+    .site-nav__list { gap: 0.45rem; }
+    .site-nav__list a, .site-nav__more-btn { font-size: 9px; letter-spacing: 0.08em; }
+}
+
+@media (max-width: 900px) {
     .site-nav__list {
         display: none;
     }
