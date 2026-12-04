@@ -1,0 +1,590 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Research Portfolio Metadata Dashboard — 169 Records Analytics</title>
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    body { font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif; }
+    html { scroll-behavior: smooth; }
+  </style>
+</head>
+<body class="bg-slate-50 text-slate-900 antialiased">
+
+  <!-- Top Header -->
+  <header class="sticky top-0 z-40 bg-white/95 backdrop-blur border-b border-slate-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-3">
+      <div class="flex items-center gap-3 min-w-0">
+        <div class="w-9 h-9 rounded-lg bg-[#1B365D] text-white flex items-center justify-center font-bold text-sm shrink-0">MD</div>
+        <div class="truncate">
+          <div class="font-bold text-slate-900 text-sm sm:text-base truncate">Research Portfolio Metadata Dashboard</div>
+          <div class="text-xs text-slate-500 hidden sm:block truncate">N.S. Sai Karun • ORCID 0009-0007-9218-9750 • 10-Tab Workbook Analytics</div>
+        </div>
+      </div>
+      <div class="flex items-center gap-2 shrink-0">
+        <button id="export-json-btn" type="button" class="px-3 py-1.5 rounded-lg bg-slate-100 hover:bg-slate-200 border border-slate-300 text-slate-800 text-xs font-semibold transition-colors">
+          Export JSON
+        </button>
+        <button id="export-csv-btn" type="button" class="hidden sm:inline-flex px-3 py-1.5 rounded-lg bg-slate-100 hover:bg-slate-200 border border-slate-300 text-slate-800 text-xs font-semibold transition-colors">
+          Export CSV
+        </button>
+        <a href="https://docs.google.com/spreadsheets/d/1f74BrMkf6M6GnJ5ap0BmfWqAjGOPo2LlI_4s4NHWj6I/export?format=xlsx" target="_blank" rel="noopener noreferrer" class="px-3 py-1.5 rounded-lg bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-semibold transition-colors">
+          Download .xlsx
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 space-y-6">
+
+    <!-- Drive & Workbook Metadata Strip -->
+    <section class="bg-gradient-to-r from-[#1B365D] to-[#234776] text-white rounded-2xl p-5 shadow-sm">
+      <div class="grid lg:grid-cols-12 gap-4 items-center">
+        <div class="lg:col-span-7 space-y-1.5">
+          <div class="inline-flex items-center gap-2 text-[11px] font-bold uppercase tracking-wider text-emerald-300">
+            <span>Google Drive Workbook Metadata</span>
+            <span>•</span>
+            <span>10 Tabs • 169 Operational Records</span>
+          </div>
+          <h1 class="text-xl sm:text-2xl font-extrabold tracking-tight">Live Metadata Explorer &amp; Submission Readiness</h1>
+          <p class="text-xs sm:text-sm text-slate-200">
+            Interactive analytics over all 7 operational sheets, ORCID sync flags, temporal output (2020–2026), and priority action items.
+          </p>
+        </div>
+        <div class="lg:col-span-5 grid sm:grid-cols-2 gap-2.5 text-xs">
+          <div class="bg-white/10 border border-white/15 rounded-xl p-3 space-y-1.5">
+            <div class="font-bold text-white">Populated Workbook</div>
+            <div class="text-[11px] text-slate-300">47.6 KB • Modified 2026-12-03</div>
+            <div class="flex flex-wrap gap-2 pt-0.5">
+              <a href="https://docs.google.com/spreadsheets/d/1f74BrMkf6M6GnJ5ap0BmfWqAjGOPo2LlI_4s4NHWj6I/edit?usp=drivesdk&ouid=112218509825508254294" target="_blank" rel="noopener noreferrer" class="text-emerald-300 font-semibold hover:underline">Google Sheet ↗</a>
+              <a href="https://docs.google.com/spreadsheets/d/1f74BrMkf6M6GnJ5ap0BmfWqAjGOPo2LlI_4s4NHWj6I/export?format=xlsx" target="_blank" rel="noopener noreferrer" class="text-sky-200 font-semibold hover:underline">.xlsx ↓</a>
+            </div>
+          </div>
+          <div class="bg-white/10 border border-white/15 rounded-xl p-3 space-y-1.5">
+            <div class="font-bold text-white">Blank Template ($0 Free)</div>
+            <div class="text-[11px] text-slate-300">38.8 KB • Modified 2026-12-03</div>
+            <div class="flex flex-wrap gap-2 pt-0.5">
+              <a href="https://docs.google.com/spreadsheets/d/14ADemcGKXbaezwJ4fzVV4xA_PdgbT-PxAFQk7BctCLk/edit?usp=drivesdk&ouid=112218509825508254294" target="_blank" rel="noopener noreferrer" class="text-emerald-300 font-semibold hover:underline">Google Sheet ↗</a>
+              <a href="https://docs.google.com/spreadsheets/d/14ADemcGKXbaezwJ4fzVV4xA_PdgbT-PxAFQk7BctCLk/export?format=xlsx" target="_blank" rel="noopener noreferrer" class="text-sky-200 font-semibold hover:underline">.xlsx ↓</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Global Filter Bar -->
+    <section class="bg-white rounded-2xl border border-slate-200 p-4 shadow-sm">
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-12 gap-3 items-end">
+        <div class="lg:col-span-3">
+          <label for="filter-module" class="block text-[11px] font-bold uppercase tracking-wider text-slate-500 mb-1">Operational Module</label>
+          <select id="filter-module" class="w-full rounded-xl border border-slate-300 px-3 py-2 text-xs sm:text-sm bg-white focus:outline-none focus:ring-2 focus:ring-[#1B365D]">
+            <option value="ALL">All 7 Operational Modules</option>
+          </select>
+        </div>
+        <div class="lg:col-span-3">
+          <span class="block text-[11px] font-bold uppercase tracking-wider text-slate-500 mb-1">Classification Status</span>
+          <div class="grid grid-cols-3 bg-slate-100 p-1 rounded-xl text-xs font-semibold">
+            <button type="button" data-status="ALL" class="status-btn py-1.5 rounded-lg bg-[#1B365D] text-white transition-colors">All</button>
+            <button type="button" data-status="Completed" class="status-btn py-1.5 rounded-lg text-slate-600 hover:text-slate-900 transition-colors">Completed</button>
+            <button type="button" data-status="Pending" class="status-btn py-1.5 rounded-lg text-slate-600 hover:text-slate-900 transition-colors">Pending</button>
+          </div>
+        </div>
+        <div class="lg:col-span-2">
+          <label for="filter-year" class="block text-[11px] font-bold uppercase tracking-wider text-slate-500 mb-1">Year / Period</label>
+          <select id="filter-year" class="w-full rounded-xl border border-slate-300 px-3 py-2 text-xs sm:text-sm bg-white focus:outline-none focus:ring-2 focus:ring-[#1B365D]">
+            <option value="ALL">All Years</option>
+          </select>
+        </div>
+        <div class="lg:col-span-3">
+          <label for="filter-search" class="block text-[11px] font-bold uppercase tracking-wider text-slate-500 mb-1">Search Metadata</label>
+          <input id="filter-search" type="text" placeholder="Search title, ID, type, org..." class="w-full rounded-xl border border-slate-300 px-3 py-2 text-xs sm:text-sm focus:outline-none focus:ring-2 focus:ring-[#1B365D]" />
+        </div>
+        <div class="lg:col-span-1">
+          <button id="reset-filters-btn" type="button" class="w-full py-2 px-3 rounded-xl border border-slate-300 hover:bg-slate-100 text-xs font-semibold text-slate-700 transition-colors">
+            Reset
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5 Dynamic KPI Cards -->
+    <section class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-3 sm:gap-4">
+      <div class="bg-white rounded-2xl border border-slate-200 p-4 shadow-sm">
+        <div class="text-[11px] font-bold uppercase tracking-wider text-slate-500">Filtered Records</div>
+        <div id="kpi-total" class="text-2xl sm:text-3xl font-extrabold text-slate-900 mt-1">169</div>
+        <div class="text-xs text-slate-500 mt-0.5">Active view count</div>
+      </div>
+      <div class="bg-white rounded-2xl border border-emerald-200 p-4 shadow-sm">
+        <div class="text-[11px] font-bold uppercase tracking-wider text-emerald-700">Completed</div>
+        <div id="kpi-completed" class="text-2xl sm:text-3xl font-extrabold text-emerald-600 mt-1">120</div>
+        <div class="text-xs text-slate-500 mt-0.5">Verified &amp; ready</div>
+      </div>
+      <div class="bg-white rounded-2xl border border-amber-200 p-4 shadow-sm">
+        <div class="text-[11px] font-bold uppercase tracking-wider text-amber-700">Pending</div>
+        <div id="kpi-pending" class="text-2xl sm:text-3xl font-extrabold text-amber-600 mt-1">49</div>
+        <div class="text-xs text-slate-500 mt-0.5">In pipeline / draft</div>
+      </div>
+      <div class="bg-white rounded-2xl border border-slate-200 p-4 shadow-sm">
+        <div class="text-[11px] font-bold uppercase tracking-wider text-[#1B365D]">Readiness Rate</div>
+        <div id="kpi-readiness" class="text-2xl sm:text-3xl font-extrabold text-[#1B365D] mt-1">71.0%</div>
+        <div class="text-xs text-slate-500 mt-0.5">Completed / Total</div>
+      </div>
+      <div class="col-span-2 sm:col-span-1 bg-white rounded-2xl border border-indigo-200 p-4 shadow-sm">
+        <div class="text-[11px] font-bold uppercase tracking-wider text-indigo-700">ORCID Linked</div>
+        <div id="kpi-orcid" class="text-2xl sm:text-3xl font-extrabold text-indigo-600 mt-1">21</div>
+        <div class="text-xs text-slate-500 mt-0.5">Synced or eligible</div>
+      </div>
+    </section>
+
+    <!-- 2x2 Chart.js Analytics Grid -->
+    <section class="grid lg:grid-cols-2 gap-6">
+      <div class="bg-white rounded-2xl border border-slate-200 p-5 shadow-sm">
+        <div class="mb-3">
+          <h2 class="font-bold text-slate-900 text-sm sm:text-base">Module Readiness Breakdown</h2>
+          <p class="text-xs text-slate-500">Completed vs. Pending records across operational tabs</p>
+        </div>
+        <div class="relative h-72">
+          <canvas id="moduleChart"></canvas>
+        </div>
+      </div>
+
+      <div class="bg-white rounded-2xl border border-slate-200 p-5 shadow-sm">
+        <div class="mb-3">
+          <h2 class="font-bold text-slate-900 text-sm sm:text-base">Temporal Activity Timeline</h2>
+          <p class="text-xs text-slate-500">Distribution of records by year and ongoing status</p>
+        </div>
+        <div class="relative h-72">
+          <canvas id="yearChart"></canvas>
+        </div>
+      </div>
+
+      <div class="bg-white rounded-2xl border border-slate-200 p-5 shadow-sm">
+        <div class="mb-3">
+          <h2 class="font-bold text-slate-900 text-sm sm:text-base">Top Research &amp; Credential Types</h2>
+          <p class="text-xs text-slate-500">Most frequent output and credential categories in current filter</p>
+        </div>
+        <div class="relative h-72">
+          <canvas id="typeChart"></canvas>
+        </div>
+      </div>
+
+      <div class="bg-white rounded-2xl border border-slate-200 p-5 shadow-sm">
+        <div class="mb-3">
+          <h2 class="font-bold text-slate-900 text-sm sm:text-base">ORCID Sync &amp; Eligibility Status</h2>
+          <p class="text-xs text-slate-500">Synced vs. pending-sync coverage across scholarly records</p>
+        </div>
+        <div class="relative h-72">
+          <canvas id="orcidChart"></canvas>
+        </div>
+      </div>
+    </section>
+
+    <!-- Immediate Action Matrix -->
+    <section class="bg-white rounded-2xl border border-slate-200 p-5 shadow-sm">
+      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-4">
+        <div>
+          <h2 class="font-bold text-slate-900 text-base">Immediate Submission &amp; Pipeline Action Matrix</h2>
+          <p class="text-xs text-slate-500">Priority P1–P3 tasks extracted from the Summary cockpit</p>
+        </div>
+        <span class="text-xs font-semibold px-2.5 py-1 rounded-full bg-amber-50 text-amber-800 border border-amber-200 self-start sm:self-auto">7 Priority Items</span>
+      </div>
+      <div class="overflow-x-auto">
+        <table class="w-full text-left border-collapse text-xs sm:text-sm">
+          <thead>
+            <tr class="border-b border-slate-200 text-[11px] uppercase tracking-wider text-slate-500">
+              <th class="py-2.5 pr-3">Priority</th>
+              <th class="py-2.5 pr-3">Component</th>
+              <th class="py-2.5 pr-3">Target Activity / Work</th>
+              <th class="py-2.5 pr-3">Required Action &amp; Evidence</th>
+              <th class="py-2.5">State</th>
+            </tr>
+          </thead>
+          <tbody id="actions-tbody" class="divide-y divide-slate-100"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- Metadata Records Explorer -->
+    <section class="bg-white rounded-2xl border border-slate-200 p-5 shadow-sm space-y-4">
+      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+        <div>
+          <h2 class="font-bold text-slate-900 text-base">Metadata Records Explorer</h2>
+          <p id="table-count-label" class="text-xs text-slate-500">Showing 169 matching records</p>
+        </div>
+        <div class="flex items-center gap-2">
+          <button id="prev-page-btn" type="button" class="px-3 py-1.5 rounded-lg border border-slate-300 text-xs font-semibold text-slate-700 hover:bg-slate-100 disabled:opacity-40">Prev</button>
+          <span id="page-indicator" class="text-xs font-semibold text-slate-600">Page 1 of 7</span>
+          <button id="next-page-btn" type="button" class="px-3 py-1.5 rounded-lg border border-slate-300 text-xs font-semibold text-slate-700 hover:bg-slate-100 disabled:opacity-40">Next</button>
+        </div>
+      </div>
+
+      <div class="overflow-x-auto">
+        <table class="w-full text-left border-collapse text-xs">
+          <thead>
+            <tr class="border-b border-slate-200 text-[11px] uppercase tracking-wider text-slate-500">
+              <th class="py-2.5 pr-3">ID</th>
+              <th class="py-2.5 pr-3">Module</th>
+              <th class="py-2.5 pr-3">Title / Activity</th>
+              <th class="py-2.5 pr-3">Type</th>
+              <th class="py-2.5 pr-3">Year</th>
+              <th class="py-2.5 pr-3">Status</th>
+              <th class="py-2.5 pr-3">ORCID</th>
+              <th class="py-2.5">Next Action</th>
+            </tr>
+          </thead>
+          <tbody id="records-tbody" class="divide-y divide-slate-100"></tbody>
+        </table>
+      </div>
+    </section>
+
+  </main>
+
+  <div id="toast" class="fixed bottom-5 right-5 z-50 hidden bg-slate-900 text-white text-xs font-semibold px-4 py-3 rounded-xl shadow-xl border border-slate-700"></div>
+
+  <script>
+    const DASHBOARD_DATA = {"records": [{"id": "PROF-01", "module": "Researcher Profile URLs", "title": "ORCID", "type": "Academic Registry", "status": "Completed", "year": "Ongoing / Active", "orcid": "N/A", "org": "ORCID", "next": "Ready for submission"}, {"id": "PROF-02", "module": "Researcher Profile URLs", "title": "Google Scholar", "type": "Academic Registry", "status": "Completed", "year": "Ongoing / Active", "orcid": "N/A", "org": "Google Scholar", "next": "Ready for submission"}, {"id": "PROF-03", "module": "Researcher Profile URLs", "title": "ResearchGate", "type": "Academic Registry", "status": "Completed", "year": "Ongoing / Active", "orcid": "N/A", "org": "ResearchGate", "next": "Ready for submission"}, {"id": "PROF-04", "module": "Researcher Profile URLs", "title": "HAL Open Archive", "type": "Preprint / Repository", "status": "Completed", "year": "Ongoing / Active", "orcid": "N/A", "org": "HAL Open Archive", "next": "Ready for submission"}, {"id": "PROF-05", "module": "Researcher Profile URLs", "title": "alphaXiv", "type": "Preprint / Repository", "status": "Completed", "year": "Ongoing / Active", "orcid": "N/A", "org": "alphaXiv", "next": "Ready for submission"}, {"id": "PROF-06", "module": "Researcher Profile URLs", "title": "LinkedIn", "type": "Social/Networking", "status": "Completed", "year": "Ongoing / Active", "orcid": "N/A", "org": "LinkedIn", "next": "Ready for submission"}, {"id": "PROF-07", "module": "Researcher Profile URLs", "title": "GitHub", "type": "Code & Portfolio", "status": "Completed", "year": "Ongoing / Active", "orcid": "N/A", "org": "GitHub", "next": "Ready for submission"}, {"id": "PROF-08", "module": "Researcher Profile URLs", "title": "GitHub Pages Portfolio", "type": "Code & Portfolio", "status": "Completed", "year": "Ongoing / Active", "orcid": "N/A", "org": "GitHub Pages Portfolio", "next": "Ready for submission"}, {"id": "PROF-09", "module": "Researcher Profile URLs", "title": "Carrd Bio Page", "type": "Code & Portfolio", "status": "Completed", "year": "Ongoing / Active", "orcid": "N/A", "org": "Carrd Bio Page", "next": "Ready for submission"}, {"id": "PROF-10", "module": "Researcher Profile URLs", "title": "Amazon Author Page", "type": "Publishing", "status": "Completed", "year": "Ongoing / Active", "orcid": "N/A", "org": "Amazon Author Page", "next": "Ready for submission"}, {"id": "PROF-11", "module": "Researcher Profile URLs", "title": "Web of Science / Publons", "type": "Academic Registry", "status": "Completed", "year": "Ongoing / Active", "orcid": "N/A", "org": "Web of Science / Publons", "next": "Ready for submission"}, {"id": "PROF-12", "module": "Researcher Profile URLs", "title": "SciProfiles", "type": "Academic Registry", "status": "Pending", "year": "Ongoing / Active", "orcid": "N/A", "org": "SciProfiles", "next": "Confirm 48 imported works on SciProfiles"}, {"id": "PROF-13", "module": "Researcher Profile URLs", "title": "Scopus Author Profile", "type": "Academic Registry", "status": "Pending", "year": "Ongoing / Active", "orcid": "N/A", "org": "Scopus Author Profile", "next": "Locate & add Scopus Author URL"}, {"id": "PROF-14", "module": "Researcher Profile URLs", "title": "IEEE Xplore Author Profile", "type": "Academic Registry", "status": "Pending", "year": "Ongoing / Active", "orcid": "N/A", "org": "IEEE Xplore Author Profile", "next": "Add IEEE Xplore URL once indexed"}, {"id": "PROF-15", "module": "Researcher Profile URLs", "title": "dblp", "type": "Academic Registry", "status": "Pending", "year": "Ongoing / Active", "orcid": "N/A", "org": "dblp", "next": "Locate & add dblp URL"}, {"id": "PROF-16", "module": "Researcher Profile URLs", "title": "Zenodo Profile", "type": "Preprint / Repository", "status": "Pending", "year": "Ongoing / Active", "orcid": "N/A", "org": "Zenodo Profile", "next": "Add Zenodo author/community profile URL"}, {"id": "AUTH-01", "module": "Authoring", "title": "Human 2.0: The AI-Powered Evolution of Mind, Body, and Society", "type": "Book", "status": "Completed", "year": "2025", "orcid": "Yes (Verify)", "org": "Self-Published (ISBN: 9798317315955)", "next": "Ready for submission"}, {"id": "AUTH-02", "module": "Authoring", "title": "Prompt Engineering: From Prompt to Projects", "type": "Book", "status": "Completed", "year": "2025", "orcid": "Yes (Verify)", "org": "Amazon / Self-Published", "next": "Ready for submission"}, {"id": "AUTH-03", "module": "Authoring", "title": "Agentic AI: Understanding and Building Autonomous Intelligent Systems", "type": "Book", "status": "Completed", "year": "2024", "orcid": "No", "org": "Amazon / Self-Published", "next": "Ready for submission"}, {"id": "AUTH-04", "module": "Authoring", "title": "UGC-NET Prep Guide: Paper 1", "type": "Book", "status": "Completed", "year": "2024", "orcid": "No", "org": "Amazon / Self-Published (ISBN: 9798281846868)", "next": "Ready for submission"}, {"id": "AUTH-05", "module": "Authoring", "title": "Integrating Proximal Policy Optimization with Physically Realistic Simulation for Robust Autonomous Underwater Vehicle Control", "type": "Journal Article", "status": "Completed", "year": "2026", "orcid": "Yes", "org": "Gazi University Journal of Science (GUJSA)", "next": "Ready for submission"}, {"id": "AUTH-06", "module": "Authoring", "title": "Ainthropology: Evolution of Homo Sapiens to Technosapiens—Integration of AI Education by Educators", "type": "Book Chapter", "status": "Pending", "year": "2026", "orcid": "No", "org": "Unsubmitted Draft (Chapter 13)", "next": "Finalize chapter & submit to target volume"}, {"id": "AUTH-07", "module": "Authoring", "title": "Zenodo Preprints Bundle (24DSC22_R, 24DSC26_R, 2.docx.pdf, PBSC-SRS-151)", "type": "Preprint", "status": "Pending", "year": "2026", "orcid": "No", "org": "Zenodo / Target Journals", "next": "Select target no-APC journals & submit"}, {"id": "AUTH-08", "module": "Authoring", "title": "Artificial Intelligence in Biomedical Research: Innovations, Applications, and Future Perspectives", "type": "Book", "status": "Completed", "year": "2025", "orcid": "No", "org": "Self-Published (ISBN: 9798280050693)", "next": "Ready for submission"}, {"id": "AUTH-09", "module": "Authoring", "title": "AI in Commerce", "type": "Book", "status": "Completed", "year": "Unspecified", "orcid": "No", "org": "Amazon / Self-Published", "next": "Ready for submission"}, {"id": "AUTH-10", "module": "Authoring", "title": "AI in E-Commerce", "type": "Book", "status": "Completed", "year": "Unspecified", "orcid": "No", "org": "Amazon / Self-Published", "next": "Ready for submission"}, {"id": "AUTH-11", "module": "Authoring", "title": "The Art of No-Code Development", "type": "Book", "status": "Completed", "year": "Unspecified", "orcid": "No", "org": "Amazon / Self-Published", "next": "Ready for submission"}, {"id": "AUTH-12", "module": "Authoring", "title": "Digital Marketing Fundamentals - Let World Know Us", "type": "Book", "status": "Completed", "year": "Unspecified", "orcid": "No", "org": "Self-Published", "next": "Ready for submission"}, {"id": "AUTH-13", "module": "Authoring", "title": "P1: Decentralized On-Device SLMs", "type": "Journal Article", "status": "Pending", "year": "Unspecified", "orcid": "No", "org": "Target: Journal of Machine Learning Research (JMLR)", "next": "Complete draft & run edge benchmarks"}, {"id": "AUTH-14", "module": "Authoring", "title": "P2: RAG-Driven Adaptive Fraud Detection in Real-Time Banking Streams", "type": "Journal Article", "status": "Pending", "year": "Unspecified", "orcid": "No", "org": "Target: Journal of Artificial Intelligence Research (JAIR)", "next": "Complete benchmarking & submit"}, {"id": "AUTH-15", "module": "Authoring", "title": "P3: Multimodal Deep Learning for Diagnostic Screening", "type": "Journal Article", "status": "Pending", "year": "Unspecified", "orcid": "No", "org": "Target: Journal of Biomedical Informatics", "next": "Complete manuscript draft"}, {"id": "AUTH-16", "module": "Authoring", "title": "P4: Swarm Intelligence for Edge-IoT Consensus", "type": "Journal Article", "status": "Pending", "year": "Unspecified", "orcid": "No", "org": "Target: Scalable Computing: Practice and Experience (SCPE)", "next": "Finalize submission to SCPE"}, {"id": "AUTH-17", "module": "Authoring", "title": "P5: Multi-Agent Automated Code Synthesis & Test Case Generation", "type": "Journal Article", "status": "Pending", "year": "Unspecified", "orcid": "No", "org": "Target: Journal of Software: Evolution and Process", "next": "Complete manuscript draft"}, {"id": "AUTH-18", "module": "Authoring", "title": "P6: Adaptive Multilingual AI Voice Tutors with Low-Resource Dialects", "type": "Journal Article", "status": "Pending", "year": "Unspecified", "orcid": "No", "org": "Target: Education and Information Technologies", "next": "Complete benchmarking & draft"}, {"id": "AUTH-19", "module": "Authoring", "title": "P7: Energy-Aware Federated Sensor Routing", "type": "Journal Article", "status": "Pending", "year": "Unspecified", "orcid": "No", "org": "Target: International Journal of Distributed Sensor Networks", "next": "Submit to target no-APC journal"}, {"id": "AUTH-20", "module": "Authoring", "title": "P8: Quantum-Resistant Cryptographic Verification in Microservices", "type": "Journal Article", "status": "Pending", "year": "Unspecified", "orcid": "No", "org": "Target: ACM Transactions on Quantum Computing", "next": "Complete manuscript draft"}, {"id": "COAUTH-01", "module": "Co-Authoring", "title": "The Alchemist Mechanism of Thought: Epistemic Transparency, Conceptual Blending, and Moral Accountability in Local-First Artificial Intelligence (Samvit v1.0.0)", "type": "Journal Article", "status": "Completed", "year": "2026", "orcid": "Yes (Verify)", "org": "Critical Reflections: Journal for Philosophy and Social Sciences", "next": "Review typeset proofs when received"}, {"id": "COAUTH-02", "module": "Co-Authoring", "title": "The Role of Explainable AI in Criminal Investigations: Unveiling the Black Box for Justice", "type": "Conference Paper", "status": "Completed", "year": "2024", "orcid": "Yes", "org": "Andhra Loyola College National Conference", "next": "Ready for submission"}, {"id": "COAUTH-03", "module": "Co-Authoring", "title": "An Impact of Data Mining in Strategic Decision Making in Large Enterprises", "type": "Conference Paper", "status": "Completed", "year": "2024", "orcid": "No", "org": "CSEAi 2024", "next": "Ready for submission"}, {"id": "COAUTH-04", "module": "Co-Authoring", "title": "Real-Time Cross-Lingual Fake News Detection Using Sense Embeddings", "type": "Conference Paper", "status": "Completed", "year": "2024", "orcid": "No", "org": "CSEAi 2024", "next": "Ready for submission"}, {"id": "COAUTH-05", "module": "Co-Authoring", "title": "Local Large Language Models", "type": "Conference Paper", "status": "Completed", "year": "2024", "orcid": "No", "org": "ICRICT-2024", "next": "Ready for submission"}, {"id": "COAUTH-06", "module": "Co-Authoring", "title": "Frontiers of Innovation in Deep Learning", "type": "Conference Paper", "status": "Completed", "year": "2024", "orcid": "No", "org": "ICRICT-2024", "next": "Ready for submission"}, {"id": "COAUTH-07", "module": "Co-Authoring", "title": "An Analysis of Intrusion Detection and Prevention Systems in the Healthcare Sector", "type": "Conference Paper", "status": "Completed", "year": "2024", "orcid": "No", "org": "ICRICT-2024", "next": "Ready for submission"}, {"id": "COAUTH-08", "module": "Co-Authoring", "title": "A Review on Machine Learning Approach for Tracking and Predicting Student Performance", "type": "Research Proposal / Paper", "status": "Completed", "year": "2025", "orcid": "Yes", "org": "RK College of Engineering / ResearchGate", "next": "Ready for submission"}, {"id": "COAUTH-09", "module": "Co-Authoring", "title": "Artificial Intelligence: Intellect Born from Intelligence", "type": "Book", "status": "Completed", "year": "2025", "orcid": "No", "org": "K.B.N. Publications", "next": "Ready for submission"}, {"id": "COAUTH-10", "module": "Co-Authoring", "title": "AI-Powered Device for Network Threat Detection", "type": "Patent", "status": "Completed", "year": "2024", "orcid": "No", "org": "Indian Patent Office", "next": "Ready for submission"}, {"id": "COAUTH-11", "module": "Co-Authoring", "title": "Collabuild: An Intelligent Multi-Agent Framework for Research Paper–to–Software Requirements Specification Generations", "type": "Journal Article", "status": "Pending", "year": "2026", "orcid": "Yes", "org": "Journal of Artificial Intelligence and Capsule Networks (JAICN) - ID: 26-AICN-025", "next": "Await JAICN final editorial decision"}, {"id": "COAUTH-12", "module": "Co-Authoring", "title": "Intelligent Cryptocurrency Trading System Using Machine Learning: A RandomForest-Based Adaptive Signal Generation Approach with Real-Time Risk Management", "type": "Journal Article", "status": "Pending", "year": "2026", "orcid": "Yes", "org": "JAFESS - ID: JAFESS-26026", "next": "Await JAFESS peer-review outcome"}, {"id": "COAUTH-13", "module": "Co-Authoring", "title": "Fitscout: A Retrieval-Augmented Generation Based AI Platform for Intelligent Candidate Screening and Ranking", "type": "Journal Article", "status": "Pending", "year": "2026", "orcid": "Yes", "org": "CMD Journal for Management and Social Research (CJMSR)", "next": "Await CJMSR peer-review outcome"}, {"id": "COAUTH-14", "module": "Co-Authoring", "title": "SqlLocal-Reasoning: Offline Speculative-Decoding Text-to-SQL with a Queryable Data Platform", "type": "Journal Article", "status": "Pending", "year": "2026", "orcid": "No", "org": "SVT Transactions on Engineering, Technology, and Applied Sciences (SVT-TETAS)", "next": "Await SVT-TETAS decision"}, {"id": "COAUTH-15", "module": "Co-Authoring", "title": "Intelligent Communication and Engagement Prediction Platform Using Machine Learning and Large Language Models", "type": "Journal Article", "status": "Pending", "year": "2026", "orcid": "No", "org": "Journal of Technological Science & Engineering (JTSE)", "next": "Await JTSE editorial acknowledgment"}, {"id": "COAUTH-16", "module": "Co-Authoring", "title": "Duet: Agentic AI and the Construction of Parallel Consciousness", "type": "Journal Article", "status": "Pending", "year": "2026", "orcid": "Yes", "org": "International Journal of Knowledge and Research (IJKR)", "next": "Await IJKR editorial response"}, {"id": "COAUTH-17", "module": "Co-Authoring", "title": "neural-harness: A Human-Voiced Dual-Lens Validation Engine for Measuring Information Handling and Neural Synthesis Accuracy", "type": "Journal Article", "status": "Pending", "year": "2026", "orcid": "No", "org": "QIS Journal: Quality, Innovation & Sustainability", "next": "Await QIS peer review decision"}, {"id": "COAUTH-18", "module": "Co-Authoring", "title": "S-AI v6.1: A Security-Hardened Synthetic Executive for Policy-Gated Multi-Agent Autonomy with Automated Readiness Evidence", "type": "Journal Article", "status": "Pending", "year": "2026", "orcid": "No", "org": "IJAIQT", "next": "Await IJAIQT editorial response"}, {"id": "COAUTH-19", "module": "Co-Authoring", "title": "Compliance Assessor: A Local-First Hybrid Intelligence Framework for Cross-Border RBI Purpose Code Classification and Automated Invoicing", "type": "Journal Article", "status": "Pending", "year": "2026", "orcid": "No", "org": "Target: IEEE / No-APC Venue", "next": "Select target no-APC venue & submit"}, {"id": "COAUTH-20", "module": "Co-Authoring", "title": "Automated Fraud Detection in Transaction Data", "type": "Journal Article", "status": "Pending", "year": "2026", "orcid": "No", "org": "IJAIQT", "next": "Await IJAIQT decision (15-30 days)"}, {"id": "REV-01", "module": "Review States", "title": "IGI Global Book Chapter Peer Review #1 (AI Education Strategies for Future-Proofing Curriculum Design)", "type": "Book Chapter", "status": "Completed", "year": "2025", "orcid": "Yes (Synced 2025-12-06)", "org": "IGI Global", "next": "Ready for submission"}, {"id": "REV-02", "module": "Review States", "title": "IGI Global Book Chapter Peer Review #2 (AI Education Strategies for Future-Proofing Curriculum Design)", "type": "Book Chapter", "status": "Completed", "year": "2025", "orcid": "Yes (Synced 2025-12-06)", "org": "IGI Global", "next": "Ready for submission"}, {"id": "REV-03", "module": "Review States", "title": "IJCINI Peer Review #1 (International Journal of Cognitive Informatics & Natural Intelligence)", "type": "Journal Article", "status": "Completed", "year": "2026", "orcid": "Yes (Synced 2026-09-30)", "org": "IGI Global / IJCINI", "next": "Ready for submission"}, {"id": "REV-04", "module": "Review States", "title": "IJCINI Peer Review #2 (International Journal of Cognitive Informatics & Natural Intelligence)", "type": "Journal Article", "status": "Completed", "year": "2026", "orcid": "Yes (Synced 2026-09-30)", "org": "IGI Global / IJCINI", "next": "Ready for submission"}, {"id": "REV-05", "module": "Review States", "title": "NEMBO: Hybrid EfficientNet-B0 and ViT Framework for Lemon Leaf Disease Detection", "type": "Journal Article", "status": "Completed", "year": "2026", "orcid": "Yes (To Sync)", "org": "DergiPark (Journal of AI)", "next": "Sync to ORCID Peer Review"}, {"id": "REV-06", "module": "Review States", "title": "SAMYRAD 2026 - 401 (SP019): Teaching with Generative AI (Carola Hernandez)", "type": "Conference Paper", "status": "Completed", "year": "2026", "orcid": "Yes (To Sync)", "org": "SAMYRAD 2026", "next": "Sync to ORCID Peer Review"}, {"id": "REV-07", "module": "Review States", "title": "SAMYRAD 2026 - 405 (VP029): The Illusion of Prompting (Kiran Qasim Ali)", "type": "Conference Paper", "status": "Completed", "year": "2026", "orcid": "Yes (To Sync)", "org": "SAMYRAD 2026", "next": "Sync to ORCID Peer Review"}, {"id": "REV-08", "module": "Review States", "title": "SAMYRAD 2026 - 406 (VP057): From AI Adoption to AI Pedagogical Transformation (Fatiha Bazouche)", "type": "Conference Paper", "status": "Completed", "year": "2026", "orcid": "Yes (To Sync)", "org": "SAMYRAD 2026", "next": "Sync to ORCID Peer Review"}, {"id": "REV-09", "module": "Review States", "title": "ESCI 2027 IEEE Conference Peer Reviews (6 Assigned Papers)", "type": "Conference Paper", "status": "Completed", "year": "2026", "orcid": "Yes (To Sync)", "org": "IEEE / ESCI 2027 (Microsoft CMT)", "next": "Sync to ORCID Peer Review"}, {"id": "REV-10", "module": "Review States", "title": "Editorial Board Member - IJARCSAEAAO", "type": "Journal Editorial Service", "status": "Completed", "year": "Ongoing / Active", "orcid": "N/A", "org": "IJARCSAEAAO", "next": "Ready for submission"}, {"id": "REV-11", "module": "Review States", "title": "The Alchemist Mechanism of Thought (Samvit)", "type": "Journal Article", "status": "Completed", "year": "2026", "orcid": "N/A", "org": "Critical Reflections: Journal for Philosophy and Social Sciences", "next": "Await typeset proofs"}, {"id": "REV-12", "module": "Review States", "title": "Leveraging Consciousness-Based Chatbots to Support Students Through Loss and Trauma", "type": "Book Chapter", "status": "Completed", "year": "2025", "orcid": "No", "org": "IGI Global", "next": "Closed"}, {"id": "REV-13", "module": "Review States", "title": "Collabuild (Earlier Submissions: GJES)", "type": "Journal Article", "status": "Completed", "year": "2026", "orcid": "No", "org": "Gazi Journal of Engineering Sciences", "next": "Closed"}, {"id": "REV-14", "module": "Review States", "title": "Samvit (Earlier Submission: IRO JAICN)", "type": "Journal Article", "status": "Completed", "year": "2026", "orcid": "No", "org": "IRO Journals (JAICN)", "next": "Closed"}, {"id": "REV-15", "module": "Review States", "title": "FXAIDS 2027 Reviewer Invitations (Track 05, Track 06 & General)", "type": "Conference Paper", "status": "Pending", "year": "2026", "orcid": "Yes (Once Completed)", "org": "IIT Roorkee / Microsoft CMT", "next": "Verify CMT assignment & complete reviews"}, {"id": "REV-16", "module": "Review States", "title": "IJEMSS Reviewer Shortlist", "type": "Journal Reviewer Onboarding", "status": "Pending", "year": "2026", "orcid": "N/A", "org": "IJEMSS (ijemss.com)", "next": "Decide whether to proceed"}, {"id": "REV-17", "module": "Review States", "title": "Remaining IGI Global (4) & DergiPark (1) Reviews", "type": "Journal / Book Chapter", "status": "Pending", "year": "2026", "orcid": "Yes", "org": "IGI Global & DergiPark", "next": "Log remaining 4 IGI Global & 1 DergiPark review IDs"}, {"id": "REV-18", "module": "Review States", "title": "Collabuild (26-AICN-025)", "type": "Journal Article", "status": "Pending", "year": "2026", "orcid": "N/A", "org": "JAICN (IRO Journals)", "next": "Await final decision"}, {"id": "REV-19", "module": "Review States", "title": "CryptoBazaar (JAFESS-26026)", "type": "Journal Article", "status": "Pending", "year": "2026", "orcid": "N/A", "org": "JAFESS", "next": "Await peer review"}, {"id": "REV-20", "module": "Review States", "title": "Fitscout", "type": "Journal Article", "status": "Pending", "year": "2026", "orcid": "N/A", "org": "CJMSR", "next": "Await peer review"}, {"id": "REV-21", "module": "Review States", "title": "SqlLocal-Reasoning", "type": "Journal Article", "status": "Pending", "year": "2026", "orcid": "N/A", "org": "SVT-TETAS", "next": "Await decision"}, {"id": "REV-22", "module": "Review States", "title": "neural-harness", "type": "Journal Article", "status": "Pending", "year": "2026", "orcid": "N/A", "org": "QIS Journal", "next": "Await QIS review (30-45 days)"}, {"id": "REV-23", "module": "Review States", "title": "Duet", "type": "Journal Article", "status": "Pending", "year": "2026", "orcid": "N/A", "org": "IJKR", "next": "Await decision"}, {"id": "REV-24", "module": "Review States", "title": "S-AI v6.1", "type": "Journal Article", "status": "Pending", "year": "2026", "orcid": "N/A", "org": "IJAIQT", "next": "Await decision"}, {"id": "REV-25", "module": "Review States", "title": "Intelligent Communication & Engagement Prediction Platform", "type": "Journal Article", "status": "Pending", "year": "2026", "orcid": "N/A", "org": "JTSE (RSE Press)", "next": "Await acknowledgment"}, {"id": "REV-26", "module": "Review States", "title": "Role of AI in App Development", "type": "Book Chapter", "status": "Pending", "year": "2025", "orcid": "N/A", "org": "ACT Academy", "next": "Write & submit full paper if still open"}, {"id": "REV-27", "module": "Review States", "title": "Automated Fraud Detection in Transaction Data (SUB-05)", "type": "Journal Article", "status": "Pending", "year": "2026", "orcid": "N/A", "org": "IJAIQT", "next": "Await IJAIQT editorial decision"}, {"id": "ACT-01", "module": "Training, Memberships & Certs", "title": "IAENG Professional Membership", "type": "Professional Membership", "status": "Completed", "year": "Ongoing / Active", "orcid": "N/A", "org": "International Association of Engineers (IAENG)", "next": "Ready for submission"}, {"id": "ACT-02", "module": "Training, Memberships & Certs", "title": "ISC2 Membership", "type": "Professional Membership", "status": "Completed", "year": "Ongoing / Active", "orcid": "N/A", "org": "ISC2 (Cybersecurity)", "next": "Ready for submission"}, {"id": "ACT-03", "module": "Training, Memberships & Certs", "title": "IFERP Professional Membership", "type": "Professional Membership", "status": "Completed", "year": "Ongoing / Active", "orcid": "N/A", "org": "Institute for Engineering Research and Publication (IFERP)", "next": "Ready for submission"}, {"id": "ACT-04", "module": "Training, Memberships & Certs", "title": "NCCRP Membership", "type": "Professional Membership", "status": "Completed", "year": "Ongoing / Active", "orcid": "N/A", "org": "NCCRP", "next": "Ready for submission"}, {"id": "ACT-05", "module": "Training, Memberships & Certs", "title": "NITTSD Membership", "type": "Professional Membership", "status": "Completed", "year": "Ongoing / Active", "orcid": "N/A", "org": "NITTSD", "next": "Ready for submission"}, {"id": "ACT-06", "module": "Training, Memberships & Certs", "title": "Research Design Certificate of Excellence", "type": "Research Certification", "status": "Completed", "year": "2025", "orcid": "N/A", "org": "Elsevier Researcher Academy", "next": "Ready for submission"}, {"id": "ACT-07", "module": "Training, Memberships & Certs", "title": "Integrating Sex, Gender & Intersectional Analysis into Research", "type": "Research Certification", "status": "Completed", "year": "2025", "orcid": "N/A", "org": "Elsevier Researcher Academy", "next": "Ready for submission"}, {"id": "ACT-08", "module": "Training, Memberships & Certs", "title": "How to Identify Research Gaps", "type": "Research Certification", "status": "Completed", "year": "2025", "orcid": "N/A", "org": "Elsevier Researcher Academy", "next": "Ready for submission"}, {"id": "ACT-09", "module": "Training, Memberships & Certs", "title": "Gen AI Use in the Research Workflow", "type": "Research Certification", "status": "Completed", "year": "2025", "orcid": "N/A", "org": "Elsevier Researcher Academy", "next": "Ready for submission"}, {"id": "ACT-10", "module": "Training, Memberships & Certs", "title": "Qualitative Research Made Practical Workshop", "type": "FDP / Workshop", "status": "Completed", "year": "2026", "orcid": "N/A", "org": "ISRTP", "next": "Ready for submission"}, {"id": "ACT-11", "module": "Training, Memberships & Certs", "title": "AI Fundamentals FDP", "type": "FDP / Workshop", "status": "Pending", "year": "2026", "orcid": "N/A", "org": "MNIT Jaipur, RUSA, SVU Tirupati & APSCHE", "next": "Complete attendance & final quiz"}, {"id": "ACT-12", "module": "Training, Memberships & Certs", "title": "Student Capstone Mentorship & Technical Training", "type": "Mentorship", "status": "Completed", "year": "Unspecified", "orcid": "N/A", "org": "K.B.N. College & P.B. Siddhartha College", "next": "Ready for submission"}, {"id": "CRED-01", "module": "Credentials, Badges & MOOCs", "title": "Global MOOC on the Ethics of AI", "type": "Certificate", "status": "Completed", "year": "2026", "orcid": "N/A", "org": "Coursera / UNESCO & LG AI Research", "next": "Add to LinkedIn & ORCID"}, {"id": "CRED-02", "module": "Credentials, Badges & MOOCs", "title": "AI, Agents, LLMs, Prompting and More: An Overview", "type": "Certificate", "status": "Completed", "year": "2026", "orcid": "N/A", "org": "Canvas Network / University of South Florida", "next": "Ready for submission"}, {"id": "CRED-03", "module": "Credentials, Badges & MOOCs", "title": "SkillQuest - Generative AI Literacy", "type": "Certificate", "status": "Completed", "year": "2026", "orcid": "N/A", "org": "SkillUP by Simplilearn / FlexiQuiz", "next": "Ready for submission"}, {"id": "CRED-04", "module": "Credentials, Badges & MOOCs", "title": "Converting Campuses into Industry 5.0-Ready Institutions", "type": "Workshop / FDP", "status": "Completed", "year": "2026", "orcid": "N/A", "org": "TCS iON", "next": "Ready for submission"}, {"id": "CRED-05", "module": "Credentials, Badges & MOOCs", "title": "Claude AI Mastermind (Generative AI Mastermind)", "type": "Workshop / FDP", "status": "Completed", "year": "2026", "orcid": "N/A", "org": "Outskill (Vaibhav Sisinty)", "next": "Ready for submission"}, {"id": "CRED-06", "module": "Credentials, Badges & MOOCs", "title": "AI in Pharma: Transforming Life Sciences Through Technology", "type": "Certificate", "status": "Completed", "year": "2026", "orcid": "N/A", "org": "LSSSDC / Skill India / NCVET", "next": "5 Hours (0.15 Credits); NSQF Level 5"}, {"id": "CRED-07", "module": "Credentials, Badges & MOOCs", "title": "Create a Lead Generation Messenger Chatbot using Chatfuel", "type": "Guided Project", "status": "Completed", "year": "2026", "orcid": "N/A", "org": "Coursera", "next": "Verified Coursera credential"}, {"id": "CRED-08", "module": "Credentials, Badges & MOOCs", "title": "Create Your First Python Program From UST", "type": "Guided Project", "status": "Completed", "year": "2026", "orcid": "N/A", "org": "Coursera / UST", "next": "Ready for submission"}, {"id": "CRED-09", "module": "Credentials, Badges & MOOCs", "title": "100K Milestone Honor", "type": "Competition / Challenge", "status": "Completed", "year": "2026", "orcid": "N/A", "org": "CampusCrew", "next": "Ready for submission"}, {"id": "CRED-10", "module": "Credentials, Badges & MOOCs", "title": "AIQrew 2025", "type": "Competition / Challenge", "status": "Completed", "year": "2026", "orcid": "N/A", "org": "Unstop", "next": "Ready for submission"}, {"id": "CRED-11", "module": "Credentials, Badges & MOOCs", "title": "Google Gemini Write-off", "type": "Competition / Challenge", "status": "Completed", "year": "2026", "orcid": "N/A", "org": "Unstop", "next": "Ready for submission"}, {"id": "CRED-12", "module": "Credentials, Badges & MOOCs", "title": "Samsung Solve for Tomorrow", "type": "Competition / Challenge", "status": "Completed", "year": "2026", "orcid": "N/A", "org": "Samsung India", "next": "Ready for submission"}, {"id": "CRED-13", "module": "Credentials, Badges & MOOCs", "title": "AI Tools & Claude Workshop", "type": "Workshop / FDP", "status": "Completed", "year": "2026", "orcid": "N/A", "org": "Be10x", "next": "Ready for submission"}, {"id": "CRED-14", "module": "Credentials, Badges & MOOCs", "title": "Tata - GenAI Powered Data Analytics Job Simulation", "type": "Guided Project", "status": "Completed", "year": "2026", "orcid": "N/A", "org": "Forage / Tata", "next": "Ready for submission"}, {"id": "CRED-15", "module": "Credentials, Badges & MOOCs", "title": "Postman API Fundamentals Student Expert", "type": "Digital Badge", "status": "Completed", "year": "2024", "orcid": "N/A", "org": "Postman / Badgr", "next": "Ready for submission"}, {"id": "CRED-16", "module": "Credentials, Badges & MOOCs", "title": "Gemini Academy 2025 (AI Training with Gemini)", "type": "Workshop / FDP", "status": "Completed", "year": "2025", "orcid": "N/A", "org": "Google / upEducators", "next": "Ready for submission"}, {"id": "CRED-17", "module": "Credentials, Badges & MOOCs", "title": "SOAR - AI for Educators", "type": "Workshop / FDP", "status": "Completed", "year": "2025", "orcid": "N/A", "org": "Microsoft / NCVET / Skill India", "next": "Ready for submission"}, {"id": "CRED-18", "module": "Credentials, Badges & MOOCs", "title": "AI for All", "type": "Certificate", "status": "Completed", "year": "2025", "orcid": "N/A", "org": "Intel / Skill India Digital Hub", "next": "Ready for submission"}, {"id": "CRED-19", "module": "Credentials, Badges & MOOCs", "title": "Introduction to Generative AI - AI & ML", "type": "Certificate", "status": "Completed", "year": "2025", "orcid": "N/A", "org": "SFJ Business Solutions / NSDC / Skill India", "next": "Ready for submission"}, {"id": "CRED-20", "module": "Credentials, Badges & MOOCs", "title": "The Future is Now: Intro to Google Gemini AI", "type": "Workshop / FDP", "status": "Completed", "year": "2025", "orcid": "N/A", "org": "Google Student Ambassador (Unstop)", "next": "Ready for submission"}, {"id": "CRED-21", "module": "Credentials, Badges & MOOCs", "title": "Prompt Engineering: Mastering AI Interactions", "type": "Workshop / FDP", "status": "Completed", "year": "2025", "orcid": "N/A", "org": "Presidency University Bangalore", "next": "Ready for submission"}, {"id": "CRED-22", "module": "Credentials, Badges & MOOCs", "title": "Ethical AI Challenge: Innovating Real-Time Decision Making", "type": "Competition / Challenge", "status": "Completed", "year": "2025", "orcid": "N/A", "org": "KIIT / Unstop", "next": "Ready for submission"}, {"id": "CRED-23", "module": "Credentials, Badges & MOOCs", "title": "TRBS Quantathon - The Red Brick Summit 2024", "type": "Competition / Challenge", "status": "Completed", "year": "2024", "orcid": "N/A", "org": "IIM Ahmedabad / Unstop", "next": "Ready for submission"}, {"id": "CRED-24", "module": "Credentials, Badges & MOOCs", "title": "Hadoop Data Access - Level 2", "type": "Digital Badge", "status": "Completed", "year": "2024", "orcid": "N/A", "org": "IBM / Credly", "next": "Verified Credly badge"}, {"id": "CRED-25", "module": "Credentials, Badges & MOOCs", "title": "Python Essentials 1", "type": "Certificate", "status": "Completed", "year": "2025", "orcid": "N/A", "org": "Cisco Networking Academy (NetAcad) / Credly", "next": "Ready for submission"}, {"id": "CRED-26", "module": "Credentials, Badges & MOOCs", "title": "PyTorch Bootcamp", "type": "Certificate", "status": "Completed", "year": "2025", "orcid": "N/A", "org": "OpenCV University", "next": "Ready for submission"}, {"id": "CRED-27", "module": "Credentials, Badges & MOOCs", "title": "Free TensorFlow & Keras Bootcamp", "type": "Certificate", "status": "Completed", "year": "2025", "orcid": "N/A", "org": "OpenCV University", "next": "Ready for submission"}, {"id": "CRED-28", "module": "Credentials, Badges & MOOCs", "title": "Introduction to Generative AI Studio", "type": "Certificate", "status": "Completed", "year": "2025", "orcid": "N/A", "org": "Google Cloud / Simplilearn SkillUP", "next": "Ready for submission"}, {"id": "CRED-29", "module": "Credentials, Badges & MOOCs", "title": "Certified Peer Reviewer Course", "type": "Certificate", "status": "Completed", "year": "2025", "orcid": "N/A", "org": "Elsevier Researcher Academy", "next": "Ready for submission"}, {"id": "CRED-30", "module": "Credentials, Badges & MOOCs", "title": "Research Design", "type": "Certificate", "status": "Completed", "year": "2025", "orcid": "N/A", "org": "Elsevier Researcher Academy", "next": "Ready for submission"}, {"id": "CRED-31", "module": "Credentials, Badges & MOOCs", "title": "Gen AI Use in the Research Workflow", "type": "Certificate", "status": "Completed", "year": "2025", "orcid": "N/A", "org": "Elsevier Researcher Academy", "next": "Ready for submission"}, {"id": "CRED-32", "module": "Credentials, Badges & MOOCs", "title": "How to Identify Research Gaps", "type": "Certificate", "status": "Completed", "year": "2025", "orcid": "N/A", "org": "Elsevier Researcher Academy", "next": "Ready for submission"}, {"id": "CRED-33", "module": "Credentials, Badges & MOOCs", "title": "How to Integrate Sex, Gender & Intersectional Analysis", "type": "Certificate", "status": "Completed", "year": "2025", "orcid": "N/A", "org": "Elsevier Researcher Academy", "next": "Ready for submission"}, {"id": "CRED-34", "module": "Credentials, Badges & MOOCs", "title": "Tips for Writing Grant Applications: A Funder Perspective", "type": "Certificate", "status": "Completed", "year": "2025", "orcid": "N/A", "org": "Elsevier Researcher Academy", "next": "Ready for submission"}, {"id": "CRED-35", "module": "Credentials, Badges & MOOCs", "title": "How to Secure Funding - ECR Edition", "type": "Certificate", "status": "Completed", "year": "2025", "orcid": "N/A", "org": "Elsevier Researcher Academy", "next": "Ready for submission"}, {"id": "CRED-36", "module": "Credentials, Badges & MOOCs", "title": "Funding Hacks for Researchers", "type": "Certificate", "status": "Completed", "year": "2025", "orcid": "N/A", "org": "Elsevier Researcher Academy", "next": "Ready for submission"}, {"id": "CRED-37", "module": "Credentials, Badges & MOOCs", "title": "Unlocking Grant Success with Funding Institutional", "type": "Certificate", "status": "Completed", "year": "2025", "orcid": "N/A", "org": "Elsevier Researcher Academy", "next": "Ready for submission"}, {"id": "CRED-38", "module": "Credentials, Badges & MOOCs", "title": "Create and Implement Engaging Interactive Creatives with Google Web Designer", "type": "Certificate", "status": "Completed", "year": "2025", "orcid": "N/A", "org": "Google Skillshop via Accredible", "next": "Ready for submission"}, {"id": "CRED-39", "module": "Credentials, Badges & MOOCs", "title": "Theoretical Foundations of AI in Cybersecurity", "type": "Certificate", "status": "Completed", "year": "2025", "orcid": "N/A", "org": "Udemy (YouAccel Training)", "next": "20.5 total hours"}, {"id": "CRED-40", "module": "Credentials, Badges & MOOCs", "title": "IMAGEN AI Participation", "type": "Competition / Challenge", "status": "Completed", "year": "2025", "orcid": "N/A", "org": "IIT Delhi (Tryst'25)", "next": "Ready for submission"}, {"id": "CRED-41", "module": "Credentials, Badges & MOOCs", "title": "Cyber Security Faculty Development Program", "type": "Workshop / FDP", "status": "Completed", "year": "2025", "orcid": "N/A", "org": "Sapthagiri NPS Univ / NIST / ExcelR", "next": "Ready for submission"}, {"id": "CRED-42", "module": "Credentials, Badges & MOOCs", "title": "National IP Awareness Mission (NIPAM) Training", "type": "Workshop / FDP", "status": "Completed", "year": "2025", "orcid": "N/A", "org": "Intellectual Property Office Govt. of India", "next": "Ready for submission"}, {"id": "CRED-43", "module": "Credentials, Badges & MOOCs", "title": "Looker Studio / Google Data Studio Complete Advanced Tutorial", "type": "Certificate", "status": "Completed", "year": "2025", "orcid": "N/A", "org": "Udemy (Prince Patni)", "next": "11 total hours"}, {"id": "CRED-44", "module": "Credentials, Badges & MOOCs", "title": "Web Development Bootcamp with HTML CSS PHP MySQL WordPress", "type": "Certificate", "status": "Completed", "year": "2025", "orcid": "N/A", "org": "Udemy (Marcus Menti / Zechariah Tech)", "next": "13.5 total hours"}, {"id": "CRED-45", "module": "Credentials, Badges & MOOCs", "title": "Hands On React JS From Beginner to Expert", "type": "Certificate", "status": "Completed", "year": "2025", "orcid": "N/A", "org": "Udemy (Learnify IT)", "next": "4.5 total hours"}, {"id": "CRED-46", "module": "Credentials, Badges & MOOCs", "title": "Java And PHP Complete Course", "type": "Certificate", "status": "Completed", "year": "2024", "orcid": "N/A", "org": "Udemy", "next": "Ready for submission"}, {"id": "CRED-47", "module": "Credentials, Badges & MOOCs", "title": "Deep Web - The Complete Introduction", "type": "Certificate", "status": "Completed", "year": "2024", "orcid": "N/A", "org": "Udemy", "next": "Ready for submission"}, {"id": "CRED-48", "module": "Credentials, Badges & MOOCs", "title": "HTML CSS JavaScript React - Online Certification", "type": "Certificate", "status": "Completed", "year": "2024", "orcid": "N/A", "org": "Udemy", "next": "Ready for submission"}, {"id": "CRED-49", "module": "Credentials, Badges & MOOCs", "title": "Asia AI Odyssey Challenge", "type": "Competition / Challenge", "status": "Completed", "year": "2024", "orcid": "N/A", "org": "Microsoft Learn", "next": "Ready for submission"}, {"id": "CRED-50", "module": "Credentials, Badges & MOOCs", "title": "Cyber Security Full Course", "type": "Certificate", "status": "Completed", "year": "2024", "orcid": "N/A", "org": "Sri Guru Ram Das Institute / Certify'em", "next": "Ready for submission"}, {"id": "CRED-51", "module": "Credentials, Badges & MOOCs", "title": "Computer Awareness Full 2 Month's Valid Course", "type": "Certificate", "status": "Completed", "year": "2024", "orcid": "N/A", "org": "Sri Guru Ram Das Institute / Certify'em", "next": "Ready for submission"}, {"id": "CRED-52", "module": "Credentials, Badges & MOOCs", "title": "Advance Medical Laboratory Workshop", "type": "Certificate", "status": "Completed", "year": "2024", "orcid": "N/A", "org": "Sri Guru Ram Das / Certify'em", "next": "Ready for submission"}, {"id": "CRED-53", "module": "Credentials, Badges & MOOCs", "title": "Recommender Systems: Applications & Systems", "type": "Workshop / FDP", "status": "Completed", "year": "2024", "orcid": "N/A", "org": "SRM University-AP (Dept. of CSE)", "next": "Ready for submission"}, {"id": "CRED-54", "module": "Credentials, Badges & MOOCs", "title": "How to Get Involved in Artificial Intelligence", "type": "Certificate", "status": "Completed", "year": "2023", "orcid": "N/A", "org": "Atingi", "next": "Ready for submission"}, {"id": "CRED-55", "module": "Credentials, Badges & MOOCs", "title": "Data Science & Analytics", "type": "Certificate", "status": "Completed", "year": "2023", "orcid": "N/A", "org": "HP LIFE (HP Foundation)", "next": "Ready for submission"}, {"id": "CRED-56", "module": "Credentials, Badges & MOOCs", "title": "Build a Lasting Business and Start Earning", "type": "Certificate", "status": "Completed", "year": "2023", "orcid": "N/A", "org": "Teachable:u", "next": "Ready for submission"}, {"id": "CRED-57", "module": "Credentials, Badges & MOOCs", "title": "Azure Fundamentals: A Cloud Skills Challenge", "type": "Competition / Challenge", "status": "Completed", "year": "2023", "orcid": "N/A", "org": "Microsoft Learn Student Ambassadors", "next": "Ready for submission"}, {"id": "CRED-58", "module": "Credentials, Badges & MOOCs", "title": "Cryptocurrency Course: Learn to Make Money", "type": "Certificate", "status": "Completed", "year": "2023", "orcid": "N/A", "org": "Udemy", "next": "Ready for submission"}, {"id": "CRED-59", "module": "Credentials, Badges & MOOCs", "title": "Digital Skills: Embracing Digital Technology", "type": "Certificate", "status": "Completed", "year": "2021", "orcid": "N/A", "org": "FutureLearn", "next": "Ready for submission"}, {"id": "CRED-60", "module": "Credentials, Badges & MOOCs", "title": "IT for Business Success", "type": "Certificate", "status": "Completed", "year": "2021", "orcid": "N/A", "org": "HP LIFE (HP Foundation)", "next": "Ready for submission"}, {"id": "CRED-61", "module": "Credentials, Badges & MOOCs", "title": "Skillzcafe Certificate", "type": "Certificate", "status": "Completed", "year": "2020", "orcid": "N/A", "org": "Skillzcafe", "next": "Ready for submission"}, {"id": "CRED-62", "module": "Credentials, Badges & MOOCs", "title": "Google DeepMind: Train A Small Language Model", "type": "MOOC / In-Progress", "status": "Pending", "year": "2026", "orcid": "N/A", "org": "Google Skills (skills.google)", "next": "Complete remaining labs to earn credential"}, {"id": "CRED-63", "module": "Credentials, Badges & MOOCs", "title": "Canvas Student ePortfolios", "type": "MOOC / In-Progress", "status": "Pending", "year": "2026", "orcid": "N/A", "org": "Canvas Network", "next": "Complete self-paced modules"}, {"id": "CRED-64", "module": "Credentials, Badges & MOOCs", "title": "Build with Codex (GeeksforGeeks & OpenAI)", "type": "Workshop / FDP", "status": "Pending", "year": "2026", "orcid": "N/A", "org": "GeeksforGeeks / OpenAI", "next": "Attend Dec 4 8PM IST session & ship project for co-branded certificate"}, {"id": "CRED-65", "module": "Credentials, Badges & MOOCs", "title": "Generative AI Mastermind - IND (Dec Cohort)", "type": "Workshop / FDP", "status": "Pending", "year": "2026", "orcid": "N/A", "org": "Outskill", "next": "Attend live sessions & complete workbook"}, {"id": "CRED-66", "module": "Credentials, Badges & MOOCs", "title": "AICTE ATAL FDP: Sustainable Urban Infrastructure & Smart Mobility", "type": "Workshop / FDP", "status": "Pending", "year": "2026", "orcid": "N/A", "org": "Walchand Institute of Technology / ATAL Academy", "next": "Download ATAL certificate if assessment passed"}, {"id": "CRED-67", "module": "Credentials, Badges & MOOCs", "title": "EDUPLAN 2.0 - National Level FDP 2026", "type": "Workshop / FDP", "status": "Pending", "year": "2026", "orcid": "N/A", "org": "Brain O Vision Solutions", "next": "Download completion certificate"}, {"id": "THES-01", "module": "Thesis Tracker", "title": "Review on Machine Learning Approach for Tracking and Predicting Student Performance (M.Tech Research)", "type": "M.Tech", "status": "Completed", "year": "2025", "orcid": "N/A", "org": "RK College of Engineering", "next": "DOI: 10.13140/RG.2.2.30217.35681 synced to ORCID"}, {"id": "THES-02", "module": "Thesis Tracker", "title": "M.Sc Computer Science Project & Thesis", "type": "M.Sc", "status": "Completed", "year": "Unspecified", "orcid": "N/A", "org": "SRR & CVR Govt. Degree College", "next": "Degree completed"}, {"id": "THES-03", "module": "Thesis Tracker", "title": "PhD / Doctoral Research Preparation (APSET 2024 & APRCET Qualified)", "type": "PhD", "status": "Pending", "year": "2026", "orcid": "N/A", "org": "Andhra Pradesh Universities", "next": "Align doctoral proposal with Samvit, Collabuild, and Duet publications"}, {"id": "THES-04", "module": "Thesis Tracker", "title": "Intelligent Communication and Engagement Prediction Platform Using ML & LLMs (24DSC24)", "type": "M.Sc (Data Science)", "status": "Pending", "year": "2026", "orcid": "N/A", "org": "P.B. Siddhartha College of Arts & Science", "next": "Submitted to JTSE (editor@rsepress.org); awaiting decision"}, {"id": "THES-05", "module": "Thesis Tracker", "title": "Fitscout: RAG-Based AI Platform for Candidate Screening & Ranking", "type": "UG / PG Capstone", "status": "Pending", "year": "2026", "orcid": "N/A", "org": "P.B. Siddhartha College of Arts & Science", "next": "Under initial screening at CJMSR (10.5281/zenodo.24271366)"}, {"id": "THES-06", "module": "Thesis Tracker", "title": "Student Capstone Preprints Bundle (24DSC22_R, 24DSC26_R, PBSC-SRS-151)", "type": "UG / PG Capstone", "status": "Pending", "year": "2026", "orcid": "N/A", "org": "P.B. Siddhartha College of Arts & Science", "next": "Target no-APC journals for student-coauthored preprints"}, {"id": "THES-07", "module": "Thesis Tracker", "title": "Institutional Capstone Mentorship Cohort (500+ Students)", "type": "UG / PG Capstone", "status": "Completed", "year": "Unspecified", "orcid": "N/A", "org": "K.B.N. College & P.B. Siddhartha College", "next": "Verified institutional mentorship impact"}], "actions": [{"priority": "P1 - Urgent", "component": "Co-Authoring", "target": "neural-harness (QIS Journal)", "action": "Submitted via portal 2026-11-28; await peer review decision", "state": "Under Review"}, {"priority": "P1 - Urgent", "component": "Co-Authoring", "target": "Collabuild (26-AICN-025)", "action": "Monitor JAICN editorial decision post-major revision", "state": "Awaiting Decision"}, {"priority": "P1 - Urgent", "component": "Co-Authoring", "target": "Automated Fraud Detection (IJAIQT)", "action": "Submitted 2026-11-27 to ijaiqt@kiet.edu; await decision", "state": "Awaiting Decision"}, {"priority": "P2 - High", "component": "Profiles", "target": "SciProfiles Registry", "action": "Confirm 48 imported ORCID publications metadata", "state": "Metadata Review"}, {"priority": "P2 - High", "component": "Training", "target": "AI Fundamentals FDP", "action": "Complete Mon-Sat attendance & 40% quiz score", "state": "In Progress"}, {"priority": "P2 - High", "component": "Review States", "target": "FXAIDS 2027 Review Track", "action": "Accept Microsoft CMT reviewer assignment & complete reviews", "state": "Assignment Pending"}, {"priority": "P3 - Medium", "component": "Authoring", "target": "Ainthropology (Draft Chapter)", "action": "Complete Chapter 13 text & submit to edited volume", "state": "Draft In Progress"}]};
+
+    const RECORDS = DASHBOARD_DATA.records;
+    const ACTIONS = DASHBOARD_DATA.actions;
+    const PAGE_SIZE = 25;
+
+    let filterModule = 'ALL';
+    let filterStatus = 'ALL';
+    let filterYear = 'ALL';
+    let filterSearch = '';
+    let currentPage = 1;
+
+    let moduleChart = null;
+    let yearChart = null;
+    let typeChart = null;
+    let orcidChart = null;
+
+    function showToast(msg) {
+      const toast = document.getElementById('toast');
+      toast.textContent = msg;
+      toast.classList.remove('hidden');
+      setTimeout(() => toast.classList.add('hidden'), 2600);
+    }
+
+    function escapeHtml(str) {
+      return String(str || '')
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;');
+    }
+
+    function isOrcidLinked(val) {
+      return val && val.startsWith('Yes');
+    }
+
+    function getFilteredRecords() {
+      const q = filterSearch.toLowerCase();
+      return RECORDS.filter(r => {
+        if (filterModule !== 'ALL' && r.module !== filterModule) return false;
+        if (filterStatus !== 'ALL' && r.status !== filterStatus) return false;
+        if (filterYear !== 'ALL' && r.year !== filterYear) return false;
+        if (q) {
+          const hay = `${r.id} ${r.module} ${r.title} ${r.type} ${r.org} ${r.next}`.toLowerCase();
+          if (!hay.includes(q)) return false;
+        }
+        return true;
+      });
+    }
+
+    function populateFilterOptions() {
+      const modSelect = document.getElementById('filter-module');
+      const modules = [...new Set(RECORDS.map(r => r.module))];
+      modules.forEach(m => {
+        const opt = document.createElement('option');
+        opt.value = m;
+        opt.textContent = m;
+        modSelect.appendChild(opt);
+      });
+
+      const yearSelect = document.getElementById('filter-year');
+      const years = [...new Set(RECORDS.map(r => r.year))].sort((a, b) => b.localeCompare(a));
+      years.forEach(y => {
+        const opt = document.createElement('option');
+        opt.value = y;
+        opt.textContent = y;
+        yearSelect.appendChild(opt);
+      });
+    }
+
+    function renderActions() {
+      const tbody = document.getElementById('actions-tbody');
+      tbody.innerHTML = ACTIONS.map(a => {
+        const badgeCls = a.priority.startsWith('P1')
+          ? 'bg-rose-50 text-rose-700 border-rose-200'
+          : a.priority.startsWith('P2')
+          ? 'bg-amber-50 text-amber-700 border-amber-200'
+          : 'bg-slate-100 text-slate-700 border-slate-200';
+        return `
+          <tr class="hover:bg-slate-50">
+            <td class="py-2.5 pr-3 whitespace-nowrap"><span class="px-2 py-0.5 rounded-md border text-[11px] font-bold ${badgeCls}">${escapeHtml(a.priority)}</span></td>
+            <td class="py-2.5 pr-3 font-medium text-slate-700 whitespace-nowrap">${escapeHtml(a.component)}</td>
+            <td class="py-2.5 pr-3 font-semibold text-slate-900">${escapeHtml(a.target)}</td>
+            <td class="py-2.5 pr-3 text-slate-600">${escapeHtml(a.action)}</td>
+            <td class="py-2.5 whitespace-nowrap"><span class="px-2 py-0.5 rounded-full bg-indigo-50 text-indigo-700 text-[11px] font-semibold">${escapeHtml(a.state)}</span></td>
+          </tr>
+        `;
+      }).join('');
+    }
+
+    function updateKPIs(filtered) {
+      const total = filtered.length;
+      const completed = filtered.filter(r => r.status === 'Completed').length;
+      const pending = total - completed;
+      const readiness = total > 0 ? ((completed / total) * 100).toFixed(1) + '%' : '0.0%';
+      const orcidCount = filtered.filter(r => isOrcidLinked(r.orcid)).length;
+
+      document.getElementById('kpi-total').textContent = total;
+      document.getElementById('kpi-completed').textContent = completed;
+      document.getElementById('kpi-pending').textContent = pending;
+      document.getElementById('kpi-readiness').textContent = readiness;
+      document.getElementById('kpi-orcid').textContent = orcidCount;
+    }
+
+    function updateCharts(filtered) {
+      // 1. Module Chart
+      const allModules = [...new Set(RECORDS.map(r => r.module))];
+      const modLabels = allModules.map(m => m.replace('Training, Memberships & Certs', 'Training & Certs').replace('Credentials, Badges & MOOCs', 'Credentials & MOOCs').replace('Researcher Profile URLs', 'Profile URLs'));
+      const modDone = allModules.map(m => filtered.filter(r => r.module === m && r.status === 'Completed').length);
+      const modPend = allModules.map(m => filtered.filter(r => r.module === m && r.status === 'Pending').length);
+
+      if (moduleChart) moduleChart.destroy();
+      moduleChart = new Chart(document.getElementById('moduleChart').getContext('2d'), {
+        type: 'bar',
+        data: {
+          labels: modLabels,
+          datasets: [
+            { label: 'Completed', data: modDone, backgroundColor: '#10b981', borderRadius: 4 },
+            { label: 'Pending', data: modPend, backgroundColor: '#f59e0b', borderRadius: 4 }
+          ]
+        },
+        options: {
+          responsive: true,
+          maintainAspectRatio: false,
+          scales: { x: { stacked: true, grid: { display: false }, ticks: { font: { size: 10 } } }, y: { stacked: true, beginAtZero: true } },
+          plugins: { legend: { position: 'top' } }
+        }
+      });
+
+      // 2. Year Chart
+      const yearOrder = ['2020', '2021', '2023', '2024', '2025', '2026', 'Ongoing / Active', 'Unspecified'];
+      const yearLabels = yearOrder.filter(y => filtered.some(r => r.year === y));
+      const yrDone = yearLabels.map(y => filtered.filter(r => r.year === y && r.status === 'Completed').length);
+      const yrPend = yearLabels.map(y => filtered.filter(r => r.year === y && r.status === 'Pending').length);
+
+      if (yearChart) yearChart.destroy();
+      yearChart = new Chart(document.getElementById('yearChart').getContext('2d'), {
+        type: 'bar',
+        data: {
+          labels: yearLabels,
+          datasets: [
+            { label: 'Completed', data: yrDone, backgroundColor: '#1B365D', borderRadius: 4 },
+            { label: 'Pending', data: yrPend, backgroundColor: '#818cf8', borderRadius: 4 }
+          ]
+        },
+        options: {
+          responsive: true,
+          maintainAspectRatio: false,
+          scales: { x: { stacked: true, grid: { display: false }, ticks: { font: { size: 11 } } }, y: { stacked: true, beginAtZero: true } },
+          plugins: { legend: { position: 'top' } }
+        }
+      });
+
+      // 3. Top Types Horizontal Bar
+      const typeCounts = {};
+      filtered.forEach(r => { typeCounts[r.type] = (typeCounts[r.type] || 0) + 1; });
+      const topTypes = Object.entries(typeCounts).sort((a, b) => b[1] - a[1]).slice(0, 8);
+
+      if (typeChart) typeChart.destroy();
+      typeChart = new Chart(document.getElementById('typeChart').getContext('2d'), {
+        type: 'bar',
+        data: {
+          labels: topTypes.map(t => t[0]),
+          datasets: [{ label: 'Records', data: topTypes.map(t => t[1]), backgroundColor: '#0284c7', borderRadius: 4 }]
+        },
+        options: {
+          indexAxis: 'y',
+          responsive: true,
+          maintainAspectRatio: false,
+          scales: { x: { beginAtZero: true }, y: { grid: { display: false }, ticks: { font: { size: 11 } } } },
+          plugins: { legend: { display: false } }
+        }
+      });
+
+      // 4. ORCID Doughnut
+      let synced = 0, eligible = 0, notSynced = 0, notApplicable = 0;
+      filtered.forEach(r => {
+        if (r.orcid === 'Yes' || r.orcid.startsWith('Yes (Synced')) synced++;
+        else if (r.orcid.startsWith('Yes')) eligible++;
+        else if (r.orcid === 'No') notSynced++;
+        else notApplicable++;
+      });
+
+      if (orcidChart) orcidChart.destroy();
+      orcidChart = new Chart(document.getElementById('orcidChart').getContext('2d'), {
+        type: 'doughnut',
+        data: {
+          labels: ['ORCID Synced', 'Verify / To Sync', 'Not Yet Synced', 'N/A (Certs / Profiles)'],
+          datasets: [{
+            data: [synced, eligible, notSynced, notApplicable],
+            backgroundColor: ['#10b981', '#6366f1', '#f59e0b', '#cbd5e1'],
+            borderWidth: 1
+          }]
+        },
+        options: {
+          responsive: true,
+          maintainAspectRatio: false,
+          plugins: { legend: { position: 'bottom', labels: { boxWidth: 12, font: { size: 11 } } } }
+        }
+      });
+    }
+
+    function renderTable(filtered) {
+      const totalPages = Math.max(1, Math.ceil(filtered.length / PAGE_SIZE));
+      if (currentPage > totalPages) currentPage = totalPages;
+      const start = (currentPage - 1) * PAGE_SIZE;
+      const pageRows = filtered.slice(start, start + PAGE_SIZE);
+
+      document.getElementById('table-count-label').textContent = `Showing ${filtered.length} matching records`;
+      document.getElementById('page-indicator').textContent = `Page ${currentPage} of ${totalPages}`;
+      document.getElementById('prev-page-btn').disabled = currentPage <= 1;
+      document.getElementById('next-page-btn').disabled = currentPage >= totalPages;
+
+      const tbody = document.getElementById('records-tbody');
+      if (!pageRows.length) {
+        tbody.innerHTML = '<tr><td colspan="8" class="py-8 text-center text-slate-500">No metadata records match your current filters.</td></tr>';
+        return;
+      }
+
+      tbody.innerHTML = pageRows.map(r => {
+        const stCls = r.status === 'Completed' ? 'bg-emerald-50 text-emerald-700 border-emerald-200' : 'bg-amber-50 text-amber-700 border-amber-200';
+        const orcidCls = isOrcidLinked(r.orcid) ? 'bg-indigo-50 text-indigo-700' : 'bg-slate-100 text-slate-500';
+        return `
+          <tr class="hover:bg-slate-50">
+            <td class="py-2.5 pr-3 font-mono font-semibold text-slate-700 whitespace-nowrap">${escapeHtml(r.id)}</td>
+            <td class="py-2.5 pr-3 text-slate-600 whitespace-nowrap">${escapeHtml(r.module)}</td>
+            <td class="py-2.5 pr-3 font-medium text-slate-900 max-w-xs">${escapeHtml(r.title)}</td>
+            <td class="py-2.5 pr-3 text-slate-600 whitespace-nowrap">${escapeHtml(r.type)}</td>
+            <td class="py-2.5 pr-3 text-slate-600 whitespace-nowrap">${escapeHtml(r.year)}</td>
+            <td class="py-2.5 pr-3 whitespace-nowrap"><span class="px-2 py-0.5 rounded-full border text-[11px] font-semibold ${stCls}">${escapeHtml(r.status)}</span></td>
+            <td class="py-2.5 pr-3 whitespace-nowrap"><span class="px-2 py-0.5 rounded-md text-[11px] font-medium ${orcidCls}">${escapeHtml(r.orcid)}</span></td>
+            <td class="py-2.5 text-slate-600 max-w-xs">${escapeHtml(r.next)}</td>
+          </tr>
+        `;
+      }).join('');
+    }
+
+    function renderAll() {
+      const filtered = getFilteredRecords();
+      updateKPIs(filtered);
+      updateCharts(filtered);
+      renderTable(filtered);
+    }
+
+    function downloadFile(filename, content, mime) {
+      const blob = new Blob([content], { type: mime });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = filename;
+      document.body.appendChild(a);
+      a.click();
+      document.body.removeChild(a);
+      URL.revokeObjectURL(url);
+    }
+
+    // Event Listeners
+    document.getElementById('filter-module').addEventListener('change', e => {
+      filterModule = e.target.value;
+      currentPage = 1;
+      renderAll();
+    });
+
+    document.querySelectorAll('.status-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        filterStatus = btn.dataset.status;
+        document.querySelectorAll('.status-btn').forEach(b => {
+          const active = b.dataset.status === filterStatus;
+          b.className = `status-btn py-1.5 rounded-lg transition-colors ${active ? 'bg-[#1B365D] text-white' : 'text-slate-600 hover:text-slate-900'}`;
+        });
+        currentPage = 1;
+        renderAll();
+      });
+    });
+
+    document.getElementById('filter-year').addEventListener('change', e => {
+      filterYear = e.target.value;
+      currentPage = 1;
+      renderAll();
+    });
+
+    document.getElementById('filter-search').addEventListener('input', e => {
+      filterSearch = e.target.value.trim();
+      currentPage = 1;
+      renderAll();
+    });
+
+    document.getElementById('reset-filters-btn').addEventListener('click', () => {
+      filterModule = 'ALL';
+      filterStatus = 'ALL';
+      filterYear = 'ALL';
+      filterSearch = '';
+      currentPage = 1;
+      document.getElementById('filter-module').value = 'ALL';
+      document.getElementById('filter-year').value = 'ALL';
+      document.getElementById('filter-search').value = '';
+      document.querySelectorAll('.status-btn').forEach(b => {
+        const active = b.dataset.status === 'ALL';
+        b.className = `status-btn py-1.5 rounded-lg transition-colors ${active ? 'bg-[#1B365D] text-white' : 'text-slate-600 hover:text-slate-900'}`;
+      });
+      renderAll();
+    });
+
+    document.getElementById('prev-page-btn').addEventListener('click', () => {
+      if (currentPage > 1) {
+        currentPage--;
+        renderTable(getFilteredRecords());
+      }
+    });
+
+    document.getElementById('next-page-btn').addEventListener('click', () => {
+      const totalPages = Math.max(1, Math.ceil(getFilteredRecords().length / PAGE_SIZE));
+      if (currentPage < totalPages) {
+        currentPage++;
+        renderTable(getFilteredRecords());
+      }
+    });
+
+    document.getElementById('export-json-btn').addEventListener('click', () => {
+      const filtered = getFilteredRecords();
+      downloadFile('research_metadata_filtered.json', JSON.stringify(filtered, null, 2), 'application/json');
+      showToast(`Exported ${filtered.length} records as JSON.`);
+    });
+
+    document.getElementById('export-csv-btn').addEventListener('click', () => {
+      const filtered = getFilteredRecords();
+      const headers = ['id', 'module', 'title', 'type', 'status', 'year', 'orcid', 'org', 'next'];
+      const esc = v => '"' + String(v || '').replace(/"/g, '""') + '"';
+      const rows = [headers.join(','), ...filtered.map(r => headers.map(h => esc(r[h])).join(','))];
+      downloadFile('research_metadata_filtered.csv', rows.join('\n'), 'text/csv');
+      showToast(`Exported ${filtered.length} records as CSV.`);
+    });
+
+    window.addEventListener('DOMContentLoaded', () => {
+      populateFilterOptions();
+      renderActions();
+      renderAll();
+    });
+  </script>
+</body>
+</html>
