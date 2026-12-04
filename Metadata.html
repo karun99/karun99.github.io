@@ -23,6 +23,14 @@
     .dashboard-card a { color:#67e8f9; }
     .dashboard-card button:focus-visible,.dashboard-card a:focus-visible,.dashboard-input:focus-visible { outline:2px solid #06b6d4; outline-offset:2px; }
     .dashboard-table-wrap { overflow-x:auto; }
+
+    .research-links { background:linear-gradient(135deg,rgba(15,23,42,.98),rgba(8,47,73,.9)); border:1px solid rgba(103,232,249,.22); }
+    .research-link-card { background:rgba(15,23,42,.72); border:1px solid rgba(148,163,184,.2); border-radius:14px; padding:16px; }
+    .research-link-btn { display:inline-flex; align-items:center; justify-content:center; gap:7px; border:1px solid rgba(103,232,249,.35); border-radius:9px; padding:8px 11px; color:#a5f3fc!important; background:rgba(8,145,178,.12); font-size:12px; font-weight:700; text-decoration:none; transition:background .2s,border-color .2s; }
+    .research-link-btn:hover { background:rgba(8,145,178,.25); border-color:#67e8f9; }
+    .research-link-btn:focus-visible { outline:2px solid #67e8f9; outline-offset:3px; }
+    .research-link-note { color:#cbd5e1; font-size:12px; line-height:1.55; }
+
   </style>
 </head>
 <body class="bg-slate-50 text-slate-100 antialiased">
@@ -68,6 +76,83 @@
   </div>
 
   <main id="main" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 space-y-6">
+
+    <!-- Research profiles, outputs & credentials quick links -->
+    <section class="research-links rounded-2xl p-5 sm:p-6 shadow-sm space-y-5" aria-labelledby="research-links-title">
+      <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-3">
+        <div class="space-y-1.5">
+          <div class="text-[11px] font-bold uppercase tracking-[.16em] text-cyan-300">Research submission toolkit</div>
+          <h2 id="research-links-title" class="text-xl sm:text-2xl font-extrabold text-white">Research Profiles, Publications &amp; Credentials</h2>
+          <p class="research-link-note max-w-3xl">Quick access to your scholarly identity, research outputs, project evidence and metadata workbook. Review each destination and ensure the author details, publication status and supporting files are current before submitting a report.</p>
+        </div>
+        <a class="research-link-btn self-start lg:self-auto" href="https://docs.google.com/spreadsheets/d/1f74BrMkf6M6GnJ5ap0BmfWqAjGOPo2LlI_4s4NHWj6I/edit?usp=drivesdk&amp;ouid=112218509825508254294" target="_blank" rel="noopener noreferrer">Open submission metadata ↗</a>
+      </div>
+
+      <div class="grid md:grid-cols-2 xl:grid-cols-3 gap-3">
+        <article class="research-link-card space-y-3">
+          <div><h3 class="font-bold text-white">Academic identity &amp; researcher profiles</h3><p class="research-link-note mt-1">Use these links to establish author identity and connect scholarly records.</p></div>
+          <div class="flex flex-wrap gap-2">
+            <a class="research-link-btn" href="https://orcid.org/0009-0007-9218-9750" target="_blank" rel="noopener noreferrer">ORCID ↗</a>
+            <a class="research-link-btn" href="https://scholar.google.com/citations?user=qD-LRh4AAAAJ" target="_blank" rel="noopener noreferrer">Google Scholar ↗</a>
+            <a class="research-link-btn" href="https://vidwan.inflibnet.ac.in/profile/394004" target="_blank" rel="noopener noreferrer">INFLIBNET Vidwan ↗</a>
+            <a class="research-link-btn" href="https://www.linkedin.com/in/sai-karun-nandipati-5a96a8b9/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+          </div>
+        </article>
+
+        <article class="research-link-card space-y-3">
+          <div><h3 class="font-bold text-white">Research outputs &amp; publication records</h3><p class="research-link-note mt-1">Persistent identifiers and report records currently available in your metadata.</p></div>
+          <div class="flex flex-wrap gap-2">
+            <a class="research-link-btn" href="https://doi.org/10.13140/RG.2.2.30217.35681" target="_blank" rel="noopener noreferrer">M.Tech research review DOI ↗</a>
+            <a class="research-link-btn" href="https://doi.org/10.5281/zenodo.24271366" target="_blank" rel="noopener noreferrer">Fitscout record DOI ↗</a>
+          </div>
+          <p class="research-link-note">“Intelligent Communication and Engagement Prediction Platform Using Machine Learning and Large Language Models” is listed in the tracker as submitted to JTSE and awaiting a decision; no public article URL is recorded here yet.</p>
+        </article>
+
+        <article class="research-link-card space-y-3">
+          <div><h3 class="font-bold text-white">Research code &amp; project evidence</h3><p class="research-link-note mt-1">Repositories that can support methodology, implementation and reproducibility evidence.</p></div>
+          <div class="flex flex-wrap gap-2">
+            <a class="research-link-btn" href="https://github.com/karun99" target="_blank" rel="noopener noreferrer">GitHub profile ↗</a>
+            <a class="research-link-btn" href="https://github.com/karun99/Collabuild" target="_blank" rel="noopener noreferrer">Collabuild ↗</a>
+            <a class="research-link-btn" href="https://github.com/karun99/Duet--Digital-Twin-Technology" target="_blank" rel="noopener noreferrer">Duet Digital Twin ↗</a>
+            <a class="research-link-btn" href="https://github.com/karun99/s-ai" target="_blank" rel="noopener noreferrer">S-AI repository ↗</a>
+            <a class="research-link-btn" href="https://github.com/karun99/agnanveshaka" target="_blank" rel="noopener noreferrer">Agnanveshaka ↗</a>
+            <a class="research-link-btn" href="https://github.com/karun99/med-triage-ai" target="_blank" rel="noopener noreferrer">Med-Triage AI ↗</a>
+            <a class="research-link-btn" href="https://github.com/karun99/plagrep" target="_blank" rel="noopener noreferrer">PlagRep ↗</a>
+          </div>
+        </article>
+
+        <article class="research-link-card space-y-3">
+          <div><h3 class="font-bold text-white">Professional credentials &amp; portfolio</h3><p class="research-link-note mt-1">Professional background, academic work and demonstrable implementation portfolio.</p></div>
+          <div class="flex flex-wrap gap-2">
+            <a class="research-link-btn" href="https://karun99.github.io/" target="_blank" rel="noopener noreferrer">Portfolio ↗</a>
+            <a class="research-link-btn" href="https://github.com/karun99" target="_blank" rel="noopener noreferrer">GitHub profile ↗</a>
+            <a class="research-link-btn" href="https://www.linkedin.com/in/sai-karun-nandipati-5a96a8b9/" target="_blank" rel="noopener noreferrer">Professional profile ↗</a>
+          </div>
+          <p class="research-link-note">APSET/APRCET qualification and training certificates are tracked in the metadata records. Add direct certificate-verification URLs or PDF evidence when available; this panel does not invent credential links.</p>
+        </article>
+
+        <article class="research-link-card space-y-3">
+          <div><h3 class="font-bold text-white">Metadata &amp; submission files</h3><p class="research-link-note mt-1">Keep a portable copy of the underlying records for report preparation and audit trails.</p></div>
+          <div class="flex flex-wrap gap-2">
+            <a class="research-link-btn" href="https://docs.google.com/spreadsheets/d/1f74BrMkf6M6GnJ5ap0BmfWqAjGOPo2LlI_4s4NHWj6I/edit?usp=drivesdk&amp;ouid=112218509825508254294" target="_blank" rel="noopener noreferrer">Populated workbook ↗</a>
+            <a class="research-link-btn" href="https://docs.google.com/spreadsheets/d/1f74BrMkf6M6GnJ5ap0BmfWqAjGOPo2LlI_4s4NHWj6I/export?format=xlsx" target="_blank" rel="noopener noreferrer">Download XLSX ↓</a>
+            <a class="research-link-btn" href="https://docs.google.com/spreadsheets/d/14ADemcGKXbaezwJ4fzVV4xA_PdgbT-PxAFQk7BctCLk/edit?usp=drivesdk&amp;ouid=112218509825508254294" target="_blank" rel="noopener noreferrer">Blank template ↗</a>
+          </div>
+        </article>
+
+        <article class="research-link-card space-y-3">
+          <div><h3 class="font-bold text-white">Before submitting a research report</h3><p class="research-link-note mt-1">A short evidence check to reduce missing or inconsistent submission metadata.</p></div>
+          <ul class="research-link-note list-disc pl-5 space-y-1">
+            <li>Match author name and affiliation across the manuscript, ORCID and submission portal.</li>
+            <li>Verify title, co-authors, abstract, keywords, references and publication status.</li>
+            <li>Include DOI or repository links only for records that are publicly resolvable.</li>
+            <li>Attach acceptance, review, ethics or certificate evidence only where applicable.</li>
+            <li>Export the filtered metadata as CSV/JSON or download the workbook for your records.</li>
+          </ul>
+          <p class="research-link-note">Use the Export JSON / Export CSV controls above and the XLSX download in the workbook panel.</p>
+        </article>
+      </div>
+    </section>
 
     <!-- Drive & Workbook Metadata Strip -->
     <section class="bg-gradient-to-r from-slate-900 via-slate-900 to-cyan-950 border border-cyan-400/20 text-white rounded-2xl p-5 shadow-sm">
