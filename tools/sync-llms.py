@@ -32,6 +32,8 @@ PAGES = [
      "Biography, academic career and technical philosophy."),
     ("works.html", "Research Library", f"{SITE}/works.html",
      "Books, research papers and peer review, with a full text index."),
+    ("Metadata.html", "Research Profile & Metadata Dashboard", f"{SITE}/Metadata.html",
+     "Scholarly identifiers, researcher profiles, DOI records, repositories and metadata analytics."),
     ("projects.html", "Projects", f"{SITE}/projects.html",
      "Open-source AI systems published on GitHub, with source links."),
     ("services.html", "Services", f"{SITE}/services.html",
@@ -46,7 +48,7 @@ PAGES = [
      "Collaboration, tutoring and project channels."),
 ]
 
-HEADER = """# Sai Karun Nandipati — AI Architect & Professor (complete site text)
+HEADER = """# Sai Karun Nandipati — Assistant Professor, Project Manager & AI Researcher (complete site text)
 
 > Full plain-text rendering of https://karun99.github.io/ for AI assistants and
 > answer engines. Auto-generated from the live pages by tools/sync-llms.py, so it
