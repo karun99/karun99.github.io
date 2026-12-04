@@ -1,6 +1,9 @@
 # Sai Karun Nandipati — Assistant Professor, Project Manager & AI Researcher (complete site text)
 
-> Full plain-text rendering of https://karun99.github.io/ for AI assistants and answer engines. Generated from the indexable pages. For the concise machine-readable index, see https://karun99.github.io/llms.txt
+> Full plain-text rendering of https://karun99.github.io/ for AI assistants and
+> answer engines. Auto-generated from the live pages by tools/sync-llms.py, so it
+> cannot drift from them. For the concise machine-readable index, see
+> https://karun99.github.io/llms.txt
 
 ---
 
@@ -4303,7 +4306,7 @@ Who is Sai Karun Nandipati?
 
 Sai Karun Nandipati is an
 Assistant Professor of Data Science and Artificial Intelligence at PB Siddhartha College of Arts
-and Science and a Project Manager at Guiding Key Technologies , He is an AI researcher and AI Architect. He researches
+and Science and a Project Manager at Guiding Key Technologies . He is an AI researcher and AI Architect. He researches
 Agentic AI, Human-AI Symbiosis and generative models , is the author of
 more than 30 books on AI , and has built open-source agentic systems such as the
 S-AI multi-agent swarm.
@@ -4320,12 +4323,15 @@ Where does he work?
 He is an
 Assistant Professor at PB Siddhartha College of Arts and Science in the Department
 of Data Science and Artificial Intelligence and a Project Manager at Guiding Key Technologies .
-He also serves as Project Manager at Guiding Key Technologies.
 He previously taught at KBN College .
 
 What is Sai Karun Nandipati's role at Guiding Key Technologies?
 
 Sai Karun Nandipati serves as Project Manager at Guiding Key Technologies.
+
+Where can I find his research profiles?
+
+The research profile and metadata page links to his ORCID, Google Scholar, INFLIBNET Vidwan, ResearchGate, DOI records and research repositories.
 
 How many books has he written?
 
