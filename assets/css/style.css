@@ -261,7 +261,7 @@ section {
 .site-nav__list {
     display: flex;
     align-items: center;
-    gap: 1.75rem;
+    gap: clamp(0.45rem, 1vw, 0.9rem);
     list-style: none;
     margin-left: auto;
 }
@@ -678,7 +678,7 @@ body.menu-open {
 }
 
 /* --- RESPONSIVE --- */
-@media (max-width: 900px) {
+@media (min-width: 901px) and (max-width: 1100px) {\n    .site-nav__inner { gap: 0.65rem; }\n    .site-nav__brand { font-size: 1.2rem; }\n    .site-nav__list { gap: 0.45rem; }\n    .site-nav__list a, .site-nav__more-btn { font-size: 9px; letter-spacing: 0.08em; }\n}\n\n@media (max-width: 900px) {
     .site-nav__list {
         display: none;
     }
