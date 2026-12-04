@@ -12,8 +12,8 @@
 |--------------------|-------|
 | Full name          | Sai Karun Nandipati |
 | Also known as      | Sai Karun, Saikarun, Karun Nandipati, N.S. Sai Karun |
-| Current role 1     | Assistant Professor, Department of Data Science & Artificial Intelligence, PB Siddhartha College of Arts and Science |
-| Current role 2     | Project Manager, Yes&Yes Publications (content drafting, data writing, data accuracy) |
+| Current role 1     | Assistant Professor, Department of Data Science & Artificial Intelligence, P.B. Siddhartha College of Arts and Science, Vijayawada |
+| Current role 2     | Project Manager, Guiding Key Technologies |
 | Previous role      | Assistant Professor, KBN College (2023–2026) |
 | ORCID              | 0009-0007-9218-9750 |
 | Google Scholar     | https://scholar.google.com/citations?user=qD-LRh4AAAAJ |
