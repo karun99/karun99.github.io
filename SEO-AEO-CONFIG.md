@@ -2,7 +2,7 @@
 
 **Last updated:** 2026-12-04  
 **Site:** https://karun99.github.io  
-**Primary target query:** "Sai Karun Nandipati" / "who is Sai Karun Nandipati"
+**Primary target query:** "Sai Karun Nandipati" / "who is Sai Karun Nandipati" / "Sai Karun Nandipati research profile"
 
 ---
 
