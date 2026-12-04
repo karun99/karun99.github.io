@@ -31,6 +31,90 @@
     .research-link-btn:focus-visible { outline:2px solid #67e8f9; outline-offset:3px; }
     .research-link-note { color:#cbd5e1; font-size:12px; line-height:1.55; }
 
+  
+    /* Research-state color system: color is paired with readable text labels. */
+    :root {
+      --state-done:#34d399; --state-done-bg:rgba(16,185,129,.14);
+      --state-progress:#fbbf24; --state-progress-bg:rgba(245,158,11,.14);
+      --state-review:#60a5fa; --state-review-bg:rgba(59,130,246,.14);
+      --state-wait:#c4b5fd; --state-wait-bg:rgba(139,92,246,.16);
+      --state-risk:#fb7185; --state-risk-bg:rgba(244,63,94,.14);
+      --state-neutral:#cbd5e1; --state-neutral-bg:rgba(148,163,184,.12);
+    }
+    .dashboard-toolbar { top:var(--nav-height,80px); margin-top:var(--nav-height,80px); z-index:40; }
+    .dashboard-toolbar > div { flex-wrap:wrap; padding-top:.55rem; padding-bottom:.55rem; }
+    .dashboard-toolbar .shrink-0 { flex-wrap:wrap; }
+    .dashboard-card { min-width:0; }
+    .dashboard-card .status-chip, .dashboard-card .priority-chip {
+      display:inline-flex; align-items:center; gap:.35rem; max-width:100%;
+      padding:.25rem .55rem; border:1px solid transparent; border-radius:999px;
+      font-size:11px; font-weight:800; line-height:1.35; white-space:normal;
+      color:var(--chip-text)!important; background:var(--chip-bg)!important;
+      border-color:var(--chip-border)!important;
+    }
+    .status-chip::before { content:""; width:7px; height:7px; flex:0 0 7px; border-radius:50%; background:currentColor; }
+    .status-completed { --chip-text:var(--state-done); --chip-bg:var(--state-done-bg); --chip-border:rgba(52,211,153,.35); }
+    .status-pending, .status-progress { --chip-text:var(--state-progress); --chip-bg:var(--state-progress-bg); --chip-border:rgba(251,191,36,.35); }
+    .status-review { --chip-text:var(--state-review); --chip-bg:var(--state-review-bg); --chip-border:rgba(96,165,250,.35); }
+    .status-waiting { --chip-text:var(--state-wait); --chip-bg:var(--state-wait-bg); --chip-border:rgba(196,181,253,.35); }
+    .status-risk { --chip-text:var(--state-risk); --chip-bg:var(--state-risk-bg); --chip-border:rgba(251,113,133,.35); }
+    .status-neutral { --chip-text:var(--state-neutral); --chip-bg:var(--state-neutral-bg); --chip-border:rgba(203,213,225,.25); }
+    .priority-p1 { --chip-text:#fda4af; --chip-bg:rgba(244,63,94,.15); --chip-border:rgba(251,113,133,.4); }
+    .priority-p2 { --chip-text:#fcd34d; --chip-bg:rgba(245,158,11,.14); --chip-border:rgba(251,191,36,.4); }
+    .priority-p3 { --chip-text:#93c5fd; --chip-bg:rgba(59,130,246,.14); --chip-border:rgba(96,165,250,.35); }
+    .orcid-chip { display:inline-flex; padding:.25rem .5rem; border-radius:7px; font-size:11px; font-weight:700; }
+    .orcid-synced { color:#6ee7b7!important; background:rgba(16,185,129,.13)!important; border:1px solid rgba(52,211,153,.3); }
+    .orcid-eligible { color:#93c5fd!important; background:rgba(59,130,246,.13)!important; border:1px solid rgba(96,165,250,.3); }
+    .orcid-missing { color:#fcd34d!important; background:rgba(245,158,11,.13)!important; border:1px solid rgba(251,191,36,.3); }
+    .orcid-na { color:#cbd5e1!important; background:rgba(148,163,184,.1)!important; border:1px solid rgba(148,163,184,.22); }
+    .dashboard-kpi { position:relative; overflow:hidden; }
+    .dashboard-kpi::after { content:""; position:absolute; inset:auto 0 0; height:3px; background:var(--kpi-accent,#64748b); opacity:.9; }
+    .dashboard-kpi--done { --kpi-accent:#10b981; }
+    .dashboard-kpi--pending { --kpi-accent:#f59e0b; }
+    .dashboard-kpi--readiness { --kpi-accent:#38bdf8; }
+    .dashboard-kpi--orcid { --kpi-accent:#818cf8; }
+    .dashboard-kpi--total { --kpi-accent:#94a3b8; }
+    .chart-card { min-width:0; }
+    .chart-frame { position:relative; width:100%; height:clamp(220px,30vw,330px); min-width:0; }
+    .chart-frame canvas { display:block; width:100%!important; height:100%!important; }
+    .dashboard-table-wrap { width:100%; max-width:100%; overflow-x:auto; overscroll-behavior-x:contain; -webkit-overflow-scrolling:touch; }
+    .dashboard-table-wrap table { min-width:760px; }
+    #actions-tbody tr, #records-tbody tr { border-color:rgba(148,163,184,.14); }
+    #actions-tbody tr:hover, #records-tbody tr:hover { background:rgba(34,211,238,.055)!important; }
+    #actions-tbody td, #records-tbody td { color:#cbd5e1!important; vertical-align:top; }
+    #actions-tbody td:nth-child(3), #records-tbody td:nth-child(3) { color:#f1f5f9!important; }
+    #records-tbody td:first-child { color:#7dd3fc!important; }
+    #records-tbody td:nth-child(2), #records-tbody td:nth-child(4), #records-tbody td:nth-child(5), #records-tbody td:last-child { overflow-wrap:anywhere; }
+    .dashboard-input { min-height:42px; width:100%; }
+    .status-btn { min-height:36px; }
+    .dashboard-toolbar button, .dashboard-toolbar a { min-height:38px; }
+    .research-link-card { min-width:0; }
+    .research-link-btn { min-height:38px; max-width:100%; overflow-wrap:anywhere; }
+    @media (max-width: 640px) {
+      .dashboard-toolbar { position:relative!important; top:auto; margin-top:var(--nav-height,80px); }
+      .dashboard-toolbar > div { align-items:flex-start; }
+      .dashboard-toolbar > div > div:first-child { width:100%; }
+      .dashboard-toolbar > div > div:last-child { width:100%; display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); }
+      .dashboard-toolbar #export-json-btn, .dashboard-toolbar #export-csv-btn, .dashboard-toolbar a { display:inline-flex!important; width:100%; justify-content:center; }
+      main#main { padding-left:12px; padding-right:12px; }
+      .chart-frame { height:250px; }
+      .dashboard-card { padding:14px!important; }
+      .dashboard-table-wrap table { min-width:720px; }
+      .research-links { padding:16px!important; }
+      .research-link-card { padding:13px; }
+      .research-link-btn { flex:1 1 auto; }
+    }
+    @media (min-width:641px) and (max-width:900px) {
+      .chart-frame { height:280px; }
+      .dashboard-toolbar { position:relative!important; }
+    }
+    @media (min-width:901px) {
+      .dashboard-toolbar { position:sticky; }
+    }
+    @media (prefers-reduced-motion:reduce) {
+      .research-link-btn { transition:none; }
+    }
+
   </style>
 </head>
 <body class="bg-slate-50 text-slate-100 antialiased">
@@ -65,7 +149,7 @@
         <button id="export-json-btn" type="button" class="px-3 py-1.5 rounded-lg bg-slate-100 hover:bg-slate-200 border border-slate-300 text-slate-800 text-xs font-semibold transition-colors">
           Export JSON
         </button>
-        <button id="export-csv-btn" type="button" class="hidden sm:inline-flex px-3 py-1.5 rounded-lg bg-slate-100 hover:bg-slate-200 border border-slate-300 text-slate-800 text-xs font-semibold transition-colors">
+        <button id="export-csv-btn" type="button" class="inline-flex px-3 py-1.5 rounded-lg bg-slate-100 hover:bg-slate-200 border border-slate-300 text-slate-800 text-xs font-semibold transition-colors">
           Export CSV
         </button>
         <a href="https://docs.google.com/spreadsheets/d/1f74BrMkf6M6GnJ5ap0BmfWqAjGOPo2LlI_4s4NHWj6I/export?format=xlsx" target="_blank" rel="noopener noreferrer" class="px-3 py-1.5 rounded-lg bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-semibold transition-colors">
@@ -246,8 +330,8 @@
         <div id="kpi-readiness" class="text-2xl sm:text-3xl font-extrabold text-[#1B365D] mt-1">71.0%</div>
         <div class="text-xs text-slate-400 mt-0.5">Completed / Total</div>
       </div>
-      <div class="col-span-2 sm:col-span-1 dashboard-card rounded-2xl border border-indigo-200 p-4 shadow-sm">
-        <div class="text-[11px] font-bold uppercase tracking-wider text-indigo-700">ORCID Linked</div>
+      <div class="col-span-2 sm:col-span-1 dashboard-card dashboard-kpi dashboard-kpi--orcid rounded-2xl border border-indigo-200 p-4 shadow-sm">
+        <div class="text-[11px] font-bold uppercase tracking-wider text-indigo-300">ORCID Linked</div>
         <div id="kpi-orcid" class="text-2xl sm:text-3xl font-extrabold text-indigo-600 mt-1">21</div>
         <div class="text-xs text-slate-400 mt-0.5">Synced or eligible</div>
       </div>
@@ -429,21 +513,37 @@
       });
     }
 
+
+    function getStatusTone(value) {
+      const v = String(value || '').toLowerCase();
+      if (/complete|published|accepted|verified|ready|synced/.test(v)) return 'completed';
+      if (/review|screening|editorial|peer review/.test(v)) return 'review';
+      if (/await|pending decision|assignment pending|waiting/.test(v)) return 'waiting';
+      if (/urgent|rejected|failed|overdue|blocked|missing/.test(v)) return 'risk';
+      if (/progress|pending|draft|in progress|to sync|metadata review/.test(v)) return 'progress';
+      return 'neutral';
+    }
+
+    function getOrcidTone(value) {
+      const v = String(value || '');
+      if (v === 'Yes' || v.startsWith('Yes (Synced')) return 'synced';
+      if (v.startsWith('Yes')) return 'eligible';
+      if (v === 'No') return 'missing';
+      return 'na';
+    }
+
     function renderActions() {
       const tbody = document.getElementById('actions-tbody');
       tbody.innerHTML = ACTIONS.map(a => {
-        const badgeCls = a.priority.startsWith('P1')
-          ? 'bg-rose-50 text-rose-700 border-rose-200'
-          : a.priority.startsWith('P2')
-          ? 'bg-amber-50 text-amber-700 border-amber-200'
-          : 'bg-slate-100 text-slate-700 border-slate-200';
+        const priorityTone = a.priority.startsWith('P1') ? 'priority-p1' : a.priority.startsWith('P2') ? 'priority-p2' : 'priority-p3';
+        const stateTone = getStatusTone(a.state);
         return `
-          <tr class="hover:bg-slate-50">
-            <td class="py-2.5 pr-3 whitespace-nowrap"><span class="px-2 py-0.5 rounded-md border text-[11px] font-bold ${badgeCls}">${escapeHtml(a.priority)}</span></td>
-            <td class="py-2.5 pr-3 font-medium text-slate-700 whitespace-nowrap">${escapeHtml(a.component)}</td>
-            <td class="py-2.5 pr-3 font-semibold text-slate-100">${escapeHtml(a.target)}</td>
-            <td class="py-2.5 pr-3 text-slate-600">${escapeHtml(a.action)}</td>
-            <td class="py-2.5 whitespace-nowrap"><span class="px-2 py-0.5 rounded-full bg-indigo-50 text-indigo-700 text-[11px] font-semibold">${escapeHtml(a.state)}</span></td>
+          <tr>
+            <td class="py-2.5 pr-3 whitespace-nowrap"><span class="priority-chip ${priorityTone}">${escapeHtml(a.priority)}</span></td>
+            <td class="py-2.5 pr-3 font-medium whitespace-nowrap">${escapeHtml(a.component)}</td>
+            <td class="py-2.5 pr-3 font-semibold">${escapeHtml(a.target)}</td>
+            <td class="py-2.5 pr-3">${escapeHtml(a.action)}</td>
+            <td class="py-2.5 whitespace-nowrap"><span class="status-chip status-${stateTone}">${escapeHtml(a.state)}</span></td>
           </tr>
         `;
       }).join('');
@@ -476,15 +576,15 @@
         data: {
           labels: modLabels,
           datasets: [
-            { label: 'Completed', data: modDone, backgroundColor: '#10b981', borderRadius: 4 },
-            { label: 'Pending', data: modPend, backgroundColor: '#f59e0b', borderRadius: 4 }
+            { label: 'Completed', data: modDone, backgroundColor: '#34d399', borderRadius: 5 },
+            { label: 'Pending', data: modPend, backgroundColor: '#fbbf24', borderRadius: 5 }
           ]
         },
         options: {
           responsive: true,
           maintainAspectRatio: false,
-          scales: { x: { stacked: true, grid: { display: false }, ticks: { font: { size: 10 } } }, y: { stacked: true, beginAtZero: true } },
-          plugins: { legend: { position: 'top' } }
+          scales: { x: { stacked:true, grid:{display:false}, ticks:{color:'#cbd5e1',font:{size:10},autoSkip:true,maxRotation:35,minRotation:0} }, y: { stacked:true, beginAtZero:true, grid:{color:'rgba(148,163,184,.14)'}, ticks:{color:'#94a3b8',precision:0} } },
+          plugins: { legend: { position: 'top', labels: { color:'#cbd5e1', boxWidth:12, usePointStyle:true, font:{size:11} } }, tooltip:{enabled:true} }
         }
       });
 
@@ -500,14 +600,14 @@
         data: {
           labels: yearLabels,
           datasets: [
-            { label: 'Completed', data: yrDone, backgroundColor: '#1B365D', borderRadius: 4 },
-            { label: 'Pending', data: yrPend, backgroundColor: '#818cf8', borderRadius: 4 }
+            { label: 'Completed', data: yrDone, backgroundColor: '#34d399', borderRadius: 5 },
+            { label: 'Pending', data: yrPend, backgroundColor: '#fbbf24', borderRadius: 5 }
           ]
         },
         options: {
           responsive: true,
           maintainAspectRatio: false,
-          scales: { x: { stacked: true, grid: { display: false }, ticks: { font: { size: 11 } } }, y: { stacked: true, beginAtZero: true } },
+          scales: { x: { stacked:true, grid:{display:false}, ticks:{color:'#cbd5e1',font:{size:11}} }, y: { stacked:true, beginAtZero:true, grid:{color:'rgba(148,163,184,.14)'}, ticks:{color:'#94a3b8',precision:0} } },
           plugins: { legend: { position: 'top' } }
         }
       });
@@ -522,13 +622,13 @@
         type: 'bar',
         data: {
           labels: topTypes.map(t => t[0]),
-          datasets: [{ label: 'Records', data: topTypes.map(t => t[1]), backgroundColor: '#0284c7', borderRadius: 4 }]
+          datasets: [{ label: 'Records', data: topTypes.map(t => t[1]), backgroundColor: '#38bdf8', borderRadius: 5 }]
         },
         options: {
           indexAxis: 'y',
           responsive: true,
           maintainAspectRatio: false,
-          scales: { x: { beginAtZero: true }, y: { grid: { display: false }, ticks: { font: { size: 11 } } } },
+          scales: { x:{beginAtZero:true,grid:{color:'rgba(148,163,184,.14)'},ticks:{color:'#94a3b8',precision:0}}, y:{grid:{display:false},ticks:{color:'#cbd5e1',font:{size:11}}} },
           plugins: { legend: { display: false } }
         }
       });
@@ -549,14 +649,14 @@
           labels: ['ORCID Synced', 'Verify / To Sync', 'Not Yet Synced', 'N/A (Certs / Profiles)'],
           datasets: [{
             data: [synced, eligible, notSynced, notApplicable],
-            backgroundColor: ['#10b981', '#6366f1', '#f59e0b', '#cbd5e1'],
+            backgroundColor: ['#34d399', '#60a5fa', '#fbbf24', '#94a3b8'],
             borderWidth: 1
           }]
         },
         options: {
           responsive: true,
           maintainAspectRatio: false,
-          plugins: { legend: { position: 'bottom', labels: { boxWidth: 12, font: { size: 11 } } } }
+          plugins: { legend: { position: 'bottom', labels: { color:'#cbd5e1', boxWidth:12, padding:14, usePointStyle:true, font:{size:11} } } }
         }
       });
     }
@@ -579,17 +679,17 @@
       }
 
       tbody.innerHTML = pageRows.map(r => {
-        const stCls = r.status === 'Completed' ? 'bg-emerald-50 text-emerald-700 border-emerald-200' : 'bg-amber-50 text-amber-700 border-amber-200';
-        const orcidCls = isOrcidLinked(r.orcid) ? 'bg-indigo-50 text-indigo-700' : 'bg-slate-100 text-slate-400';
+        const stTone = getStatusTone(r.status);
+        const orcidTone = getOrcidTone(r.orcid);
         return `
-          <tr class="hover:bg-slate-50">
+          <tr>
             <td class="py-2.5 pr-3 font-mono font-semibold text-slate-700 whitespace-nowrap">${escapeHtml(r.id)}</td>
             <td class="py-2.5 pr-3 text-slate-600 whitespace-nowrap">${escapeHtml(r.module)}</td>
             <td class="py-2.5 pr-3 font-medium text-slate-100 max-w-xs">${escapeHtml(r.title)}</td>
             <td class="py-2.5 pr-3 text-slate-600 whitespace-nowrap">${escapeHtml(r.type)}</td>
             <td class="py-2.5 pr-3 text-slate-600 whitespace-nowrap">${escapeHtml(r.year)}</td>
-            <td class="py-2.5 pr-3 whitespace-nowrap"><span class="px-2 py-0.5 rounded-full border text-[11px] font-semibold ${stCls}">${escapeHtml(r.status)}</span></td>
-            <td class="py-2.5 pr-3 whitespace-nowrap"><span class="px-2 py-0.5 rounded-md text-[11px] font-medium ${orcidCls}">${escapeHtml(r.orcid)}</span></td>
+            <td class="py-2.5 pr-3 whitespace-nowrap"><span class="status-chip status-${stTone}">${escapeHtml(r.status)}</span></td>
+            <td class="py-2.5 pr-3 whitespace-nowrap"><span class="orcid-chip orcid-${orcidTone}">${escapeHtml(r.orcid)}</span></td>
             <td class="py-2.5 text-slate-600 max-w-xs">${escapeHtml(r.next)}</td>
           </tr>
         `;
