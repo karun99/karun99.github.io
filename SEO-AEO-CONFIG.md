@@ -1,6 +1,6 @@
 # SEO / AEO Configuration — karun99.github.io
 
-**Last updated:** 2026-10-26  
+**Last updated:** 2026-12-04  
 **Site:** https://karun99.github.io  
 **Primary target query:** "Sai Karun Nandipati" / "who is Sai Karun Nandipati"
 
@@ -13,7 +13,7 @@
 | Full name          | Sai Karun Nandipati |
 | Also known as      | Sai Karun, Saikarun, Karun Nandipati, N.S. Sai Karun |
 | Current role 1     | Assistant Professor, Department of Data Science & Artificial Intelligence, PB Siddhartha College of Arts and Science |
-| Current role 2     | Content Writer, Yes&Yes Publications (content drafting, data writing, data accuracy) |
+| Current role 2     | Project Manager, Yes&Yes Publications (content drafting, data writing, data accuracy) |
 | Previous role      | Assistant Professor, KBN College (2023–2026) |
 | ORCID              | 0009-0007-9218-9750 |
 | Google Scholar     | https://scholar.google.com/citations?user=qD-LRh4AAAAJ |
@@ -55,6 +55,7 @@
 | 0.8 | /services.html | Services | monthly |
 | 0.8 | /learner-resources.html | Learning resources | monthly |
 | 0.8 | /contact.html | Contact | monthly |
+| 0.8 | /Metadata.html | Research profile, scholarly identifiers and metadata dashboard | weekly |
 
 **Non-indexed pages (must stay `noindex, follow` and must NOT appear in `sitemap.xml`):**
 
@@ -148,3 +149,17 @@
 
 **File purpose:** Single source of truth for SEO/AEO decisions.  
 Keep this file updated whenever identity facts or priorities change.
+
+
+## 10. Research identity and evidence links
+
+The research profile page is the canonical hub for scholarly identifiers and research repositories: https://karun99.github.io/Metadata.html
+
+- ORCID: https://orcid.org/0009-0007-9218-9750
+- Google Scholar: https://scholar.google.com/citations?user=qD-LRh4AAAAJ
+- INFLIBNET Vidwan: https://vidwan.inflibnet.ac.in/profile/394004
+- ResearchGate: https://www.researchgate.net/profile/Sai-Karun-Nandipati
+- GitHub research repositories: https://github.com/karun99
+- Persistent research records: https://doi.org/10.13140/RG.2.2.30217.35681 and https://doi.org/10.5281/zenodo.24271366
+
+DOI records and profile links must not be presented as proof of journal acceptance or publication.
