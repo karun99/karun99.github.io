@@ -8,22 +8,49 @@
   <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Fira+Code:wght@400;500&family=Lato:wght@300;400;700&family=Orbitron:wght@400;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/style.css" />
   <style>
-    body { font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif; }
-    html { scroll-behavior: smooth; }
+    html { scroll-behavior:smooth; }
+    body { font-family:'Lato',sans-serif; background:#020617; color:#e2e8f0; }
+    .dashboard-toolbar { background:rgba(2,6,23,.97); border-bottom:1px solid rgba(148,163,184,.18); }
+    .dashboard-card { background:rgba(15,23,42,.82)!important; border-color:rgba(148,163,184,.2)!important; color:#e2e8f0!important; }
+    .dashboard-card h2,.dashboard-card h3,.dashboard-card th { color:#f8fafc!important; }
+    .dashboard-card p,.dashboard-card label,.dashboard-card span,.dashboard-card td { color:#cbd5e1; }
+    .dashboard-input { background:#0f172a!important; color:#f8fafc!important; border-color:rgba(148,163,184,.3)!important; }
+    .dashboard-input option { background:#0f172a; color:#f8fafc; }
+    .dashboard-title { font-family:'Orbitron',sans-serif; }
+    .dashboard-card a { color:#67e8f9; }
+    .dashboard-card button:focus-visible,.dashboard-card a:focus-visible,.dashboard-input:focus-visible { outline:2px solid #06b6d4; outline-offset:2px; }
+    .dashboard-table-wrap { overflow-x:auto; }
   </style>
 </head>
-<body class="bg-slate-50 text-slate-900 antialiased">
+<body class="bg-slate-50 text-slate-100 antialiased">
 
-  <!-- Top Header -->
-  <header class="sticky top-0 z-40 bg-white/95 backdrop-blur border-b border-slate-200">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-3">
+<!-- nav:start -->
+<a class="skip-link" href="#main">Skip to main content</a>
+<header class="site-header">
+<nav class="site-nav" aria-label="Primary"><div class="container site-nav__inner">
+<a class="site-nav__brand" href="index.html">S<span class="text-gold">AI</span>KARUN</a>
+<ul class="site-nav__list">
+<li><a href="index.html">Home</a></li><li><a href="about.html">About</a></li><li><a href="works.html">Works</a></li><li><a href="projects.html">Projects</a></li><li><a href="learner-resources.html">Resources</a></li><li><a href="Metadata.html" aria-current="page">Metadata</a></li><li><a href="contact.html">Contact</a></li>
+</ul>
+<div class="site-nav__more"><button class="site-nav__more-btn" type="button" aria-expanded="false" aria-controls="site-nav-more">MORE<i class="fas fa-chevron-down site-nav__more-caret" aria-hidden="true"></i></button>
+<ul class="site-nav__more-menu" id="site-nav-more" hidden><li><a href="services.html">Services</a></li><li><a href="prompts-and-mcp.html">Prompts &amp; MCP</a></li><li><a href="answers.html">Answers &amp; SEO/AEO</a></li></ul></div>
+<button class="site-nav__toggle" type="button" aria-expanded="false" aria-controls="site-menu" aria-label="Open main menu"><span class="site-nav__toggle-bar" aria-hidden="true"></span><span class="site-nav__toggle-bar" aria-hidden="true"></span><span class="site-nav__toggle-bar" aria-hidden="true"></span></button>
+</div></nav>
+<div class="site-menu" id="site-menu" hidden><ul class="site-menu__list"><li><a href="index.html">Home</a></li><li><a href="about.html">About</a></li><li><a href="works.html">Works</a></li><li><a href="projects.html">Projects</a></li><li><a href="learner-resources.html">Resources</a></li><li><a href="Metadata.html" aria-current="page">Metadata dashboard</a></li><li><a href="contact.html">Contact</a></li><li class="site-menu__heading">More</li><li><a href="services.html">Services</a></li><li><a href="prompts-and-mcp.html">Prompts &amp; MCP</a></li><li><a href="answers.html">Answers &amp; SEO/AEO</a></li></ul></div>
+</header>
+<!-- nav:end -->
+
+  <!-- Dashboard actions -->
+  <div class="dashboard-toolbar sticky top-0 z-40 backdrop-blur">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 min-h-16 flex items-center justify-between gap-3">
       <div class="flex items-center gap-3 min-w-0">
         <div class="w-9 h-9 rounded-lg bg-[#1B365D] text-white flex items-center justify-center font-bold text-sm shrink-0">MD</div>
         <div class="truncate">
-          <div class="font-bold text-slate-900 text-sm sm:text-base truncate">Research Portfolio Metadata Dashboard</div>
-          <div class="text-xs text-slate-500 hidden sm:block truncate">N.S. Sai Karun • ORCID 0009-0007-9218-9750 • 10-Tab Workbook Analytics</div>
+          <div class="font-bold text-white text-sm sm:text-base truncate">Research Portfolio Metadata Dashboard</div>
+          <div class="text-xs text-slate-400 hidden sm:block truncate">N.S. Sai Karun • ORCID 0009-0007-9218-9750 • 10-Tab Workbook Analytics</div>
         </div>
       </div>
       <div class="flex items-center gap-2 shrink-0">
@@ -38,12 +65,12 @@
         </a>
       </div>
     </div>
-  </header>
+  </div>
 
-  <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 space-y-6">
+  <main id="main" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 space-y-6">
 
     <!-- Drive & Workbook Metadata Strip -->
-    <section class="bg-gradient-to-r from-[#1B365D] to-[#234776] text-white rounded-2xl p-5 shadow-sm">
+    <section class="bg-gradient-to-r from-slate-900 via-slate-900 to-cyan-950 border border-cyan-400/20 text-white rounded-2xl p-5 shadow-sm">
       <div class="grid lg:grid-cols-12 gap-4 items-center">
         <div class="lg:col-span-7 space-y-1.5">
           <div class="inline-flex items-center gap-2 text-[11px] font-bold uppercase tracking-wider text-emerald-300">
@@ -78,31 +105,31 @@
     </section>
 
     <!-- Global Filter Bar -->
-    <section class="bg-white rounded-2xl border border-slate-200 p-4 shadow-sm">
+    <section class="dashboard-card rounded-2xl border border-slate-200 p-4 shadow-sm">
       <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-12 gap-3 items-end">
         <div class="lg:col-span-3">
-          <label for="filter-module" class="block text-[11px] font-bold uppercase tracking-wider text-slate-500 mb-1">Operational Module</label>
-          <select id="filter-module" class="w-full rounded-xl border border-slate-300 px-3 py-2 text-xs sm:text-sm bg-white focus:outline-none focus:ring-2 focus:ring-[#1B365D]">
+          <label for="filter-module" class="block text-[11px] font-bold uppercase tracking-wider text-slate-400 mb-1">Operational Module</label>
+          <select id="filter-module" class="w-full rounded-xl border border-slate-300 px-3 py-2 text-xs sm:text-sm dashboard-input focus:outline-none focus:ring-2 focus:ring-cyan-500">
             <option value="ALL">All 7 Operational Modules</option>
           </select>
         </div>
         <div class="lg:col-span-3">
-          <span class="block text-[11px] font-bold uppercase tracking-wider text-slate-500 mb-1">Classification Status</span>
+          <span class="block text-[11px] font-bold uppercase tracking-wider text-slate-400 mb-1">Classification Status</span>
           <div class="grid grid-cols-3 bg-slate-100 p-1 rounded-xl text-xs font-semibold">
             <button type="button" data-status="ALL" class="status-btn py-1.5 rounded-lg bg-[#1B365D] text-white transition-colors">All</button>
-            <button type="button" data-status="Completed" class="status-btn py-1.5 rounded-lg text-slate-600 hover:text-slate-900 transition-colors">Completed</button>
-            <button type="button" data-status="Pending" class="status-btn py-1.5 rounded-lg text-slate-600 hover:text-slate-900 transition-colors">Pending</button>
+            <button type="button" data-status="Completed" class="status-btn py-1.5 rounded-lg text-slate-600 hover:text-slate-100 transition-colors">Completed</button>
+            <button type="button" data-status="Pending" class="status-btn py-1.5 rounded-lg text-slate-600 hover:text-slate-100 transition-colors">Pending</button>
           </div>
         </div>
         <div class="lg:col-span-2">
-          <label for="filter-year" class="block text-[11px] font-bold uppercase tracking-wider text-slate-500 mb-1">Year / Period</label>
-          <select id="filter-year" class="w-full rounded-xl border border-slate-300 px-3 py-2 text-xs sm:text-sm bg-white focus:outline-none focus:ring-2 focus:ring-[#1B365D]">
+          <label for="filter-year" class="block text-[11px] font-bold uppercase tracking-wider text-slate-400 mb-1">Year / Period</label>
+          <select id="filter-year" class="w-full rounded-xl border border-slate-300 px-3 py-2 text-xs sm:text-sm dashboard-input focus:outline-none focus:ring-2 focus:ring-cyan-500">
             <option value="ALL">All Years</option>
           </select>
         </div>
         <div class="lg:col-span-3">
-          <label for="filter-search" class="block text-[11px] font-bold uppercase tracking-wider text-slate-500 mb-1">Search Metadata</label>
-          <input id="filter-search" type="text" placeholder="Search title, ID, type, org..." class="w-full rounded-xl border border-slate-300 px-3 py-2 text-xs sm:text-sm focus:outline-none focus:ring-2 focus:ring-[#1B365D]" />
+          <label for="filter-search" class="block text-[11px] font-bold uppercase tracking-wider text-slate-400 mb-1">Search Metadata</label>
+          <input id="filter-search" type="text" placeholder="Search title, ID, type, org..." class="w-full rounded-xl border border-slate-300 px-3 py-2 text-xs sm:text-sm focus:outline-none focus:ring-2 focus:ring-cyan-500" />
         </div>
         <div class="lg:col-span-1">
           <button id="reset-filters-btn" type="button" class="w-full py-2 px-3 rounded-xl border border-slate-300 hover:bg-slate-100 text-xs font-semibold text-slate-700 transition-colors">
@@ -114,69 +141,69 @@
 
     <!-- 5 Dynamic KPI Cards -->
     <section class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-3 sm:gap-4">
-      <div class="bg-white rounded-2xl border border-slate-200 p-4 shadow-sm">
-        <div class="text-[11px] font-bold uppercase tracking-wider text-slate-500">Filtered Records</div>
-        <div id="kpi-total" class="text-2xl sm:text-3xl font-extrabold text-slate-900 mt-1">169</div>
-        <div class="text-xs text-slate-500 mt-0.5">Active view count</div>
+      <div class="dashboard-card rounded-2xl border border-slate-200 p-4 shadow-sm">
+        <div class="text-[11px] font-bold uppercase tracking-wider text-slate-400">Filtered Records</div>
+        <div id="kpi-total" class="text-2xl sm:text-3xl font-extrabold text-slate-100 mt-1">169</div>
+        <div class="text-xs text-slate-400 mt-0.5">Active view count</div>
       </div>
-      <div class="bg-white rounded-2xl border border-emerald-200 p-4 shadow-sm">
+      <div class="dashboard-card rounded-2xl border border-emerald-200 p-4 shadow-sm">
         <div class="text-[11px] font-bold uppercase tracking-wider text-emerald-700">Completed</div>
         <div id="kpi-completed" class="text-2xl sm:text-3xl font-extrabold text-emerald-600 mt-1">120</div>
-        <div class="text-xs text-slate-500 mt-0.5">Verified &amp; ready</div>
+        <div class="text-xs text-slate-400 mt-0.5">Verified &amp; ready</div>
       </div>
-      <div class="bg-white rounded-2xl border border-amber-200 p-4 shadow-sm">
+      <div class="dashboard-card rounded-2xl border border-amber-200 p-4 shadow-sm">
         <div class="text-[11px] font-bold uppercase tracking-wider text-amber-700">Pending</div>
         <div id="kpi-pending" class="text-2xl sm:text-3xl font-extrabold text-amber-600 mt-1">49</div>
-        <div class="text-xs text-slate-500 mt-0.5">In pipeline / draft</div>
+        <div class="text-xs text-slate-400 mt-0.5">In pipeline / draft</div>
       </div>
-      <div class="bg-white rounded-2xl border border-slate-200 p-4 shadow-sm">
+      <div class="dashboard-card rounded-2xl border border-slate-200 p-4 shadow-sm">
         <div class="text-[11px] font-bold uppercase tracking-wider text-[#1B365D]">Readiness Rate</div>
         <div id="kpi-readiness" class="text-2xl sm:text-3xl font-extrabold text-[#1B365D] mt-1">71.0%</div>
-        <div class="text-xs text-slate-500 mt-0.5">Completed / Total</div>
+        <div class="text-xs text-slate-400 mt-0.5">Completed / Total</div>
       </div>
-      <div class="col-span-2 sm:col-span-1 bg-white rounded-2xl border border-indigo-200 p-4 shadow-sm">
+      <div class="col-span-2 sm:col-span-1 dashboard-card rounded-2xl border border-indigo-200 p-4 shadow-sm">
         <div class="text-[11px] font-bold uppercase tracking-wider text-indigo-700">ORCID Linked</div>
         <div id="kpi-orcid" class="text-2xl sm:text-3xl font-extrabold text-indigo-600 mt-1">21</div>
-        <div class="text-xs text-slate-500 mt-0.5">Synced or eligible</div>
+        <div class="text-xs text-slate-400 mt-0.5">Synced or eligible</div>
       </div>
     </section>
 
     <!-- 2x2 Chart.js Analytics Grid -->
     <section class="grid lg:grid-cols-2 gap-6">
-      <div class="bg-white rounded-2xl border border-slate-200 p-5 shadow-sm">
+      <div class="dashboard-card rounded-2xl border border-slate-200 p-5 shadow-sm">
         <div class="mb-3">
-          <h2 class="font-bold text-slate-900 text-sm sm:text-base">Module Readiness Breakdown</h2>
-          <p class="text-xs text-slate-500">Completed vs. Pending records across operational tabs</p>
+          <h2 class="font-bold text-slate-100 text-sm sm:text-base">Module Readiness Breakdown</h2>
+          <p class="text-xs text-slate-400">Completed vs. Pending records across operational tabs</p>
         </div>
         <div class="relative h-72">
           <canvas id="moduleChart"></canvas>
         </div>
       </div>
 
-      <div class="bg-white rounded-2xl border border-slate-200 p-5 shadow-sm">
+      <div class="dashboard-card rounded-2xl border border-slate-200 p-5 shadow-sm">
         <div class="mb-3">
-          <h2 class="font-bold text-slate-900 text-sm sm:text-base">Temporal Activity Timeline</h2>
-          <p class="text-xs text-slate-500">Distribution of records by year and ongoing status</p>
+          <h2 class="font-bold text-slate-100 text-sm sm:text-base">Temporal Activity Timeline</h2>
+          <p class="text-xs text-slate-400">Distribution of records by year and ongoing status</p>
         </div>
         <div class="relative h-72">
           <canvas id="yearChart"></canvas>
         </div>
       </div>
 
-      <div class="bg-white rounded-2xl border border-slate-200 p-5 shadow-sm">
+      <div class="dashboard-card rounded-2xl border border-slate-200 p-5 shadow-sm">
         <div class="mb-3">
-          <h2 class="font-bold text-slate-900 text-sm sm:text-base">Top Research &amp; Credential Types</h2>
-          <p class="text-xs text-slate-500">Most frequent output and credential categories in current filter</p>
+          <h2 class="font-bold text-slate-100 text-sm sm:text-base">Top Research &amp; Credential Types</h2>
+          <p class="text-xs text-slate-400">Most frequent output and credential categories in current filter</p>
         </div>
         <div class="relative h-72">
           <canvas id="typeChart"></canvas>
         </div>
       </div>
 
-      <div class="bg-white rounded-2xl border border-slate-200 p-5 shadow-sm">
+      <div class="dashboard-card rounded-2xl border border-slate-200 p-5 shadow-sm">
         <div class="mb-3">
-          <h2 class="font-bold text-slate-900 text-sm sm:text-base">ORCID Sync &amp; Eligibility Status</h2>
-          <p class="text-xs text-slate-500">Synced vs. pending-sync coverage across scholarly records</p>
+          <h2 class="font-bold text-slate-100 text-sm sm:text-base">ORCID Sync &amp; Eligibility Status</h2>
+          <p class="text-xs text-slate-400">Synced vs. pending-sync coverage across scholarly records</p>
         </div>
         <div class="relative h-72">
           <canvas id="orcidChart"></canvas>
@@ -185,18 +212,18 @@
     </section>
 
     <!-- Immediate Action Matrix -->
-    <section class="bg-white rounded-2xl border border-slate-200 p-5 shadow-sm">
+    <section class="dashboard-card rounded-2xl border border-slate-200 p-5 shadow-sm">
       <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-4">
         <div>
-          <h2 class="font-bold text-slate-900 text-base">Immediate Submission &amp; Pipeline Action Matrix</h2>
-          <p class="text-xs text-slate-500">Priority P1–P3 tasks extracted from the Summary cockpit</p>
+          <h2 class="font-bold text-slate-100 text-base">Immediate Submission &amp; Pipeline Action Matrix</h2>
+          <p class="text-xs text-slate-400">Priority P1–P3 tasks extracted from the Summary cockpit</p>
         </div>
         <span class="text-xs font-semibold px-2.5 py-1 rounded-full bg-amber-50 text-amber-800 border border-amber-200 self-start sm:self-auto">7 Priority Items</span>
       </div>
-      <div class="overflow-x-auto">
+      <div class="dashboard-table-wrap overflow-x-auto">
         <table class="w-full text-left border-collapse text-xs sm:text-sm">
           <thead>
-            <tr class="border-b border-slate-200 text-[11px] uppercase tracking-wider text-slate-500">
+            <tr class="border-b border-slate-200 text-[11px] uppercase tracking-wider text-slate-400">
               <th class="py-2.5 pr-3">Priority</th>
               <th class="py-2.5 pr-3">Component</th>
               <th class="py-2.5 pr-3">Target Activity / Work</th>
@@ -210,11 +237,11 @@
     </section>
 
     <!-- Metadata Records Explorer -->
-    <section class="bg-white rounded-2xl border border-slate-200 p-5 shadow-sm space-y-4">
+    <section class="dashboard-card rounded-2xl border border-slate-200 p-5 shadow-sm space-y-4">
       <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
         <div>
-          <h2 class="font-bold text-slate-900 text-base">Metadata Records Explorer</h2>
-          <p id="table-count-label" class="text-xs text-slate-500">Showing 169 matching records</p>
+          <h2 class="font-bold text-slate-100 text-base">Metadata Records Explorer</h2>
+          <p id="table-count-label" class="text-xs text-slate-400">Showing 169 matching records</p>
         </div>
         <div class="flex items-center gap-2">
           <button id="prev-page-btn" type="button" class="px-3 py-1.5 rounded-lg border border-slate-300 text-xs font-semibold text-slate-700 hover:bg-slate-100 disabled:opacity-40">Prev</button>
@@ -223,10 +250,10 @@
         </div>
       </div>
 
-      <div class="overflow-x-auto">
+      <div class="dashboard-table-wrap overflow-x-auto">
         <table class="w-full text-left border-collapse text-xs">
           <thead>
-            <tr class="border-b border-slate-200 text-[11px] uppercase tracking-wider text-slate-500">
+            <tr class="border-b border-slate-200 text-[11px] uppercase tracking-wider text-slate-400">
               <th class="py-2.5 pr-3">ID</th>
               <th class="py-2.5 pr-3">Module</th>
               <th class="py-2.5 pr-3">Title / Activity</th>
@@ -329,7 +356,7 @@
           <tr class="hover:bg-slate-50">
             <td class="py-2.5 pr-3 whitespace-nowrap"><span class="px-2 py-0.5 rounded-md border text-[11px] font-bold ${badgeCls}">${escapeHtml(a.priority)}</span></td>
             <td class="py-2.5 pr-3 font-medium text-slate-700 whitespace-nowrap">${escapeHtml(a.component)}</td>
-            <td class="py-2.5 pr-3 font-semibold text-slate-900">${escapeHtml(a.target)}</td>
+            <td class="py-2.5 pr-3 font-semibold text-slate-100">${escapeHtml(a.target)}</td>
             <td class="py-2.5 pr-3 text-slate-600">${escapeHtml(a.action)}</td>
             <td class="py-2.5 whitespace-nowrap"><span class="px-2 py-0.5 rounded-full bg-indigo-50 text-indigo-700 text-[11px] font-semibold">${escapeHtml(a.state)}</span></td>
           </tr>
@@ -462,18 +489,18 @@
 
       const tbody = document.getElementById('records-tbody');
       if (!pageRows.length) {
-        tbody.innerHTML = '<tr><td colspan="8" class="py-8 text-center text-slate-500">No metadata records match your current filters.</td></tr>';
+        tbody.innerHTML = '<tr><td colspan="8" class="py-8 text-center text-slate-400">No metadata records match your current filters.</td></tr>';
         return;
       }
 
       tbody.innerHTML = pageRows.map(r => {
         const stCls = r.status === 'Completed' ? 'bg-emerald-50 text-emerald-700 border-emerald-200' : 'bg-amber-50 text-amber-700 border-amber-200';
-        const orcidCls = isOrcidLinked(r.orcid) ? 'bg-indigo-50 text-indigo-700' : 'bg-slate-100 text-slate-500';
+        const orcidCls = isOrcidLinked(r.orcid) ? 'bg-indigo-50 text-indigo-700' : 'bg-slate-100 text-slate-400';
         return `
           <tr class="hover:bg-slate-50">
             <td class="py-2.5 pr-3 font-mono font-semibold text-slate-700 whitespace-nowrap">${escapeHtml(r.id)}</td>
             <td class="py-2.5 pr-3 text-slate-600 whitespace-nowrap">${escapeHtml(r.module)}</td>
-            <td class="py-2.5 pr-3 font-medium text-slate-900 max-w-xs">${escapeHtml(r.title)}</td>
+            <td class="py-2.5 pr-3 font-medium text-slate-100 max-w-xs">${escapeHtml(r.title)}</td>
             <td class="py-2.5 pr-3 text-slate-600 whitespace-nowrap">${escapeHtml(r.type)}</td>
             <td class="py-2.5 pr-3 text-slate-600 whitespace-nowrap">${escapeHtml(r.year)}</td>
             <td class="py-2.5 pr-3 whitespace-nowrap"><span class="px-2 py-0.5 rounded-full border text-[11px] font-semibold ${stCls}">${escapeHtml(r.status)}</span></td>
@@ -515,7 +542,7 @@
         filterStatus = btn.dataset.status;
         document.querySelectorAll('.status-btn').forEach(b => {
           const active = b.dataset.status === filterStatus;
-          b.className = `status-btn py-1.5 rounded-lg transition-colors ${active ? 'bg-[#1B365D] text-white' : 'text-slate-600 hover:text-slate-900'}`;
+          b.className = `status-btn py-1.5 rounded-lg transition-colors ${active ? 'bg-[#1B365D] text-white' : 'text-slate-600 hover:text-slate-100'}`;
         });
         currentPage = 1;
         renderAll();
@@ -545,7 +572,7 @@
       document.getElementById('filter-search').value = '';
       document.querySelectorAll('.status-btn').forEach(b => {
         const active = b.dataset.status === 'ALL';
-        b.className = `status-btn py-1.5 rounded-lg transition-colors ${active ? 'bg-[#1B365D] text-white' : 'text-slate-600 hover:text-slate-900'}`;
+        b.className = `status-btn py-1.5 rounded-lg transition-colors ${active ? 'bg-[#1B365D] text-white' : 'text-slate-600 hover:text-slate-100'}`;
       });
       renderAll();
     });
