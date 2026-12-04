@@ -8,7 +8,7 @@ section still read "LOADING PROJECTS..." from the deleted JavaScript renderer).
 
 This script renders the main content of every indexable page to text. Shared
 chrome (nav, footer, loader, modals) is dropped, because repeating the same
-navigation nine times wastes context that the model needs for the content.
+navigation ten times wastes context that the model needs for the content.
 
 Usage:
     python3 tools/sync-llms.py           # rewrite llms-full.txt
