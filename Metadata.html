@@ -85,7 +85,7 @@
       --state-neutral:#cbd5e1; --state-neutral-bg:rgba(148,163,184,.12);
     }
     .dashboard-toolbar { position:sticky; top:var(--nav-height,80px); margin-top:var(--nav-height,80px); z-index:40; }
-    main#main { width:min(100% - 1.5rem, 1440px); padding-top:clamp(1rem,2.5vw,2rem); }
+    main#main { width:min(calc(100% - 1.5rem), 1440px); margin-inline:auto; padding-top:clamp(1rem,2.5vw,2rem); }
     .dashboard-toolbar > div { flex-wrap:wrap; padding-top:.55rem; padding-bottom:.55rem; }
     .dashboard-toolbar .shrink-0 { flex-wrap:wrap; }
     .dashboard-card { min-width:0; }
