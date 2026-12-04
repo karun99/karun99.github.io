@@ -84,7 +84,8 @@
       --state-risk:#fb7185; --state-risk-bg:rgba(244,63,94,.14);
       --state-neutral:#cbd5e1; --state-neutral-bg:rgba(148,163,184,.12);
     }
-    .dashboard-toolbar { position:sticky; top:var(--nav-height,80px); margin-top:var(--nav-height,80px); z-index:40; }\n    main#main { width:min(100% - 1.5rem, 1440px); padding-top:clamp(1rem,2.5vw,2rem); }
+    .dashboard-toolbar { position:sticky; top:var(--nav-height,80px); margin-top:var(--nav-height,80px); z-index:40; }
+    main#main { width:min(100% - 1.5rem, 1440px); padding-top:clamp(1rem,2.5vw,2rem); }
     .dashboard-toolbar > div { flex-wrap:wrap; padding-top:.55rem; padding-bottom:.55rem; }
     .dashboard-toolbar .shrink-0 { flex-wrap:wrap; }
     .dashboard-card { min-width:0; }
@@ -801,7 +802,8 @@
       const headers = ['id', 'module', 'title', 'type', 'status', 'year', 'orcid', 'org', 'next'];
       const esc = v => '"' + String(v || '').replace(/"/g, '""') + '"';
       const rows = [headers.join(','), ...filtered.map(r => headers.map(h => esc(r[h])).join(','))];
-      downloadFile('research_metadata_filtered.csv', rows.join('\n'), 'text/csv');
+      downloadFile('research_metadata_filtered.csv', rows.join('
+'), 'text/csv');
       showToast(`Exported ${filtered.length} records as CSV.`);
     });
 
