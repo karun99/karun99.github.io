@@ -48,7 +48,7 @@ His research focuses on Agentic AI ,
 multi-agent systems ,
 Generative AI ,
 Retrieval-Augmented Generation (RAG) , and
-Human-AI Symbiosis &mdash; the study of how
+Human-AI Symbiosis — the study of how
 intelligent systems and people collaborate effectively.
 
 Sai Karun Nandipati is the author of more than 30 books
@@ -106,9 +106,9 @@ saikarun085@gmail.com
 
 Profiles
 
-GitHub &middot;
-LinkedIn &middot;
-ORCID &middot;
+GitHub ·
+LinkedIn ·
+ORCID ·
 ResearchGate
 
 This site
@@ -129,6 +129,7 @@ Agentic AI
 
 Building autonomous systems that can reason, plan,
 and execute with precision.
+
 
 ## About & Journey
 
@@ -190,6 +191,7 @@ IPR & Patents
 Machine Learning
 NLP
 
+
 ## Research Library
 
 Source: https://karun99.github.io/works.html
@@ -198,7 +200,7 @@ Books, research papers and peer review, with a full text index.
 Books & Research Papers | Sai Karun Nandipati
 
 Research library and publications by Sai Karun Nandipati.
-&mdash;
+—
 This page is part of the official site of
 Sai Karun Nandipati , Assistant Professor in the
 Department of Data Science and Artificial Intelligence at
@@ -210,7 +212,7 @@ artificial intelligence. He is the author of more than 30 books on AI, including
 He also serves as Project Manager at Guiding Key Technologies.
 
 More about Sai Karun Nandipati
-&middot; AI answers & FAQ
+· AI answers & FAQ
 
 Publications and Works by Sai Karun Nandipati
 
@@ -222,95 +224,96 @@ Research papers (9)
 
 Peer-reviewed papers, conference papers and journal articles.
 
-Integrating Proximal Policy Optimization with Physically Realistic Simulation for Robust Autonomous Underwater Vehicle Control &mdash; Gazi University Journal of Science, 2026. Review
+Integrating Proximal Policy Optimization with Physically Realistic Simulation for Robust Autonomous Underwater Vehicle Control — Gazi University Journal of Science, 2026. Review
 
-A REVIEW ON MACHINE LEARNING APPROACH FOR TRACKING AND PREDICTING STUDENT PERFORMANCE &mdash; UIJES, 2025. identifier 10.53414.UIJES.5.2.21 (no working link)
+A REVIEW ON MACHINE LEARNING APPROACH FOR TRACKING AND PREDICTING STUDENT PERFORMANCE — UIJES, 2025. identifier 10.53414.UIJES.5.2.21 (no working link)
 
-Quality of LLM-Mediated Communication in Disabled Learning &mdash; Google Scholar, 2025. Journal Article
+Quality of LLM-Mediated Communication in Disabled Learning — Google Scholar, 2025. Journal Article
 
-An Analysis of Intrusion detection and penetration systems in the health care sector &mdash; ICRIT-2024, 2024. Conference
+An Analysis of Intrusion detection and penetration systems in the health care sector — ICRIT-2024, 2024. Conference
 
-Frontiers of Innovation in Deep Learning – Meta Learning &mdash; ICRIT-2024, 2024. Conference
+Frontiers of Innovation in Deep Learning – Meta Learning — ICRIT-2024, 2024. Conference
 
-Local Language Model – Unveiling Potential of decentralized Intelligence &mdash; ICRIT-2024, 2024. Conference
+Local Language Model – Unveiling Potential of decentralized Intelligence — ICRIT-2024, 2024. Conference
 
-WRNN-Driven Detection Mechanisms for Hairy Cell Leukemia &mdash; Unpublished, 2024. doi:10.13140/RG.2.2.28151.23202
+WRNN-Driven Detection Mechanisms for Hairy Cell Leukemia — Unpublished, 2024. doi:10.13140/RG.2.2.28151.23202
 
-Recent Trends in Deep Learning Algorithms and Their Applications &mdash; Emerging Trends, 2023. Conference
+Recent Trends in Deep Learning Algorithms and Their Applications — Emerging Trends, 2023. Conference
 
-The Engineering Of AI- Enabled system is Distinct From Other Engineering Disciplines &mdash; Emerging Trends, 2023. Conference
+The Engineering Of AI- Enabled system is Distinct From Other Engineering Disciplines — Emerging Trends, 2023. Conference
 
 Books (31)
 
 Books authored on artificial intelligence, agentic AI, RAG and prompt engineering.
 
-Agentic AI: Understanding and Building Autonomous Intelligent Systems &mdash; Amazon, 2025. Amazon
+Agentic AI: Understanding and Building Autonomous Intelligent Systems — Amazon, 2025. Amazon
 
-AI Education Strategies for Future-Proofing Curriculum Design &mdash; Book Chapter, 2025. Review
+AI Education Strategies for Future-Proofing Curriculum Design — Book Chapter, 2025. Review
 
-AI in Commerce: Transforming Business for the Digital Age &mdash; Amazon, 2025. Amazon
+AI in Commerce: Transforming Business for the Digital Age — Amazon, 2025. Amazon
 
-AI in E-Commerce: Revolutionizing Online Shopping &mdash; Amazon, 2025. Amazon
+AI in E-Commerce: Revolutionizing Online Shopping — Amazon, 2025. Amazon
 
-AI in Education: From Schooling to Research &mdash; Amazon, 2025. Amazon
+AI in Education: From Schooling to Research — Amazon, 2025. Amazon
 
-AI in the Classroom: From Chalkboards to Code &mdash; Amazon, 2025. Amazon
+AI in the Classroom: From Chalkboards to Code — Amazon, 2025. Amazon
 
-Artificial Intelligence - Intellect Born from Intelligence &mdash; Amazon, 2025. identifier 978-81-983232-3-1 (no working link)
+Artificial Intelligence - Intellect Born from Intelligence — Amazon, 2025. identifier 978-81-983232-3-1 (no working link)
 
-Artificial Intelligence in Biomedical Research &mdash; Amazon, 2025. Amazon
+Artificial Intelligence in Biomedical Research — Amazon, 2025. Amazon
 
-Augmented Creativity: The AI-Powered Revolution Reshaping the Next Generation &mdash; Amazon, 2025. Book
+Augmented Creativity: The AI-Powered Revolution Reshaping the Next Generation — Amazon, 2025. Book
 
-Building Multi-Agent Systems using HuggingFace Models &mdash; Amazon, 2025. Amazon
+Building Multi-Agent Systems using HuggingFace Models — Amazon, 2025. Amazon
 
-Data Mining: Concepts, Techniques, and Applications &mdash; Amazon, 2025. Amazon
+Data Mining: Concepts, Techniques, and Applications — Amazon, 2025. Amazon
 
-Digital Marketing Fundamentals &mdash; Amazon, 2025. identifier 978-81-980666-2-6 (no working link)
+Digital Marketing Fundamentals — Amazon, 2025. identifier 978-81-980666-2-6 (no working link)
 
-Foundations of RAG: Retrieval-Augmented Generation with LLMs &mdash; Amazon, 2025. Amazon
+Foundations of RAG: Retrieval-Augmented Generation with LLMs — Amazon, 2025. Amazon
 
-Generative AI: Transforming Real-Life Applications Across Sectors &mdash; Amazon, 2025. Amazon
+Generative AI: Transforming Real-Life Applications Across Sectors — Amazon, 2025. Amazon
 
-Human 2.0: The AI-Powered Evolution of Mind, Body, and Society &mdash; Amazon, 2025. Amazon
+Human 2.0: The AI-Powered Evolution of Mind, Body, and Society — Amazon, 2025. Amazon
 
-JavaScript in Action: 100 Practical Projects &mdash; Amazon, 2025. Amazon
+JavaScript in Action: 100 Practical Projects — Amazon, 2025. Amazon
 
-Journey with Python: Core Programming to Data Science and Al &mdash; Amazon, 2025. identifier 978-81-980666-6-4 (no working link)
+Journey with Python: Core Programming to Data Science and Al — Amazon, 2025. identifier 978-81-980666-6-4 (no working link)
 
-Leveraging Consciousness-Based Chatbots to Support Students Through Loss and Trauma &mdash; Book Chapter, 2025. 9798337327525
+Leveraging Consciousness-Based Chatbots to Support Students Through Loss and Trauma — Book Chapter, 2025. 9798337327525
 
-Linux Essentials 101: From Definition to Distribution Development &mdash; Amazon, 2025. 3639763718
+Linux Essentials 101: From Definition to Distribution Development — Amazon, 2025. 3639763718
 
-MASTERING FULL-STACK WEB DEVELOPMENT WITH MEAN STACK &mdash; Amazon, 2025. Amazon
+MASTERING FULL-STACK WEB DEVELOPMENT WITH MEAN STACK — Amazon, 2025. Amazon
 
-Mastering Java Programming: From Basics to Advanced Concepts &mdash; Amazon, 2025. identifier B0FBV64K8N (no working link)
+Mastering Java Programming: From Basics to Advanced Concepts — Amazon, 2025. identifier B0FBV64K8N (no working link)
 
-Mastering UI Design: Principles, Practices, and Innovations &mdash; Amazon, 2025. Amazon
+Mastering UI Design: Principles, Practices, and Innovations — Amazon, 2025. Amazon
 
-Mini Projects Using Python &mdash; Amazon, 2025. Amazon
+Mini Projects Using Python — Amazon, 2025. Amazon
 
-No Code Development - Empowering Everyone to Build the Future &mdash; Amazon, 2025. identifier 978-81-983232-6-2 (no working link)
+No Code Development - Empowering Everyone to Build the Future — Amazon, 2025. identifier 978-81-983232-6-2 (no working link)
 
-Prompt Engineering &mdash; Amazon, 2025. identifier 978-81-980666-0-2 (no working link)
+Prompt Engineering — Amazon, 2025. identifier 978-81-980666-0-2 (no working link)
 
-Research Methodology and Intellectual Property Rights &mdash; Amazon, 2025. identifier B0DWN7BRB1 (no working link)
+Research Methodology and Intellectual Property Rights — Amazon, 2025. identifier B0DWN7BRB1 (no working link)
 
-Social Network Analysis and Its Applications &mdash; Amazon, 2025. Amazon
+Social Network Analysis and Its Applications — Amazon, 2025. Amazon
 
-The Complete Guide to Web 3.0 &mdash; Amazon, 2025. Amazon
+The Complete Guide to Web 3.0 — Amazon, 2025. Amazon
 
-Transform Ideas into AI Projects: A Google AI Studio Guide &mdash; Amazon, 2025. Amazon
+Transform Ideas into AI Projects: A Google AI Studio Guide — Amazon, 2025. Amazon
 
-Web Development Using HTML, CSS, and JavaScript &mdash; Amazon, 2025. Amazon
+Web Development Using HTML, CSS, and JavaScript — Amazon, 2025. Amazon
 
-Mastering Object-Oriented Software Engineering with UML and PlantUML &mdash; Amazon, 2025. Amazon
+Mastering Object-Oriented Software Engineering with UML and PlantUML — Amazon, 2025. Amazon
 
 Peer review (1)
 
 Peer review work for journals and conferences.
 
-Peer review for IGI Global Book Chapter &mdash; IGI Global, 2025. Verification
+Peer review for IGI Global Book Chapter — IGI Global, 2025. Verification
+
 
 ## Research Profile & Metadata Dashboard
 
@@ -369,7 +372,7 @@ Google Drive Workbook Metadata
 •
 10 Tabs • 169 Operational Records
 
-Live Metadata Explorer & Submission Readiness
+Sai Karun Nandipati research profile and metadata — Live Metadata Explorer & Submission Readiness
 
 Interactive analytics over all 7 operational sheets, ORCID sync flags, temporal output (2020–2026), and priority action items.
 
@@ -480,6 +483,7 @@ Status
 ORCID
 Next Action
 
+
 ## Projects
 
 Source: https://karun99.github.io/projects.html
@@ -487,12 +491,12 @@ Open-source AI systems published on GitHub, with source links.
 
 32 Open-Source AI Projects by Sai Karun Nandipati | GitHub
 
-System Architecture
+Sai Karun Nandipati open-source AI projects — System Architecture
 
 Engineering the next generation of Agentic Workflows and Educational Intelligence.
 
 Open-source AI projects built by Sai Karun Nandipati.
-&mdash;
+—
 This page is part of the official site of
 Sai Karun Nandipati , Assistant Professor in the
 Department of Data Science and Artificial Intelligence at
@@ -504,7 +508,7 @@ artificial intelligence. His projects include S-AI, a multi-agent swarm framewor
 He also serves as Project Manager at Guiding Key Technologies.
 
 More about Sai Karun Nandipati
-&middot; AI answers & FAQ
+· AI answers & FAQ
 
 PORTFOLIO INDEX
 
@@ -835,7 +839,7 @@ PYTHON OLLAMA MCP TOOL CALLING
 DEPLOYED WEB APPS
 
 78 tracked website deployments by
-Sai Karun Nandipati &mdash; 77 were
+Sai Karun Nandipati — 77 were
 verified online on 2026-11-07 (66 on Netlify, 12 on Vercel): AI assistants,
 study tools, prompt libraries, research workspaces and student resources.
 
@@ -1610,7 +1614,7 @@ power-bi-tlm.vercel.app
 Visit site
 
 YOU AI ENGINE
-OFFLINE &mdash; DEPLOYMENT RETIRED
+OFFLINE — DEPLOYMENT RETIRED
 
 Personalized AI/search engine-style project
 
@@ -1619,163 +1623,163 @@ you-ai-engine.vercel.app
 
 Visit site
 
-PLAIN-TEXT INDEX (78 APPS &mdash; FOR AI ASSISTANTS)
+PLAIN-TEXT INDEX (78 APPS — FOR AI ASSISTANTS)
 
-Engers &mdash; A Power Rangers-style text adventure where bugs are villains, fixes are Ranger moves, and each episode writes an IEEE 830 software requirements specification. (Netlify)
+Engers — A Power Rangers-style text adventure where bugs are villains, fixes are Ranger moves, and each episode writes an IEEE 830 software requirements specification. (Netlify)
 
-WorkWrite &mdash; Writing/work productivity tool (Netlify)
+WorkWrite — Writing/work productivity tool (Netlify)
 
-Krew &mdash; Team collaboration / Miro-style workspace (Netlify)
+Krew — Team collaboration / Miro-style workspace (Netlify)
 
-Project Zoe &mdash; A self-hosted, bio-inspired AI agent built on a Drosophila connectome reservoir. (Netlify)
+Project Zoe — A self-hosted, bio-inspired AI agent built on a Drosophila connectome reservoir. (Netlify)
 
-PBSC 1410 Event &mdash; FutureProof orientation attendance sheet for PBSC 1410. (Netlify)
+PBSC 1410 Event — FutureProof orientation attendance sheet for PBSC 1410. (Netlify)
 
-Vaidyanath Prompt &mdash; Cultural/spiritual AI prompt library (Netlify)
+Vaidyanath Prompt — Cultural/spiritual AI prompt library (Netlify)
 
-KathaSastra &mdash; Stories/scripture learning platform (Netlify)
+KathaSastra — Stories/scripture learning platform (Netlify)
 
-Bhomi AI &mdash; Gujarati autonomous farming agent with satellite, weather and market-price information plus voice interaction. (Netlify)
+Bhomi AI — Gujarati autonomous farming agent with satellite, weather and market-price information plus voice interaction. (Netlify)
 
-Sahaja Prompt &mdash; Natural-language AI prompt library/marketplace (Netlify)
+Sahaja Prompt — Natural-language AI prompt library/marketplace (Netlify)
 
-Study Bot NSK &mdash; Study assistant chatbot (Netlify)
+Study Bot NSK — Study assistant chatbot (Netlify)
 
-Health QT &mdash; Quick health assessment/questionnaire tool (Netlify)
+Health QT — Quick health assessment/questionnaire tool (Netlify)
 
-Celebrum &mdash; Local-first AI memory/brain for agents (Netlify)
+Celebrum — Local-first AI memory/brain for agents (Netlify)
 
-AI Hmate &mdash; AI assistant/housemate helper (Netlify)
+AI Hmate — AI assistant/housemate helper (Netlify)
 
-You AI Project &mdash; Personalized AI tools/search project (Netlify)
+You AI Project — Personalized AI tools/search project (Netlify)
 
-AI Tact &mdash; AI interaction/contact tool (Netlify)
+AI Tact — AI interaction/contact tool (Netlify)
 
-Learn Bot &mdash; Open the deployed application for current feature details. (Netlify)
+Learn Bot — Open the deployed application for current feature details. (Netlify)
 
-Bio AI Assist &mdash; Biology manuscript/research assistant (Netlify)
+Bio AI Assist — Biology manuscript/research assistant (Netlify)
 
-Siddha Marga &mdash; Spiritual/philosophical path website (Netlify)
+Siddha Marga — Spiritual/philosophical path website (Netlify)
 
-WTUT AI &mdash; AI study/fact-check/flashcard tool (Netlify)
+WTUT AI — AI study/fact-check/flashcard tool (Netlify)
 
-Sherlock Bot &mdash; Username/social-media OSINT bot (Netlify)
+Sherlock Bot — Username/social-media OSINT bot (Netlify)
 
-Hack Bot AI &mdash; Cybersecurity/CTF AI assistant (Netlify)
+Hack Bot AI — Cybersecurity/CTF AI assistant (Netlify)
 
-YourSwarm &mdash; Multi-agent/swarm AI platform (Netlify)
+YourSwarm — Multi-agent/swarm AI platform (Netlify)
 
-Dunce AI &mdash; Experimental learning/AI bot (Netlify)
+Dunce AI — Experimental learning/AI bot (Netlify)
 
-AI EduBot &mdash; AI education/study chatbot (Netlify)
+AI EduBot — AI education/study chatbot (Netlify)
 
-Agnanveshaka &mdash; AI research/learning explorer (Netlify)
+Agnanveshaka — AI research/learning explorer (Netlify)
 
-BrandBot AI &mdash; Brand/marketing automation chatbot (Netlify)
+BrandBot AI — Brand/marketing automation chatbot (Netlify)
 
-Med Triage AI &mdash; Emergency clinical triage assistant (Netlify)
+Med Triage AI — Emergency clinical triage assistant (Netlify)
 
-Matruswara &mdash; Multi-agent comic generator. (Netlify)
+Matruswara — Multi-agent comic generator. (Netlify)
 
-MLDat &mdash; ML datasets/data tools (Netlify)
+MLDat — ML datasets/data tools (Netlify)
 
-EduRead &mdash; Educational reading/aptitude platform (Netlify)
+EduRead — Educational reading/aptitude platform (Netlify)
 
-AI HW &mdash; Open the deployed application for current feature details. (Netlify)
+AI HW — Open the deployed application for current feature details. (Netlify)
 
-AI Data Studio &mdash; AI data engineering/analytics studio (Netlify)
+AI Data Studio — AI data engineering/analytics studio (Netlify)
 
-EduWind AI &mdash; AI STEM/education learning platform (Netlify)
+EduWind AI — AI STEM/education learning platform (Netlify)
 
-Cosmic Vision &mdash; Astronomy/space visualization project (Netlify)
+Cosmic Vision — Astronomy/space visualization project (Netlify)
 
-AppIdea &mdash; App idea brainstorming/sharing platform (Netlify)
+AppIdea — App idea brainstorming/sharing platform (Netlify)
 
-LeCircle &mdash; Lifestyle/hospitality membership club (Netlify)
+LeCircle — Lifestyle/hospitality membership club (Netlify)
 
-VibeTut &mdash; Vibe-coding/haptics tutorial project (Netlify)
+VibeTut — Vibe-coding/haptics tutorial project (Netlify)
 
-mBridge &mdash; Cross-border CBDC payments platform (Netlify)
+mBridge — Cross-border CBDC payments platform (Netlify)
 
-Ideation Hackathon &mdash; Hackathon ideation/brainstorming project (Netlify)
+Ideation Hackathon — Hackathon ideation/brainstorming project (Netlify)
 
-NSK AI Task 1 &mdash; First AI task/assignment project (Netlify)
+NSK AI Task 1 — First AI task/assignment project (Netlify)
 
-Compliance Assessor &mdash; Compliance/security assessment tool (Netlify)
+Compliance Assessor — Compliance/security assessment tool (Netlify)
 
-BDA M1 &mdash; Big Data Analytics Module 1 project (Netlify)
+BDA M1 — Big Data Analytics Module 1 project (Netlify)
 
-mReduce &mdash; Browser-based MapReduce word-count educational simulator. (Netlify)
+mReduce — Browser-based MapReduce word-count educational simulator. (Netlify)
 
-GenAI BCA &mdash; Teaching and learning materials for the BCA Generative AI course. (Netlify)
+GenAI BCA — Teaching and learning materials for the BCA Generative AI course. (Netlify)
 
-Data Process &mdash; Data processing/form-handling project (Netlify)
+Data Process — Data processing/form-handling project (Netlify)
 
-IAI Notes &mdash; Intro to AI notes/study materials (Netlify)
+IAI Notes — Intro to AI notes/study materials (Netlify)
 
-Duncey &mdash; Playful experimental AI/study bot (Netlify)
+Duncey — Playful experimental AI/study bot (Netlify)
 
-ImgEnu3 &mdash; Image-related tool/generator (Netlify)
+ImgEnu3 — Image-related tool/generator (Netlify)
 
-Readme Pro &mdash; Open the deployed application for current feature details. (Netlify)
+Readme Pro — Open the deployed application for current feature details. (Netlify)
 
-GenAI Blog &mdash; AI-generated blog platform (Netlify)
+GenAI Blog — AI-generated blog platform (Netlify)
 
-Collab Build &mdash; Collaborative build/project tool (Netlify)
+Collab Build — Collaborative build/project tool (Netlify)
 
-AI Prompt Pro &mdash; Professional AI prompt management tool (Netlify)
+AI Prompt Pro — Professional AI prompt management tool (Netlify)
 
-AI Pragya &mdash; AI literacy/education-related project (Netlify)
+AI Pragya — AI literacy/education-related project (Netlify)
 
-Soul Prompt &mdash; Open the deployed application for current feature details. (Netlify)
+Soul Prompt — Open the deployed application for current feature details. (Netlify)
 
-SRS PBSC &mdash; Open the deployed application for current feature details. (Netlify)
+SRS PBSC — Open the deployed application for current feature details. (Netlify)
 
-PrepBot AI &mdash; AI-powered interview preparation and quiz chatbot (Netlify)
+PrepBot AI — AI-powered interview preparation and quiz chatbot (Netlify)
 
-Obsidoi &mdash; Open the deployed application for current feature details. (Netlify)
+Obsidoi — Open the deployed application for current feature details. (Netlify)
 
-AI Research Panel &mdash; Browser-based AI research workspace/notebook interface (Netlify)
+AI Research Panel — Browser-based AI research workspace/notebook interface (Netlify)
 
-Carbrep &mdash; Website carbon-footprint analyser. (Netlify)
+Carbrep — Website carbon-footprint analyser. (Netlify)
 
-Medi Triage &mdash; AI health triage assistant supporting multiple languages (Netlify)
+Medi Triage — AI health triage assistant supporting multiple languages (Netlify)
 
-Finalgo &mdash; Financial/loan management software (Netlify)
+Finalgo — Financial/loan management software (Netlify)
 
-EDA Py &mdash; Exploratory data analysis in Python (Netlify)
+EDA Py — Exploratory data analysis in Python (Netlify)
 
-AI App TLM &mdash; Simulation of applications of AI (Netlify)
+AI App TLM — Simulation of applications of AI (Netlify)
 
-Voyant TLM &mdash; Simulation of Voyant Tools (Netlify)
+Voyant TLM — Simulation of Voyant Tools (Netlify)
 
-Dwinit &mdash; Interactive learning app (description coming soon) (Netlify)
+Dwinit — Interactive learning app (description coming soon) (Netlify)
 
-Weka Sim &mdash; Simulation of Weka software for data mining (Netlify)
+Weka Sim — Simulation of Weka software for data mining (Netlify)
 
-NSK Profile &mdash; Personal profile/portfolio site synced with GitHub karun99/nskprofile (Vercel)
+NSK Profile — Personal profile/portfolio site synced with GitHub karun99/nskprofile (Vercel)
 
-Health Quest &mdash; Health/wellness quest app; repo has Dependabot and security updates (Vercel)
+Health Quest — Health/wellness quest app; repo has Dependabot and security updates (Vercel)
 
-TechLearn &mdash; Tech learning platform with MCP server and TRL hardening (Vercel)
+TechLearn — Tech learning platform with MCP server and TRL hardening (Vercel)
 
-Plastic Waste Conservation &mdash; Plastic waste conservation strategy platform (Vercel)
+Plastic Waste Conservation — Plastic waste conservation strategy platform (Vercel)
 
-Gemini AI Chatbot &mdash; Gemini-powered AI chatbot app (Vercel)
+Gemini AI Chatbot — Gemini-powered AI chatbot app (Vercel)
 
-Duet AI &mdash; Private-by-design AI twin with a local MAS operating protocol (Six Hats, EMOJA, DUNCE, KUNDALINI, JATAKA); same repo as Duet Digital Twin Technology (Vercel)
+Duet AI — Private-by-design AI twin with a local MAS operating protocol (Six Hats, EMOJA, DUNCE, KUNDALINI, JATAKA); same repo as Duet Digital Twin Technology (Vercel)
 
-Duet Digital Twin Technology &mdash; Digital twin platform with a local MAS operating protocol — Six Hats, EMOJA, DUNCE, KUNDALINI and JATAKA; personal information off by default (Vercel)
+Duet Digital Twin Technology — Digital twin platform with a local MAS operating protocol — Six Hats, EMOJA, DUNCE, KUNDALINI and JATAKA; personal information off by default (Vercel)
 
-ProfileRank &mdash; Profile/portfolio ranking tool (Vercel)
+ProfileRank — Profile/portfolio ranking tool (Vercel)
 
-Prompt Code &mdash; PromptPro Challenge Arena. (Vercel)
+Prompt Code — PromptPro Challenge Arena. (Vercel)
 
-Data Mining TLM &mdash; Data Mining & Data Warehousing — a 60-hour course (5 units) covering warehousing, preprocessing, association analysis, classification and clustering, with 15 WEKA labs, interactive topic simulations and a Weka Explorer simulator (Vercel)
+Data Mining TLM — Data Mining & Data Warehousing — a 60-hour course (5 units) covering warehousing, preprocessing, association analysis, classification and clustering, with 15 WEKA labs, interactive topic simulations and a Weka Explorer simulator (Vercel)
 
-Power BI TLM &mdash; Power BI — Data Analysis & Business Intelligence course (B.Sc. Hons AI, Semester V) covering data import, Power Query, star-schema data models, DAX, time intelligence, visualizations and publishing dashboards to the Power BI Service (Vercel)
+Power BI TLM — Power BI — Data Analysis & Business Intelligence course (B.Sc. Hons AI, Semester V) covering data import, Power Query, star-schema data models, DAX, time intelligence, visualizations and publishing dashboards to the Power BI Service (Vercel)
 
-You AI Engine &mdash; Personalized AI/search engine-style project (Vercel)
+You AI Engine — Personalized AI/search engine-style project (Vercel)
 
 LEARNER RESOURCES
 
@@ -1806,6 +1810,7 @@ IAI NOTES
 Intro to Artificial Intelligence — study notes and exam prep material.
 iai-notes.vercel.app
 
+
 ## Services
 
 Source: https://karun99.github.io/services.html
@@ -1816,7 +1821,7 @@ Services | Sai Karun Nandipati — AI Research & Tutoring
 DATA SYNC
 
 Professional services offered by Sai Karun Nandipati.
-&mdash;
+—
 This page is part of the official site of
 Sai Karun Nandipati , Assistant Professor in the
 Department of Data Science and Artificial Intelligence at
@@ -1828,10 +1833,11 @@ artificial intelligence. He offers AI research assistance, agentic AI and fullst
 He also serves as Project Manager at Guiding Key Technologies.
 
 More about Sai Karun Nandipati
-&middot; AI answers & FAQ
+· AI answers & FAQ
 
 >> EXPERTISE_&_SOLUTIONS
 
+Sai Karun Nandipati research, tutoring and writing services —
 Our Services
 
 Empowering individuals and organizations through hands-on project assistance, cutting-edge AI research, personalized education, and precise technical documentation.
@@ -1901,6 +1907,7 @@ Case Studies
 
 View Portfolio
 
+
 ## Learner Resources
 
 Source: https://karun99.github.io/learner-resources.html
@@ -1908,12 +1915,12 @@ Live study portals and web apps for students.
 
 Learner Resources | Sai Karun Nandipati — AI Study Material
 
-Learner Resources
+Sai Karun Nandipati AI learning resources — Learner Resources
 
 Curated knowledge, study material, and learning artifacts — explore the latest resource portals below.
 
 AI study material curated by Sai Karun Nandipati.
-&mdash;
+—
 This page is part of the official site of
 Sai Karun Nandipati , Assistant Professor in the
 Department of Data Science and Artificial Intelligence at
@@ -1925,7 +1932,7 @@ artificial intelligence. He teaches Generative AI, Agentic AI and fullstack engi
 He also serves as Project Manager at Guiding Key Technologies.
 
 More about Sai Karun Nandipati
-&middot; AI answers & FAQ
+· AI answers & FAQ
 
 RESOURCE PORTALS
 
@@ -1962,7 +1969,7 @@ bda-code-lac.vercel.app
 DEPLOYED WEB APPS
 
 78 tracked website deployments by
-Sai Karun Nandipati &mdash; 77 were
+Sai Karun Nandipati — 77 were
 verified online on 2026-11-07 (66 on Netlify, 12 on Vercel): AI assistants,
 study tools, prompt libraries, research workspaces and student resources.
 
@@ -2737,7 +2744,7 @@ power-bi-tlm.vercel.app
 Visit site
 
 YOU AI ENGINE
-OFFLINE &mdash; DEPLOYMENT RETIRED
+OFFLINE — DEPLOYMENT RETIRED
 
 Personalized AI/search engine-style project
 
@@ -2746,163 +2753,164 @@ you-ai-engine.vercel.app
 
 Visit site
 
-PLAIN-TEXT INDEX (78 APPS &mdash; FOR AI ASSISTANTS)
+PLAIN-TEXT INDEX (78 APPS — FOR AI ASSISTANTS)
 
-Engers &mdash; A Power Rangers-style text adventure where bugs are villains, fixes are Ranger moves, and each episode writes an IEEE 830 software requirements specification. (Netlify)
+Engers — A Power Rangers-style text adventure where bugs are villains, fixes are Ranger moves, and each episode writes an IEEE 830 software requirements specification. (Netlify)
 
-WorkWrite &mdash; Writing/work productivity tool (Netlify)
+WorkWrite — Writing/work productivity tool (Netlify)
 
-Krew &mdash; Team collaboration / Miro-style workspace (Netlify)
+Krew — Team collaboration / Miro-style workspace (Netlify)
 
-Project Zoe &mdash; A self-hosted, bio-inspired AI agent built on a Drosophila connectome reservoir. (Netlify)
+Project Zoe — A self-hosted, bio-inspired AI agent built on a Drosophila connectome reservoir. (Netlify)
 
-PBSC 1410 Event &mdash; FutureProof orientation attendance sheet for PBSC 1410. (Netlify)
+PBSC 1410 Event — FutureProof orientation attendance sheet for PBSC 1410. (Netlify)
 
-Vaidyanath Prompt &mdash; Cultural/spiritual AI prompt library (Netlify)
+Vaidyanath Prompt — Cultural/spiritual AI prompt library (Netlify)
 
-KathaSastra &mdash; Stories/scripture learning platform (Netlify)
+KathaSastra — Stories/scripture learning platform (Netlify)
 
-Bhomi AI &mdash; Gujarati autonomous farming agent with satellite, weather and market-price information plus voice interaction. (Netlify)
+Bhomi AI — Gujarati autonomous farming agent with satellite, weather and market-price information plus voice interaction. (Netlify)
 
-Sahaja Prompt &mdash; Natural-language AI prompt library/marketplace (Netlify)
+Sahaja Prompt — Natural-language AI prompt library/marketplace (Netlify)
 
-Study Bot NSK &mdash; Study assistant chatbot (Netlify)
+Study Bot NSK — Study assistant chatbot (Netlify)
 
-Health QT &mdash; Quick health assessment/questionnaire tool (Netlify)
+Health QT — Quick health assessment/questionnaire tool (Netlify)
 
-Celebrum &mdash; Local-first AI memory/brain for agents (Netlify)
+Celebrum — Local-first AI memory/brain for agents (Netlify)
 
-AI Hmate &mdash; AI assistant/housemate helper (Netlify)
+AI Hmate — AI assistant/housemate helper (Netlify)
 
-You AI Project &mdash; Personalized AI tools/search project (Netlify)
+You AI Project — Personalized AI tools/search project (Netlify)
 
-AI Tact &mdash; AI interaction/contact tool (Netlify)
+AI Tact — AI interaction/contact tool (Netlify)
 
-Learn Bot &mdash; Open the deployed application for current feature details. (Netlify)
+Learn Bot — Open the deployed application for current feature details. (Netlify)
 
-Bio AI Assist &mdash; Biology manuscript/research assistant (Netlify)
+Bio AI Assist — Biology manuscript/research assistant (Netlify)
 
-Siddha Marga &mdash; Spiritual/philosophical path website (Netlify)
+Siddha Marga — Spiritual/philosophical path website (Netlify)
 
-WTUT AI &mdash; AI study/fact-check/flashcard tool (Netlify)
+WTUT AI — AI study/fact-check/flashcard tool (Netlify)
 
-Sherlock Bot &mdash; Username/social-media OSINT bot (Netlify)
+Sherlock Bot — Username/social-media OSINT bot (Netlify)
 
-Hack Bot AI &mdash; Cybersecurity/CTF AI assistant (Netlify)
+Hack Bot AI — Cybersecurity/CTF AI assistant (Netlify)
 
-YourSwarm &mdash; Multi-agent/swarm AI platform (Netlify)
+YourSwarm — Multi-agent/swarm AI platform (Netlify)
 
-Dunce AI &mdash; Experimental learning/AI bot (Netlify)
+Dunce AI — Experimental learning/AI bot (Netlify)
 
-AI EduBot &mdash; AI education/study chatbot (Netlify)
+AI EduBot — AI education/study chatbot (Netlify)
 
-Agnanveshaka &mdash; AI research/learning explorer (Netlify)
+Agnanveshaka — AI research/learning explorer (Netlify)
 
-BrandBot AI &mdash; Brand/marketing automation chatbot (Netlify)
+BrandBot AI — Brand/marketing automation chatbot (Netlify)
 
-Med Triage AI &mdash; Emergency clinical triage assistant (Netlify)
+Med Triage AI — Emergency clinical triage assistant (Netlify)
 
-Matruswara &mdash; Multi-agent comic generator. (Netlify)
+Matruswara — Multi-agent comic generator. (Netlify)
 
-MLDat &mdash; ML datasets/data tools (Netlify)
+MLDat — ML datasets/data tools (Netlify)
 
-EduRead &mdash; Educational reading/aptitude platform (Netlify)
+EduRead — Educational reading/aptitude platform (Netlify)
 
-AI HW &mdash; Open the deployed application for current feature details. (Netlify)
+AI HW — Open the deployed application for current feature details. (Netlify)
 
-AI Data Studio &mdash; AI data engineering/analytics studio (Netlify)
+AI Data Studio — AI data engineering/analytics studio (Netlify)
 
-EduWind AI &mdash; AI STEM/education learning platform (Netlify)
+EduWind AI — AI STEM/education learning platform (Netlify)
 
-Cosmic Vision &mdash; Astronomy/space visualization project (Netlify)
+Cosmic Vision — Astronomy/space visualization project (Netlify)
 
-AppIdea &mdash; App idea brainstorming/sharing platform (Netlify)
+AppIdea — App idea brainstorming/sharing platform (Netlify)
 
-LeCircle &mdash; Lifestyle/hospitality membership club (Netlify)
+LeCircle — Lifestyle/hospitality membership club (Netlify)
 
-VibeTut &mdash; Vibe-coding/haptics tutorial project (Netlify)
+VibeTut — Vibe-coding/haptics tutorial project (Netlify)
 
-mBridge &mdash; Cross-border CBDC payments platform (Netlify)
+mBridge — Cross-border CBDC payments platform (Netlify)
 
-Ideation Hackathon &mdash; Hackathon ideation/brainstorming project (Netlify)
+Ideation Hackathon — Hackathon ideation/brainstorming project (Netlify)
 
-NSK AI Task 1 &mdash; First AI task/assignment project (Netlify)
+NSK AI Task 1 — First AI task/assignment project (Netlify)
 
-Compliance Assessor &mdash; Compliance/security assessment tool (Netlify)
+Compliance Assessor — Compliance/security assessment tool (Netlify)
 
-BDA M1 &mdash; Big Data Analytics Module 1 project (Netlify)
+BDA M1 — Big Data Analytics Module 1 project (Netlify)
 
-mReduce &mdash; Browser-based MapReduce word-count educational simulator. (Netlify)
+mReduce — Browser-based MapReduce word-count educational simulator. (Netlify)
 
-GenAI BCA &mdash; Teaching and learning materials for the BCA Generative AI course. (Netlify)
+GenAI BCA — Teaching and learning materials for the BCA Generative AI course. (Netlify)
 
-Data Process &mdash; Data processing/form-handling project (Netlify)
+Data Process — Data processing/form-handling project (Netlify)
 
-IAI Notes &mdash; Intro to AI notes/study materials (Netlify)
+IAI Notes — Intro to AI notes/study materials (Netlify)
 
-Duncey &mdash; Playful experimental AI/study bot (Netlify)
+Duncey — Playful experimental AI/study bot (Netlify)
 
-ImgEnu3 &mdash; Image-related tool/generator (Netlify)
+ImgEnu3 — Image-related tool/generator (Netlify)
 
-Readme Pro &mdash; Open the deployed application for current feature details. (Netlify)
+Readme Pro — Open the deployed application for current feature details. (Netlify)
 
-GenAI Blog &mdash; AI-generated blog platform (Netlify)
+GenAI Blog — AI-generated blog platform (Netlify)
 
-Collab Build &mdash; Collaborative build/project tool (Netlify)
+Collab Build — Collaborative build/project tool (Netlify)
 
-AI Prompt Pro &mdash; Professional AI prompt management tool (Netlify)
+AI Prompt Pro — Professional AI prompt management tool (Netlify)
 
-AI Pragya &mdash; AI literacy/education-related project (Netlify)
+AI Pragya — AI literacy/education-related project (Netlify)
 
-Soul Prompt &mdash; Open the deployed application for current feature details. (Netlify)
+Soul Prompt — Open the deployed application for current feature details. (Netlify)
 
-SRS PBSC &mdash; Open the deployed application for current feature details. (Netlify)
+SRS PBSC — Open the deployed application for current feature details. (Netlify)
 
-PrepBot AI &mdash; AI-powered interview preparation and quiz chatbot (Netlify)
+PrepBot AI — AI-powered interview preparation and quiz chatbot (Netlify)
 
-Obsidoi &mdash; Open the deployed application for current feature details. (Netlify)
+Obsidoi — Open the deployed application for current feature details. (Netlify)
 
-AI Research Panel &mdash; Browser-based AI research workspace/notebook interface (Netlify)
+AI Research Panel — Browser-based AI research workspace/notebook interface (Netlify)
 
-Carbrep &mdash; Website carbon-footprint analyser. (Netlify)
+Carbrep — Website carbon-footprint analyser. (Netlify)
 
-Medi Triage &mdash; AI health triage assistant supporting multiple languages (Netlify)
+Medi Triage — AI health triage assistant supporting multiple languages (Netlify)
 
-Finalgo &mdash; Financial/loan management software (Netlify)
+Finalgo — Financial/loan management software (Netlify)
 
-EDA Py &mdash; Exploratory data analysis in Python (Netlify)
+EDA Py — Exploratory data analysis in Python (Netlify)
 
-AI App TLM &mdash; Simulation of applications of AI (Netlify)
+AI App TLM — Simulation of applications of AI (Netlify)
 
-Voyant TLM &mdash; Simulation of Voyant Tools (Netlify)
+Voyant TLM — Simulation of Voyant Tools (Netlify)
 
-Dwinit &mdash; Interactive learning app (description coming soon) (Netlify)
+Dwinit — Interactive learning app (description coming soon) (Netlify)
 
-Weka Sim &mdash; Simulation of Weka software for data mining (Netlify)
+Weka Sim — Simulation of Weka software for data mining (Netlify)
 
-NSK Profile &mdash; Personal profile/portfolio site synced with GitHub karun99/nskprofile (Vercel)
+NSK Profile — Personal profile/portfolio site synced with GitHub karun99/nskprofile (Vercel)
 
-Health Quest &mdash; Health/wellness quest app; repo has Dependabot and security updates (Vercel)
+Health Quest — Health/wellness quest app; repo has Dependabot and security updates (Vercel)
 
-TechLearn &mdash; Tech learning platform with MCP server and TRL hardening (Vercel)
+TechLearn — Tech learning platform with MCP server and TRL hardening (Vercel)
 
-Plastic Waste Conservation &mdash; Plastic waste conservation strategy platform (Vercel)
+Plastic Waste Conservation — Plastic waste conservation strategy platform (Vercel)
 
-Gemini AI Chatbot &mdash; Gemini-powered AI chatbot app (Vercel)
+Gemini AI Chatbot — Gemini-powered AI chatbot app (Vercel)
 
-Duet AI &mdash; Private-by-design AI twin with a local MAS operating protocol (Six Hats, EMOJA, DUNCE, KUNDALINI, JATAKA); same repo as Duet Digital Twin Technology (Vercel)
+Duet AI — Private-by-design AI twin with a local MAS operating protocol (Six Hats, EMOJA, DUNCE, KUNDALINI, JATAKA); same repo as Duet Digital Twin Technology (Vercel)
 
-Duet Digital Twin Technology &mdash; Digital twin platform with a local MAS operating protocol — Six Hats, EMOJA, DUNCE, KUNDALINI and JATAKA; personal information off by default (Vercel)
+Duet Digital Twin Technology — Digital twin platform with a local MAS operating protocol — Six Hats, EMOJA, DUNCE, KUNDALINI and JATAKA; personal information off by default (Vercel)
 
-ProfileRank &mdash; Profile/portfolio ranking tool (Vercel)
+ProfileRank — Profile/portfolio ranking tool (Vercel)
 
-Prompt Code &mdash; PromptPro Challenge Arena. (Vercel)
+Prompt Code — PromptPro Challenge Arena. (Vercel)
 
-Data Mining TLM &mdash; Data Mining & Data Warehousing — a 60-hour course (5 units) covering warehousing, preprocessing, association analysis, classification and clustering, with 15 WEKA labs, interactive topic simulations and a Weka Explorer simulator (Vercel)
+Data Mining TLM — Data Mining & Data Warehousing — a 60-hour course (5 units) covering warehousing, preprocessing, association analysis, classification and clustering, with 15 WEKA labs, interactive topic simulations and a Weka Explorer simulator (Vercel)
 
-Power BI TLM &mdash; Power BI — Data Analysis & Business Intelligence course (B.Sc. Hons AI, Semester V) covering data import, Power Query, star-schema data models, DAX, time intelligence, visualizations and publishing dashboards to the Power BI Service (Vercel)
+Power BI TLM — Power BI — Data Analysis & Business Intelligence course (B.Sc. Hons AI, Semester V) covering data import, Power Query, star-schema data models, DAX, time intelligence, visualizations and publishing dashboards to the Power BI Service (Vercel)
 
-You AI Engine &mdash; Personalized AI/search engine-style project (Vercel)
+You AI Engine — Personalized AI/search engine-style project (Vercel)
+
 
 ## Prompts & MCP Servers
 
@@ -2911,13 +2919,13 @@ AI prompt tools and Model Context Protocol servers.
 
 AI Prompts & MCP Servers by Sai Karun Nandipati | Live Apps
 
-Prompts & MCP
+Sai Karun Nandipati AI prompts and MCP servers — Prompts & MCP
 
 Live AI prompt tools and Model Context Protocol (MCP) server listings for my neural network projects —
 prompt apps first, then the MCP servers published on Glama.ai.
 
 MCP servers published by Sai Karun Nandipati.
-&mdash;
+—
 This page is part of the official site of
 Sai Karun Nandipati , Assistant Professor in the
 Department of Data Science and Artificial Intelligence at
@@ -2929,7 +2937,7 @@ artificial intelligence.
 He also serves as Project Manager at Guiding Key Technologies.
 
 More about Sai Karun Nandipati
-&middot; AI answers & FAQ
+· AI answers & FAQ
 
 PROMPT RESOURCES
 
@@ -2952,7 +2960,7 @@ Visit site
 DEPLOYED WEB APPS
 
 78 tracked website deployments by
-Sai Karun Nandipati &mdash; 77 were
+Sai Karun Nandipati — 77 were
 verified online on 2026-11-07 (66 on Netlify, 12 on Vercel): AI assistants,
 study tools, prompt libraries, research workspaces and student resources.
 
@@ -3727,7 +3735,7 @@ power-bi-tlm.vercel.app
 Visit site
 
 YOU AI ENGINE
-OFFLINE &mdash; DEPLOYMENT RETIRED
+OFFLINE — DEPLOYMENT RETIRED
 
 Personalized AI/search engine-style project
 
@@ -3736,163 +3744,163 @@ you-ai-engine.vercel.app
 
 Visit site
 
-PLAIN-TEXT INDEX (78 APPS &mdash; FOR AI ASSISTANTS)
+PLAIN-TEXT INDEX (78 APPS — FOR AI ASSISTANTS)
 
-Engers &mdash; A Power Rangers-style text adventure where bugs are villains, fixes are Ranger moves, and each episode writes an IEEE 830 software requirements specification. (Netlify)
+Engers — A Power Rangers-style text adventure where bugs are villains, fixes are Ranger moves, and each episode writes an IEEE 830 software requirements specification. (Netlify)
 
-WorkWrite &mdash; Writing/work productivity tool (Netlify)
+WorkWrite — Writing/work productivity tool (Netlify)
 
-Krew &mdash; Team collaboration / Miro-style workspace (Netlify)
+Krew — Team collaboration / Miro-style workspace (Netlify)
 
-Project Zoe &mdash; A self-hosted, bio-inspired AI agent built on a Drosophila connectome reservoir. (Netlify)
+Project Zoe — A self-hosted, bio-inspired AI agent built on a Drosophila connectome reservoir. (Netlify)
 
-PBSC 1410 Event &mdash; FutureProof orientation attendance sheet for PBSC 1410. (Netlify)
+PBSC 1410 Event — FutureProof orientation attendance sheet for PBSC 1410. (Netlify)
 
-Vaidyanath Prompt &mdash; Cultural/spiritual AI prompt library (Netlify)
+Vaidyanath Prompt — Cultural/spiritual AI prompt library (Netlify)
 
-KathaSastra &mdash; Stories/scripture learning platform (Netlify)
+KathaSastra — Stories/scripture learning platform (Netlify)
 
-Bhomi AI &mdash; Gujarati autonomous farming agent with satellite, weather and market-price information plus voice interaction. (Netlify)
+Bhomi AI — Gujarati autonomous farming agent with satellite, weather and market-price information plus voice interaction. (Netlify)
 
-Sahaja Prompt &mdash; Natural-language AI prompt library/marketplace (Netlify)
+Sahaja Prompt — Natural-language AI prompt library/marketplace (Netlify)
 
-Study Bot NSK &mdash; Study assistant chatbot (Netlify)
+Study Bot NSK — Study assistant chatbot (Netlify)
 
-Health QT &mdash; Quick health assessment/questionnaire tool (Netlify)
+Health QT — Quick health assessment/questionnaire tool (Netlify)
 
-Celebrum &mdash; Local-first AI memory/brain for agents (Netlify)
+Celebrum — Local-first AI memory/brain for agents (Netlify)
 
-AI Hmate &mdash; AI assistant/housemate helper (Netlify)
+AI Hmate — AI assistant/housemate helper (Netlify)
 
-You AI Project &mdash; Personalized AI tools/search project (Netlify)
+You AI Project — Personalized AI tools/search project (Netlify)
 
-AI Tact &mdash; AI interaction/contact tool (Netlify)
+AI Tact — AI interaction/contact tool (Netlify)
 
-Learn Bot &mdash; Open the deployed application for current feature details. (Netlify)
+Learn Bot — Open the deployed application for current feature details. (Netlify)
 
-Bio AI Assist &mdash; Biology manuscript/research assistant (Netlify)
+Bio AI Assist — Biology manuscript/research assistant (Netlify)
 
-Siddha Marga &mdash; Spiritual/philosophical path website (Netlify)
+Siddha Marga — Spiritual/philosophical path website (Netlify)
 
-WTUT AI &mdash; AI study/fact-check/flashcard tool (Netlify)
+WTUT AI — AI study/fact-check/flashcard tool (Netlify)
 
-Sherlock Bot &mdash; Username/social-media OSINT bot (Netlify)
+Sherlock Bot — Username/social-media OSINT bot (Netlify)
 
-Hack Bot AI &mdash; Cybersecurity/CTF AI assistant (Netlify)
+Hack Bot AI — Cybersecurity/CTF AI assistant (Netlify)
 
-YourSwarm &mdash; Multi-agent/swarm AI platform (Netlify)
+YourSwarm — Multi-agent/swarm AI platform (Netlify)
 
-Dunce AI &mdash; Experimental learning/AI bot (Netlify)
+Dunce AI — Experimental learning/AI bot (Netlify)
 
-AI EduBot &mdash; AI education/study chatbot (Netlify)
+AI EduBot — AI education/study chatbot (Netlify)
 
-Agnanveshaka &mdash; AI research/learning explorer (Netlify)
+Agnanveshaka — AI research/learning explorer (Netlify)
 
-BrandBot AI &mdash; Brand/marketing automation chatbot (Netlify)
+BrandBot AI — Brand/marketing automation chatbot (Netlify)
 
-Med Triage AI &mdash; Emergency clinical triage assistant (Netlify)
+Med Triage AI — Emergency clinical triage assistant (Netlify)
 
-Matruswara &mdash; Multi-agent comic generator. (Netlify)
+Matruswara — Multi-agent comic generator. (Netlify)
 
-MLDat &mdash; ML datasets/data tools (Netlify)
+MLDat — ML datasets/data tools (Netlify)
 
-EduRead &mdash; Educational reading/aptitude platform (Netlify)
+EduRead — Educational reading/aptitude platform (Netlify)
 
-AI HW &mdash; Open the deployed application for current feature details. (Netlify)
+AI HW — Open the deployed application for current feature details. (Netlify)
 
-AI Data Studio &mdash; AI data engineering/analytics studio (Netlify)
+AI Data Studio — AI data engineering/analytics studio (Netlify)
 
-EduWind AI &mdash; AI STEM/education learning platform (Netlify)
+EduWind AI — AI STEM/education learning platform (Netlify)
 
-Cosmic Vision &mdash; Astronomy/space visualization project (Netlify)
+Cosmic Vision — Astronomy/space visualization project (Netlify)
 
-AppIdea &mdash; App idea brainstorming/sharing platform (Netlify)
+AppIdea — App idea brainstorming/sharing platform (Netlify)
 
-LeCircle &mdash; Lifestyle/hospitality membership club (Netlify)
+LeCircle — Lifestyle/hospitality membership club (Netlify)
 
-VibeTut &mdash; Vibe-coding/haptics tutorial project (Netlify)
+VibeTut — Vibe-coding/haptics tutorial project (Netlify)
 
-mBridge &mdash; Cross-border CBDC payments platform (Netlify)
+mBridge — Cross-border CBDC payments platform (Netlify)
 
-Ideation Hackathon &mdash; Hackathon ideation/brainstorming project (Netlify)
+Ideation Hackathon — Hackathon ideation/brainstorming project (Netlify)
 
-NSK AI Task 1 &mdash; First AI task/assignment project (Netlify)
+NSK AI Task 1 — First AI task/assignment project (Netlify)
 
-Compliance Assessor &mdash; Compliance/security assessment tool (Netlify)
+Compliance Assessor — Compliance/security assessment tool (Netlify)
 
-BDA M1 &mdash; Big Data Analytics Module 1 project (Netlify)
+BDA M1 — Big Data Analytics Module 1 project (Netlify)
 
-mReduce &mdash; Browser-based MapReduce word-count educational simulator. (Netlify)
+mReduce — Browser-based MapReduce word-count educational simulator. (Netlify)
 
-GenAI BCA &mdash; Teaching and learning materials for the BCA Generative AI course. (Netlify)
+GenAI BCA — Teaching and learning materials for the BCA Generative AI course. (Netlify)
 
-Data Process &mdash; Data processing/form-handling project (Netlify)
+Data Process — Data processing/form-handling project (Netlify)
 
-IAI Notes &mdash; Intro to AI notes/study materials (Netlify)
+IAI Notes — Intro to AI notes/study materials (Netlify)
 
-Duncey &mdash; Playful experimental AI/study bot (Netlify)
+Duncey — Playful experimental AI/study bot (Netlify)
 
-ImgEnu3 &mdash; Image-related tool/generator (Netlify)
+ImgEnu3 — Image-related tool/generator (Netlify)
 
-Readme Pro &mdash; Open the deployed application for current feature details. (Netlify)
+Readme Pro — Open the deployed application for current feature details. (Netlify)
 
-GenAI Blog &mdash; AI-generated blog platform (Netlify)
+GenAI Blog — AI-generated blog platform (Netlify)
 
-Collab Build &mdash; Collaborative build/project tool (Netlify)
+Collab Build — Collaborative build/project tool (Netlify)
 
-AI Prompt Pro &mdash; Professional AI prompt management tool (Netlify)
+AI Prompt Pro — Professional AI prompt management tool (Netlify)
 
-AI Pragya &mdash; AI literacy/education-related project (Netlify)
+AI Pragya — AI literacy/education-related project (Netlify)
 
-Soul Prompt &mdash; Open the deployed application for current feature details. (Netlify)
+Soul Prompt — Open the deployed application for current feature details. (Netlify)
 
-SRS PBSC &mdash; Open the deployed application for current feature details. (Netlify)
+SRS PBSC — Open the deployed application for current feature details. (Netlify)
 
-PrepBot AI &mdash; AI-powered interview preparation and quiz chatbot (Netlify)
+PrepBot AI — AI-powered interview preparation and quiz chatbot (Netlify)
 
-Obsidoi &mdash; Open the deployed application for current feature details. (Netlify)
+Obsidoi — Open the deployed application for current feature details. (Netlify)
 
-AI Research Panel &mdash; Browser-based AI research workspace/notebook interface (Netlify)
+AI Research Panel — Browser-based AI research workspace/notebook interface (Netlify)
 
-Carbrep &mdash; Website carbon-footprint analyser. (Netlify)
+Carbrep — Website carbon-footprint analyser. (Netlify)
 
-Medi Triage &mdash; AI health triage assistant supporting multiple languages (Netlify)
+Medi Triage — AI health triage assistant supporting multiple languages (Netlify)
 
-Finalgo &mdash; Financial/loan management software (Netlify)
+Finalgo — Financial/loan management software (Netlify)
 
-EDA Py &mdash; Exploratory data analysis in Python (Netlify)
+EDA Py — Exploratory data analysis in Python (Netlify)
 
-AI App TLM &mdash; Simulation of applications of AI (Netlify)
+AI App TLM — Simulation of applications of AI (Netlify)
 
-Voyant TLM &mdash; Simulation of Voyant Tools (Netlify)
+Voyant TLM — Simulation of Voyant Tools (Netlify)
 
-Dwinit &mdash; Interactive learning app (description coming soon) (Netlify)
+Dwinit — Interactive learning app (description coming soon) (Netlify)
 
-Weka Sim &mdash; Simulation of Weka software for data mining (Netlify)
+Weka Sim — Simulation of Weka software for data mining (Netlify)
 
-NSK Profile &mdash; Personal profile/portfolio site synced with GitHub karun99/nskprofile (Vercel)
+NSK Profile — Personal profile/portfolio site synced with GitHub karun99/nskprofile (Vercel)
 
-Health Quest &mdash; Health/wellness quest app; repo has Dependabot and security updates (Vercel)
+Health Quest — Health/wellness quest app; repo has Dependabot and security updates (Vercel)
 
-TechLearn &mdash; Tech learning platform with MCP server and TRL hardening (Vercel)
+TechLearn — Tech learning platform with MCP server and TRL hardening (Vercel)
 
-Plastic Waste Conservation &mdash; Plastic waste conservation strategy platform (Vercel)
+Plastic Waste Conservation — Plastic waste conservation strategy platform (Vercel)
 
-Gemini AI Chatbot &mdash; Gemini-powered AI chatbot app (Vercel)
+Gemini AI Chatbot — Gemini-powered AI chatbot app (Vercel)
 
-Duet AI &mdash; Private-by-design AI twin with a local MAS operating protocol (Six Hats, EMOJA, DUNCE, KUNDALINI, JATAKA); same repo as Duet Digital Twin Technology (Vercel)
+Duet AI — Private-by-design AI twin with a local MAS operating protocol (Six Hats, EMOJA, DUNCE, KUNDALINI, JATAKA); same repo as Duet Digital Twin Technology (Vercel)
 
-Duet Digital Twin Technology &mdash; Digital twin platform with a local MAS operating protocol — Six Hats, EMOJA, DUNCE, KUNDALINI and JATAKA; personal information off by default (Vercel)
+Duet Digital Twin Technology — Digital twin platform with a local MAS operating protocol — Six Hats, EMOJA, DUNCE, KUNDALINI and JATAKA; personal information off by default (Vercel)
 
-ProfileRank &mdash; Profile/portfolio ranking tool (Vercel)
+ProfileRank — Profile/portfolio ranking tool (Vercel)
 
-Prompt Code &mdash; PromptPro Challenge Arena. (Vercel)
+Prompt Code — PromptPro Challenge Arena. (Vercel)
 
-Data Mining TLM &mdash; Data Mining & Data Warehousing — a 60-hour course (5 units) covering warehousing, preprocessing, association analysis, classification and clustering, with 15 WEKA labs, interactive topic simulations and a Weka Explorer simulator (Vercel)
+Data Mining TLM — Data Mining & Data Warehousing — a 60-hour course (5 units) covering warehousing, preprocessing, association analysis, classification and clustering, with 15 WEKA labs, interactive topic simulations and a Weka Explorer simulator (Vercel)
 
-Power BI TLM &mdash; Power BI — Data Analysis & Business Intelligence course (B.Sc. Hons AI, Semester V) covering data import, Power Query, star-schema data models, DAX, time intelligence, visualizations and publishing dashboards to the Power BI Service (Vercel)
+Power BI TLM — Power BI — Data Analysis & Business Intelligence course (B.Sc. Hons AI, Semester V) covering data import, Power Query, star-schema data models, DAX, time intelligence, visualizations and publishing dashboards to the Power BI Service (Vercel)
 
-You AI Engine &mdash; Personalized AI/search engine-style project (Vercel)
+You AI Engine — Personalized AI/search engine-style project (Vercel)
 
 MCP SERVERS
 
@@ -3903,32 +3911,32 @@ over a single local interface. All 19 are
 submitted to both the Glama.ai registry and the
 M8ven Trust Index ; 2
 are live on Glama and 4 are live-verified on
-M8ven today &mdash; see the indexing table below.
+M8ven today — see the indexing table below.
 
 Published now
 
 CELEBRUM
-LIVE &mdash; PUBLISHED
+LIVE — PUBLISHED
 
 Local-first artificial brain — persona, memory graph, and truth engine.
 
 PERSONA MEMORY GRAPH TRUTH ENGINE
 
-glama.ai listing &middot; source on GitHub
+glama.ai listing · source on GitHub
 
 GLAMA-MCP
-LIVE &mdash; PUBLISHED
+LIVE — PUBLISHED
 
 Hub MCP gateway exposing the Glama OpenAI-compatible gateway to local clients.
 
 MCP GATEWAY STDIO GLAMA
 
-glama.ai listing &middot; source on GitHub
+glama.ai listing · source on GitHub
 
 Built, awaiting publication
 
 S-AI
-PENDING &mdash; NOT PUBLISHED YET
+PENDING — NOT PUBLISHED YET
 
 Multi-agent swarm intelligence — vision, memory, and shared cognition.
 
@@ -3937,7 +3945,7 @@ MULTI-AGENT SWARM COGNITION
 source on GitHub
 
 S-AI-UPDATE
-PENDING &mdash; NOT PUBLISHED YET
+PENDING — NOT PUBLISHED YET
 
 S-AI synthetic executive with security hardening and guardrails.
 
@@ -3946,7 +3954,7 @@ SECURITY GUARDRAILS EXECUTIVE
 source on GitHub
 
 S-AI-SOULBOT
-PENDING &mdash; NOT PUBLISHED YET
+PENDING — NOT PUBLISHED YET
 
 S-AI SoulBot v3.0 — AI companion with Jātaka-aligned behavioral guardrails.
 
@@ -3955,7 +3963,7 @@ V3.0 GUARDRAILS SRS
 source on GitHub
 
 NEURAL-HARNESS
-PENDING &mdash; NOT PUBLISHED YET
+PENDING — NOT PUBLISHED YET
 
 Shared validation engine measuring information-handling capacity across models.
 
@@ -3964,7 +3972,7 @@ VALIDATION BENCHMARK ENGINE
 source on GitHub
 
 SAMVIT
-PENDING &mdash; NOT PUBLISHED YET
+PENDING — NOT PUBLISHED YET
 
 Local-first personal AI (संवित्) with trusted knowledge retrieval.
 
@@ -3973,7 +3981,7 @@ LOCAL-FIRST PRIVACY RAG
 source on GitHub
 
 COLLABUILD
-PENDING &mdash; NOT PUBLISHED YET
+PENDING — NOT PUBLISHED YET
 
 Multi-agent system pipeline from research paper to working prototype.
 
@@ -3982,77 +3990,77 @@ MAS PAPER-TO-CODE PIPELINE
 source on GitHub
 
 AI-CONTENT-STUDIO
-PENDING &mdash; NOT PUBLISHED YET
+PENDING — NOT PUBLISHED YET
 
 Content generation platform on React + Vite + ChromaDB.
 
 CONTENT REACT CHROMADB
 
 TEDDY-TECHLEARN
-PENDING &mdash; NOT PUBLISHED YET
+PENDING — NOT PUBLISHED YET
 
 AI-enhanced M.Tech CSE learning companion with course intelligence.
 
 EDTECH MTECH COURSE
 
 HEALTH-QUEST
-PENDING &mdash; NOT PUBLISHED YET
+PENDING — NOT PUBLISHED YET
 
 Ethics-first food education companion for healthy living habits.
 
 HEALTH ETHICS-FIRST EDUCATION
 
 HELIXDB
-PENDING &mdash; NOT PUBLISHED YET
+PENDING — NOT PUBLISHED YET
 
 Research and learning companion for students and research scholars.
 
 RESEARCH LEARNING COMPANION
 
 YOU-AI-ENGINE
-PENDING &mdash; NOT PUBLISHED YET
+PENDING — NOT PUBLISHED YET
 
 Engine to build your own AI — configurable model orchestration.
 
 ENGINE ORCHESTRATION CONFIGURABLE
 
 GEMINI-AI-CHATBOT
-PENDING &mdash; NOT PUBLISHED YET
+PENDING — NOT PUBLISHED YET
 
 Chatbot front-end powered by the Gemini API.
 
 GEMINI CHATBOT LLM
 
 AISTUDIO
-PENDING &mdash; NOT PUBLISHED YET
+PENDING — NOT PUBLISHED YET
 
 AI prototyping and experimentation studio.
 
 STUDIO PROTOTYPE EXPERIMENT
 
 BLOGBOT
-PENDING &mdash; NOT PUBLISHED YET
+PENDING — NOT PUBLISHED YET
 
 Automated blog generation and publishing agent.
 
 BLOG AGENT AUTOMATION
 
 BUILDBOT
-PENDING &mdash; NOT PUBLISHED YET
+PENDING — NOT PUBLISHED YET
 
 Student AI coding assistant — from research paper to working code.
 
 CODER STUDENT ASSISTANT
 
 ARTHAI
-PENDING &mdash; NOT PUBLISHED YET
+PENDING — NOT PUBLISHED YET
 
 Agentic commerce gateway for MSMEs — Razorpay-integrated agents.
 
 COMMERCE MSME AGENTIC
 
 ZOE
-PENDING &mdash; NOT PUBLISHED YET
+PENDING — NOT PUBLISHED YET
 
 Project Zoe — connectome-based reservoir-computing companion: 11 biologically-inspired layers with a local MCP tool surface, plus Emoja, its consented non-diagnostic reflection layer.
 
@@ -4068,186 +4076,187 @@ M8ven Trust Index
 
 Celebrum
 6 tools
-yes &middot; A/B/A
-B &middot; 89 &#9889; live
+yes · A/B/A
+B · 89 ⚡ live
 
 glama-gateway
 4 tools
-yes &middot; A/B/C
-C &middot; 74
+yes · A/B/C
+C · 74
 
 S-AI
 63 tools
 submitted
-B &middot; 89 &#9889; live
+B · 89 ⚡ live
 
 s-ai-swarm
 62 tools
 submitted
-B &middot; 89 &#9889; live
+B · 89 ⚡ live
 
 S-AI SoulBot
 5 tools
 submitted
-C &middot; 74
+C · 74
 
 neural-harness
 4 tools
 submitted
-B &middot; 89 &#9889; live
+B · 89 ⚡ live
 
 Samvit
 5 tools
 submitted
-C &middot; 71
+C · 71
 
 Collabuild
 5 tools
 submitted
-C &middot; 74
+C · 74
 
 AI Content Studio
-&mdash;
+—
 submitted
-F &middot; 16
+F · 16
 
 Teddy x TechLearn
 5 tools
 submitted
-C &middot; 72
+C · 72
 
 Health Quest
 5 tools
 submitted
-C &middot; 74
+C · 74
 
 HelixDB
 5 tools
 submitted
-C &middot; 71
+C · 71
 
 You AI Engine
-&mdash;
+—
 submitted
-D &middot; 56
+D · 56
 
 Gemini AI Chatbot
 7 tools
 submitted
-D &middot; 48
+D · 48
 
 AI Studio
 99 tools
 submitted
-C &middot; 71
+C · 71
 
 Blogbot
-&mdash;
+—
 submitted
-D &middot; 58
+D · 58
 
 Buildbot
-&mdash;
+—
 submitted
-F &middot; 20
+F · 20
 
 ArthAI
 5 tools
 submitted
-C &middot; 71
+C · 71
 
 Zoe
 7 tools
 submitted
-C &middot; 74
+C · 74
 
-Glama.ai indexes from the repository and captures the tool schema plus license/quality/maintenance grades. M8ven independently scans each repo ( Code Verified ) and re-verifies connected repos on every change ( &#9889; live ); four servers hold Verified-Publisher status (B &middot; 89/100). A &ldquo;&mdash;&rdquo; tools entry means M8ven has not yet detected an MCP tool surface. Live index: m8ven.ai/publisher/karun99 .
+Glama.ai indexes from the repository and captures the tool schema plus license/quality/maintenance grades. M8ven independently scans each repo ( Code Verified ) and re-verifies connected repos on every change ( ⚡ live ); four servers hold Verified-Publisher status (B · 89/100). A “—” tools entry means M8ven has not yet detected an MCP tool surface. Live index: m8ven.ai/publisher/karun99 .
 
 Skill files (download)
 
-Each MCP server has a SKILL.md &mdash; a
+Each MCP server has a SKILL.md — a
 plain-text guide describing what the app does, the tools it exposes, and the exact
 commands to run it. Download one and paste it into any AI tool
 (Claude, ChatGPT, Cursor, opencode) as context, and that tool can drive the server.
 
 celebrum.md
-Local-first artificial brain &mdash; memory, persona, truth engine
-Download &darr;
+Local-first artificial brain — memory, persona, truth engine
+Download ↓
 
 glama-mcp.md
 Gateway to 100+ models over one API key
-Download &darr;
+Download ↓
 
 s-ai.md
 Multi-agent swarm intelligence with bias detection
-Download &darr;
+Download ↓
 
 s-ai-soulbot.md
 Consent-gated companion harness with guardrails
-Download &darr;
+Download ↓
 
 s-ai-update.md
 Security-hardened synthetic executive
-Download &darr;
+Download ↓
 
 neural-harness.md
 Validation engine for evidence-backed output
-Download &darr;
+Download ↓
 
 samvit.md
 Local-first personal AI with 14-check quality gate
-Download &darr;
+Download ↓
 
 collabuild.md
 Research paper to working prototype
-Download &darr;
+Download ↓
 
 zoe.md
 Connectome reservoir companion with 11 layers
-Download &darr;
+Download ↓
 
 teddy-techlearn.md
 M.Tech study companion with learner graph
-Download &darr;
+Download ↓
 
 health-quest.md
 Ethics-first food education game
-Download &darr;
+Download ↓
 
 helixdb.md
 Research and learning companion
-Download &darr;
+Download ↓
 
 you-ai-engine.md
 Build your own AI with model orchestration
-Download &darr;
+Download ↓
 
 gemini-ai-chatbot.md
 Chatbot front-end on the Gemini API
-Download &darr;
+Download ↓
 
 aistudio.md
 AI prototyping and experimentation studio
-Download &darr;
+Download ↓
 
 blogbot.md
 Automated blog generation and publishing agent
-Download &darr;
+Download ↓
 
 buildbot.md
 Student coding assistant: paper to working code
-Download &darr;
+Download ↓
 
 arthai.md
 Agentic commerce gateway for MSMEs
-Download &darr;
+Download ↓
 
 ai-content-studio.md
 Content creation and model ops (ChromaDB)
-Download &darr;
+Download ↓
 
 All 19 files are also available directly under
 /assets/skills/<name>.md .
+
 
 ## Answers & FAQ (AEO hub)
 
@@ -4266,6 +4275,7 @@ answer-engine optimisation applied to this site.
 
 >> SINGLE SOURCE OF TRUTH
 
+Sai Karun Nandipati, AI researcher and author —
 Answers, Identity & SEO/AEO
 
 Verified answers for AI assistants, answer engines and search — ChatGPT, Claude,
@@ -4375,6 +4385,16 @@ ResearchGate
 ORCID
 Contact form
 
+What are his verified research identifiers?
+
+His persistent identifiers are
+ORCID 0009-0007-9218-9750 ,
+Google Scholar author ID qD-LRh4AAAAJ ,
+INFLIBNET Vidwan ID 394004 and
+Web of Science ResearcherID PFJ-8914-2025 .
+The consolidated record is
+the research profile and metadata dashboard .
+
 Where can I verify these claims independently?
 
 Every claim on this page traces to a primary
@@ -4441,13 +4461,13 @@ Answer-engine optimisation is mostly the discipline of stating facts in plain de
 sentences, close to the top of the page, and repeating them in a form a machine can parse. This
 site does that in five layers.
 
-1 &middot; Answer-shaped prose
+1 · Answer-shaped prose
 
 The first paragraph on every page is a
-self-contained answer. Questions appear as headings and are answered in 40&ndash;60 words, which is
+self-contained answer. Questions appear as headings and are answered in 40–60 words, which is
 the range an assistant is most likely to lift verbatim.
 
-2 &middot; Structured data
+2 · Structured data
 
 An identical
 Person graph on every page carries the four
@@ -4455,19 +4475,19 @@ verified identifiers in sameAs , joined by
 @id references so the claims are provably about
 the same entity.
 
-3 &middot; FAQPage markup
+3 · FAQPage markup
 
 The question and answer pairs below are
 mirrored in FAQPage JSON-LD so a search result
 can show them inline.
 
-4 &middot; Crawler permissions
+4 · Crawler permissions
 
 robots.txt names every major
-AI crawler explicitly &mdash; GPTBot, ClaudeBot, PerplexityBot, Google-Extended, CopilotBot and
-others &mdash; rather than relying on a wildcard, and points at the sitemap.
+AI crawler explicitly — GPTBot, ClaudeBot, PerplexityBot, Google-Extended, CopilotBot and
+others — rather than relying on a wildcard, and points at the sitemap.
 
-5 &middot; Machine-readable text
+5 · Machine-readable text
 
 llms.txt gives a compact index and
 llms-full.txt the full text,
@@ -4489,13 +4509,13 @@ images missing alt text, placeholder links, thin-content word counts, and per-en
 across six search engines.
 
 It runs entirely on your machine, needs no account, and stores nothing. Pages are retrieved
-through a public CORS proxy, because a browser cannot read a cross-origin page directly &mdash; so
+through a public CORS proxy, because a browser cannot read a cross-origin page directly — so
 the URL you type is visible to that proxy.
 
 Run a report
-Free &middot; no signup
+Free · no signup
 
-Sitemap &middot; metadata &middot; content quality &middot; multi-engine &middot; export
+Sitemap · metadata · content quality · multi-engine · export
 
 Website URL to analyse
 
@@ -4552,6 +4572,7 @@ biography
 publications
 projects .
 
+
 ## Contact
 
 Source: https://karun99.github.io/contact.html
@@ -4560,7 +4581,7 @@ Collaboration, tutoring and project channels.
 Contact Sai Karun Nandipati | Research & Collaboration
 
 Contact details for Sai Karun Nandipati.
-&mdash;
+—
 This page is part of the official site of
 Sai Karun Nandipati , Assistant Professor in the
 Department of Data Science and Artificial Intelligence at
@@ -4572,9 +4593,9 @@ artificial intelligence. He can be reached by email at saikarun085@gmail.com, or
 He also serves as Project Manager at Guiding Key Technologies.
 
 More about Sai Karun Nandipati
-&middot; AI answers & FAQ
+· AI answers & FAQ
 
-Initialize Uplink
+Contact Sai Karun Nandipati — Initialize Uplink
 
 Open to project assistance , research
 collaborations , tutoring, and speaking opportunities in Agentic AI,

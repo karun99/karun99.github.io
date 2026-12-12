@@ -227,10 +227,23 @@ The following pages are intentionally marked `noindex` and are excluded from sit
 
 The research profile and metadata dashboard consolidates scholarly identity links, DOI records and open-source research implementations: https://karun99.github.io/Metadata.html
 
-- ORCID: https://orcid.org/0009-0007-9218-9750
-- Google Scholar: https://scholar.google.com/citations?user=qD-LRh4AAAAJ
-- INFLIBNET Vidwan: https://vidwan.inflibnet.ac.in/profile/394004
+- ORCID: 0009-0007-9218-9750 — https://orcid.org/0009-0007-9218-9750
+- Google Scholar author ID: qD-LRh4AAAAJ — https://scholar.google.com/citations?user=qD-LRh4AAAAJ
+- INFLIBNET Vidwan ID: 394004 — https://vidwan.inflibnet.ac.in/profile/394004
+- Web of Science ResearcherID: PFJ-8914-2025 — https://www.webofscience.com/wos/author/record/PFJ-8914-2025
 - ResearchGate: https://www.researchgate.net/profile/Sai-Karun-Nandipati
 - GitHub: https://github.com/karun99
+- LinkedIn: https://www.linkedin.com/in/sai-karun-nandipati-5a96a8b9
+- npm: https://www.npmjs.com/package/@saikarun/s-ai
+- X: https://twitter.com/saikarun
+- Devpost: https://devpost.com/saikarun085
+- Hugging Face: https://huggingface.co/saikarun
 - DOI record: https://doi.org/10.13140/RG.2.2.30217.35681
 - DOI record: https://doi.org/10.5281/zenodo.24271366
+
+## Discovery files
+
+- Sitemap: https://karun99.github.io/sitemap.xml
+- Crawler rules: https://karun99.github.io/robots.txt
+- This index: https://karun99.github.io/llms.txt
+- Full page text: https://karun99.github.io/llms-full.txt
