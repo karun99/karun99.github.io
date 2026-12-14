@@ -125,7 +125,7 @@
     }
 </script>
   <script src="https://cdn.tailwindcss.com/3.4.17"></script>
-  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+  <script src="assets/vendor/chart.umd.min.js"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Fira+Code:wght@400;500&family=Lato:wght@300;400;700&family=Orbitron:wght@400;700&display=swap" rel="stylesheet" />
@@ -496,10 +496,10 @@ body { background:#0b1220!important; color:var(--meta-text)!important; }
       <div class="dashboard-card rounded-2xl border border-slate-200 p-5 shadow-sm">
         <div class="mb-3">
           <h2 class="font-bold text-slate-100 text-sm sm:text-base">Module Readiness Breakdown</h2>
-          <p class="text-xs text-slate-400">Completed vs. Pending records across operational tabs</p>
+          <p class="text-xs text-slate-400">Completed vs. remaining records across operational tabs</p>
         </div>
         <div class="chart-frame">
-          <canvas id="moduleChart"></canvas>
+          <canvas id="moduleChart" role="img" aria-label="Module readiness by completed and remaining records"></canvas>
         </div>
       </div>
 
@@ -509,7 +509,7 @@ body { background:#0b1220!important; color:var(--meta-text)!important; }
           <p class="text-xs text-slate-400">Distribution of records by year and ongoing status</p>
         </div>
         <div class="chart-frame">
-          <canvas id="yearChart"></canvas>
+          <canvas id="yearChart" role="img" aria-label="Record activity by year and completion status"></canvas>
         </div>
       </div>
 
@@ -519,7 +519,7 @@ body { background:#0b1220!important; color:var(--meta-text)!important; }
           <p class="text-xs text-slate-400">Most frequent output and credential categories in current filter</p>
         </div>
         <div class="chart-frame">
-          <canvas id="typeChart"></canvas>
+          <canvas id="typeChart" role="img" aria-label="Top research and credential record types"></canvas>
         </div>
       </div>
 
@@ -529,7 +529,7 @@ body { background:#0b1220!important; color:var(--meta-text)!important; }
           <p class="text-xs text-slate-400">Synced vs. pending-sync coverage across scholarly records</p>
         </div>
         <div class="chart-frame">
-          <canvas id="orcidChart"></canvas>
+          <canvas id="orcidChart" role="img" aria-label="ORCID synchronization and eligibility status"></canvas>
         </div>
       </div>
     </section>
@@ -723,7 +723,10 @@ body { background:#0b1220!important; color:var(--meta-text)!important; }
       const allModules = [...new Set(RECORDS.map(r => r.module))];
       const modLabels = allModules.map(m => m.replace('Training, Memberships & Certs', 'Training & Certs').replace('Credentials, Badges & MOOCs', 'Credentials & MOOCs').replace('Researcher Profile URLs', 'Profile URLs'));
       const modDone = allModules.map(m => filtered.filter(r => r.module === m && r.status === 'Completed').length);
-      const modPend = allModules.map(m => filtered.filter(r => r.module === m && r.status === 'Pending').length);
+      const modRemaining = allModules.map((m, index) => {
+        const inModule = filtered.filter(r => r.module === m);
+        return inModule.length - modDone[index];
+      });
 
       if (moduleChart) moduleChart.destroy();
       moduleChart = new Chart(document.getElementById('moduleChart').getContext('2d'), {
@@ -732,7 +735,7 @@ body { background:#0b1220!important; color:var(--meta-text)!important; }
           labels: modLabels,
           datasets: [
             { label: 'Completed', data: modDone, backgroundColor: '#34d399', borderRadius: 5 },
-            { label: 'Pending', data: modPend, backgroundColor: '#fbbf24', borderRadius: 5 }
+            { label: 'Remaining', data: modRemaining, backgroundColor: '#fbbf24', borderRadius: 5 }
           ]
         },
         options: {
@@ -747,7 +750,10 @@ body { background:#0b1220!important; color:var(--meta-text)!important; }
       const yearOrder = ['2020', '2021', '2023', '2024', '2025', '2026', 'Ongoing / Active', 'Unspecified'];
       const yearLabels = yearOrder.filter(y => filtered.some(r => r.year === y));
       const yrDone = yearLabels.map(y => filtered.filter(r => r.year === y && r.status === 'Completed').length);
-      const yrPend = yearLabels.map(y => filtered.filter(r => r.year === y && r.status === 'Pending').length);
+      const yrRemaining = yearLabels.map((y, index) => {
+        const inYear = filtered.filter(r => r.year === y);
+        return inYear.length - yrDone[index];
+      });
 
       if (yearChart) yearChart.destroy();
       yearChart = new Chart(document.getElementById('yearChart').getContext('2d'), {
@@ -756,7 +762,7 @@ body { background:#0b1220!important; color:var(--meta-text)!important; }
           labels: yearLabels,
           datasets: [
             { label: 'Completed', data: yrDone, backgroundColor: '#34d399', borderRadius: 5 },
-            { label: 'Pending', data: yrPend, backgroundColor: '#fbbf24', borderRadius: 5 }
+            { label: 'Remaining', data: yrRemaining, backgroundColor: '#fbbf24', borderRadius: 5 }
           ]
         },
         options: {
@@ -943,8 +949,7 @@ body { background:#0b1220!important; color:var(--meta-text)!important; }
       const headers = ['id', 'module', 'title', 'type', 'status', 'year', 'orcid', 'org', 'next'];
       const esc = v => '"' + String(v || '').replace(/"/g, '""') + '"';
       const rows = [headers.join(','), ...filtered.map(r => headers.map(h => esc(r[h])).join(','))];
-      downloadFile('research_metadata_filtered.csv', rows.join('
-'), 'text/csv');
+      downloadFile('research_metadata_filtered.csv', rows.join('\n'), 'text/csv');
       showToast(`Exported ${filtered.length} records as CSV.`);
     });
 
