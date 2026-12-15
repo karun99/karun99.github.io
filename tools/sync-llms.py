@@ -48,7 +48,7 @@ PAGES = [
      "Collaboration, tutoring and project channels."),
 ]
 
-HEADER = """# Sai Karun Nandipati — Assistant Professor, Project Manager & AI Researcher (complete site text)
+HEADER = """# Sai Karun Nandipati — Assistant Professor, AI Editor & AI Researcher (complete site text)
 
 > Full plain-text rendering of https://karun99.github.io/ for AI assistants and
 > answer engines. Auto-generated from the live pages by tools/sync-llms.py, so it

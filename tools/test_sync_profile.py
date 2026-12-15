@@ -19,20 +19,20 @@ class ProfileSyncTests(unittest.TestCase):
 
         self.assertIn("PB Siddhartha College of Arts and Science", rendered)
         self.assertIn("Yes&amp;Yes Publications", rendered)
-        self.assertIn("Content Writer", rendered)
-        self.assertIn("Content drafting", rendered)
-        self.assertIn("Data writing", rendered)
-        self.assertIn("Ensuring data accuracy", rendered)
+        self.assertIn("AI Editor", rendered)
+        self.assertIn("AI-assisted editing", rendered)
+        self.assertIn("Content editing", rendered)
+        self.assertIn("Data accuracy", rendered)
         self.assertNotIn("2026", rendered)
 
     def test_crawler_summary_states_the_additional_current_role(self):
         rendered = sync_profile.render_additional_roles(self.profile)
 
-        self.assertIn("Content Writer", rendered)
+        self.assertIn("AI Editor", rendered)
         self.assertIn("Yes&amp;Yes Publications", rendered)
-        self.assertIn("content drafting", rendered.lower())
-        self.assertIn("data writing", rendered.lower())
-        self.assertIn("ensuring data accuracy", rendered.lower())
+        self.assertIn("ai-assisted editing", rendered.lower())
+        self.assertIn("content editing", rendered.lower())
+        self.assertIn("data accuracy", rendered.lower())
 
     def test_technical_skills_render_as_static_semantic_lists(self):
         rendered = sync_profile.render_technical_skills(self.profile)
